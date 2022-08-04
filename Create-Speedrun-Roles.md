@@ -1,0 +1,76 @@
+# Overview
+First you need to prove you have access to an AWS account and register it with Speedrun.  Then you create a **ReadOnly** and **Administrator** role to federate into the AWS console and get credentials.  To run the following commands, you need to use the AWS CLI with credentials that allow `iam:create-role`, `iam:put-role-policy` and `iam:attach-role-policy` actions.  If you don't know your AWS Account Id, follow [these instructions](#getting-your-aws-account-id).
+
+# Create a role to prove you own an AWS account
+
+First create an role that allows Speedrun to call GetRole on your speedrun-* roles so it can get the permissions you have specified for the role.  The trust policy only allows Speedrun to assume the role when you are authenticated with *your* GitHub account.  This is how Speedrun proves you have ownership of the AWS account, only someone with access to the AWS account can create a role called `speedrun-account-and-role-linking` and associate it with your GitHub account.
+
+```
+#copy
+~~~principalKey=Enable beta {"type":"checkbox", "default":false, "suppress": true, "transform":"value?'betaAndProd':'prod'"}~~~
+aws iam create-role --role-name speedrun-account-and-role-linking --assume-role-policy-document '{ "Version": "2012-10-17", "Statement": [ { "Effect": "Allow", "Principal": ${principal[principalKey]}, "Action": "sts:AssumeRole", "Condition": { "StringEquals": { "sts:ExternalId": "${user}" } } }, { "Effect": "Allow", "Principal": ${principal[principalKey]}, "Action": "sts:SetSourceIdentity" } ]}'
+aws iam put-role-policy --role-name speedrun-account-and-role-linking --policy-name GetRole_Access_On_Speedrun_Roles --policy-document '{ "Version": "2012-10-17", "Statement": [ { "Effect": "Allow", "Action": "iam:GetRole", "Resource": "arn:aws:iam::~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~:role/speedrun-*" } ] }'
+```
+
+
+# Register Account with Speedrun
+
+Next call the Speedrun register/account api to register your account.  Speedrun will attempt to assume the role you created above and verify that it can only assume the role with your GitHub account.
+
+```
+#link
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/register/account?account=~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~
+```
+
+# Create role for use with Speedrun
+
+Now that you've established a link, you can create a role.  This will create a role called `speedrun-ReadOnly` or `speedrun-Administrator` with the respective role policies.  They will inherit the access permissions of the account, so only your GitHub account can assume them. 
+
+```
+#copy
+~~~principalKey=Enable beta {"type":"checkbox", "default":false, "suppress": true, "transform":"value?'betaAndProd':'prod'"}~~~
+aws iam create-role --role-name speedrun-~~~roleType=Role Type {"type":"select", "options":["Administrator","ReadOnly"], "default":"ReadOnly"}~~~ --assume-role-policy-document '{ "Version": "2012-10-17", "Statement": [ { "Effect": "Allow", "Principal": ${principal[principalKey]}, "Action": "sts:AssumeRole" }, { "Effect": "Allow", "Principal": ${principal[principalKey]}, "Action": "sts:SetSourceIdentity" } ]}'
+aws iam attach-role-policy --role-name speedrun-${roleType} --policy-arn arn:aws:iam::aws:policy/${roleType}Access
+```
+
+# Update settings with your account id and role name
+Now set the **AWS Account Id for Classic** to your account id and **Role** to `speedrun-Administrator` or `speedrun-ReadOnly` in Speedrun settings
+```
+#settings
+//This will launch settings
+```
+
+# Addendum
+## Getting your AWS Account Id
+
+You can get this in the upper right of the AWS console, or by running the following command.
+
+```
+#copy
+aws sts get-caller-identity --query "Account" --output text
+```
+
+## Assume a role in another account
+
+This command will setup your CLI to use a role in a different account
+
+```
+#copy
+export $(printf "AWS_DEFAULT_REGION=${region} AWS_ACCESS_KEY_ID=%s AWS_SECRET_ACCESS_KEY=%s AWS_SESSION_TOKEN=%s" \
+$(aws sts assume-role \
+--role-arn arn:${partition}:iam::~~~Destination Account~~~:role/~~~orgRole=Role {"default":"OrganizationAccountAccessRole"}~~~ \
+--role-session-name "CreateRoles" \
+--query "Credentials.[AccessKeyId,SecretAccessKey,SessionToken]" \
+--output text))
+```
+
+# Page Configuration
+```
+#srConfig
+{
+  "principal" : {
+      "betaAndProd": "{ \"AWS\": [\"531576858710\", \"453798891045\"]}",
+      "prod" : "{\"AWS\": [\"453798891045\"]}"
+  }
+}
+```
