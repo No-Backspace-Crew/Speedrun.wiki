@@ -16,7 +16,7 @@ Following steps in a wiki requires you to think and takes time.  It might requir
 
 ## Templates
 
-A template is a reusable blueprint that defines what you are trying to do.  When you reference one, your wiki entry must only provide the content needed by the template; it relies on the template for the rest.  Use templates when you repeatedly are doing the same thing, i.e. if you constantly need to go to item in a dynamo table, define a template that takes a table name and an item key like this called `DDBItem`: 
+A template is a reusable blueprint that defines what you are trying to do.  When you reference one, your wiki entry must only provide the content needed by the template; it relies on the template for the rest.  Use templates when you repeatedly are doing the same thing, i.e. if you constantly need to go to an item in a dynamo table, define a template that takes a table name and an item key like this called `DDBItem`: 
 
 ```
 #copy.raw
