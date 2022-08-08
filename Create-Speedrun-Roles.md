@@ -3,7 +3,7 @@ First you need to prove you have access to an AWS account and register it with S
 
 # Create a role to prove you own an AWS account
 
-First create an role that allows Speedrun to call GetRole on your speedrun-* roles so it can get the permissions you have specified for the role.  The trust policy only allows Speedrun to assume the role when you are authenticated with *your* GitHub account.  This is how Speedrun proves you have ownership of the AWS account, only someone with access to the AWS account can create a role called `speedrun-account-and-role-linking` and associate it with your GitHub account.
+First create an role that allows Speedrun to call GetRole on your speedrun-* roles so it can get the permissions you have specified for the role.  The trust policy only allows Speedrun to assume the role when you are authenticated with **your** GitHub account.  This is how Speedrun proves you have ownership of the AWS account, only someone with access to the AWS account can create a role called `speedrun-account-and-role-linking` and associate it with your GitHub account.
 
 ```
 #copy
