@@ -15,10 +15,57 @@ aws iam create-role --role-name speedrun-account-and-role-linking --assume-role-
 aws iam put-role-policy --role-name speedrun-account-and-role-linking --policy-name GetRole_Access_On_Speedrun_Roles --policy-document '{ "Version": "2012-10-17", "Statement": [ { "Effect": "Allow", "Action": "iam:GetRole", "Resource": "arn:aws:iam::~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~:role/speedrun-*" } ] }'
 ```
 
+## Explanation of Role and Trust Policy
+
+### Role Policy
+
+```json
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow", // This allows speedrun
+      "Action": "iam:GetRole", // To call iam:GetRole
+      "Resource": "arn:aws:iam::YOUR_ACCOUNT_ID:role/speedrun-*" // On any role in your account with a name prefixed with speedrun-
+    }
+  ]
+}
+```
+
+### Trust Policy
+
+```json
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",  // This allows
+      "Principal": [
+        "SPEEDRUN_ACCOUNT_ID" // The Speedrun account
+      ],
+      "Action": "sts:AssumeRole",  // To assume this role
+      "Condition": {
+        "StringEquals": {
+          "sts:ExternalId": [
+            "YOUR_GITHUB_USERNAME" // If your GitHub username, matches one of these usernames
+          ]
+        }
+      }
+    },
+    {
+      "Effect": "Allow",  // In addition it allows
+      "Principal": [
+        "SPEEDRUN_ACCOUNT_ID"  // The Speedrun account
+      ],
+      "Action": "sts:SetSourceIdentity"  // To set the Source Identity when it assumes the role to your GitHub username
+    }
+  ]
+}
+```
 
 # Register Account with Speedrun
 
-Next call the Speedrun register/account api to register your account.  Speedrun will attempt to assume the role you created above and verify that it can only assume the role with your GitHub account.
+Now invoke the Speedrun register/account api to register your account.  Speedrun will attempt to assume the role you created above and verify that it can only assume the role when the ExternalId is set to your github username.
 
 ```
 #link
