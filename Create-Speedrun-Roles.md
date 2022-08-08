@@ -1,9 +1,12 @@
 # Overview
-First you need to prove you have access to an AWS account and register it with Speedrun.  Then you create a **ReadOnly** and **Administrator** role to federate into the AWS console and get credentials.  To run the following commands, you need to use the AWS CLI with credentials that allow `iam:create-role`, `iam:put-role-policy` and `iam:attach-role-policy` actions.  If you don't know your AWS Account Id, follow [these instructions](#getting-your-aws-account-id).
+To use AWS IAM roles with Speedrun, you register AWS accounts with Speedrun. Then you create Speedrun IAM roles that specify the GitHub users, organizations and teams who can assume the role and what AWS resources and actions they can access.  These Speedrun IAM roles are used to access the AWS console and get credentials.
 
-# Create a role to prove you own an AWS account
+> **Note**
+> To run the following commands, use the AWS CLI with credentials that allow `iam:create-role`, `iam:put-role-policy` and `iam:attach-role-policy` actions.  If you don't know your AWS Account Id, follow [these instructions](#getting-your-aws-account-id).
 
-First create an role that allows Speedrun to call GetRole on your speedrun-* roles so it can get the permissions you have specified for the role.  The trust policy only allows Speedrun to assume the role when you are authenticated with **your** GitHub account.  This is how Speedrun proves you have ownership of the AWS account, only someone with access to the AWS account can create a role called `speedrun-account-and-role-linking` and associate it with your GitHub account.
+# Create a role to prove ownership of AWS account
+
+Create a role that allows Speedrun to call GetRole on your speedrun-* roles. This allows Speedrun to inspect the trust policy to get the GitHub users, organizations and teams that can assume a role.  The trust policy only allows Speedrun to assume the role when you are authenticated with *your* GitHub account.  This is how Speedrun proves you have ownership of the AWS account, only someone with access to your AWS account can create a role called `speedrun-account-and-role-linking` and associate it with *your* GitHub account.
 
 ```
 #copy
