@@ -65,7 +65,7 @@ aws iam put-role-policy --role-name speedrun-account-and-role-linking --policy-n
 
 # Register Account with Speedrun
 
-Now invoke the Speedrun register/account api to register your account.  Speedrun will attempt to assume the role you created above and verify that it can only assume the role when the ExternalId is set to your github username.
+Now invoke the Speedrun register/account api to register your account.  Speedrun will attempt to assume the role you created above and verify that it can only assume the role when the ExternalId is set to your GitHub username.
 
 ```
 #link
