@@ -13,5 +13,5 @@ Use the GitHub username of the user
 ## Organizations
 Use `@slug-for-the-organization`.  The slug is the value in the url for the organization.  For example, if the url is: `https://github.com/No-Backspace-Crew`, the slug is `No-Backspace-Crew` and you would use `@No-Backspace-Crew` to give that Organization access.
 ## Teams
-Use `@slug-for-the-organization/slug-for-team`. This value can be obtained from the sidebar on a team page. The value is in purple in this screenshot:  
+Use `@slug-for-the-organization/slug-for-team`. This value can be obtained from the sidebar on a team page. An example is circled in purple in this screenshot:  
 [[images/role-permissions-team-slug.png|width=300px]] 
