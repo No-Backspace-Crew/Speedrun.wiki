@@ -19,10 +19,10 @@ https://speedrun-api.us-west-2.nobackspacecrew.com/v1/sync/role?account=~~~awsAc
 ```
 
 ## Deleting a link
-Use the delete/role api:
+Use the delete/role api.  When the link on the `speedrun-account-and-role-linking` role is deleted, no roles can be assumed with Speedrun.
 ```
 #link
-https://speedrun-api.us-west-2.nobackspacecrew.com/v1/delete/role?account=~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~&role=~~~role=Role {"default":"speedrun-account-and-role-linking"}~~~
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/delete/role?account=~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~&role=speedrun-account-and-role-linking
 ```
 
 > *Note*
