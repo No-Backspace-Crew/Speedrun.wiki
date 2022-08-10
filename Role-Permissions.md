@@ -34,4 +34,15 @@ Use the GitHub username of the user
 Use `@slug-for-the-organization`.  The slug is the value in the url for the organization.  For example, if the url is: `https://github.com/No-Backspace-Crew`, the slug is `No-Backspace-Crew` and you would use `@No-Backspace-Crew` to give that Organization access.
 ## Teams
 Use `@slug-for-the-organization/slug-for-team`. This value can be obtained from the sidebar on a team page. An example is circled in purple in this screenshot:  
-[[images/role-permissions-team-slug.png|width=300px]] 
+[[images/role-permissions-team-slug.png|width=300px]]
+
+# Example Trust Policy
+The following Condition allows the username `perpil`, the Organization `No Backspace Crew` and the team `Speedrun Collaborator`.
+
+```
+"Condition": {
+        "StringEquals": {"sts:ExternalId": ["perpil","@No-Backspace-Crew","@No-Backspace-Crew/speedrun-collaborator"]}
+}
+```
+> Note
+> Specifying a team that is in a allowed organization is redundant, you would only specify the team if you didn't already specify the organization.
