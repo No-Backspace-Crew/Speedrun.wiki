@@ -4,6 +4,26 @@ The AWS IAM role's trust policy defines which GitHub user, organizations and tea
 # Account linking role
 The `speedrun-account-and-role-linking` role is used for linking an AWS account to Speedrun.  To register or delete a link, your GitHub username must be an allowed `ExternalId`.
 
+## Registering a link
+Use the register/account api:
+```
+#link
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/register/account?account=~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~
+```
+
+> Note
+> Your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role
+
+## Deleting a link
+Use the delete/role api:
+```
+#link
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/delete/role?account=~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~&role=~~~role=Role {"default":"speedrun-account-and-role-linking"}~~~
+```
+
+> Note
+> Your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role
+
 # Speedrun roles
 Speedrun roles must be named with the prefix `speedrun-` By default, any username, organization or team listed in the allowed ExternalId's of the [Account linking role](#account-linking-role) can assume the Speedrun role (Even without syncing).  To change who can assume the role, set the allowed ExternalId's in the role's trust policy and sync it.
 
