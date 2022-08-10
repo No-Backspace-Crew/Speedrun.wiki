@@ -11,7 +11,7 @@ Use the register/account api:
 https://speedrun-api.us-west-2.nobackspacecrew.com/v1/register/account?account=~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~
 ```
 
-> Note
+> *Note*
 > Your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role
 
 ## Deleting a link
@@ -21,7 +21,7 @@ Use the delete/role api:
 https://speedrun-api.us-west-2.nobackspacecrew.com/v1/delete/role?account=~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~&role=~~~role=Role {"default":"speedrun-account-and-role-linking"}~~~
 ```
 
-> Note
+> *Note*
 > Your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role
 
 # Speedrun roles
@@ -44,5 +44,5 @@ The following Condition allows the username `perpil`, the Organization `No Backs
         "StringEquals": {"sts:ExternalId": ["perpil","@No-Backspace-Crew","@No-Backspace-Crew/speedrun-collaborator"]}
 }
 ```
-> Note
+> *Note*
 > Specifying a team that is in a allowed organization is redundant, you would only specify the team if you didn't already specify the organization.
