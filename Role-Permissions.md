@@ -11,8 +11,12 @@ Use the register/account api:
 https://speedrun-api.us-west-2.nobackspacecrew.com/v1/register/account?account=~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~
 ```
 
-> *Note*
-> Your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role
+## Syncing permissions when they change
+Use the sync/role api:
+```
+#link
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/sync/role?account=~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~&role=speedrun-account-and-role-linking
+```
 
 ## Deleting a link
 Use the delete/role api:
@@ -35,6 +39,23 @@ Use `@slug-for-the-organization`.  The slug is the value in the url for the orga
 ## Teams
 Use `@slug-for-the-organization/slug-for-team`. This value can be obtained from the sidebar on a team page. An example is circled in purple in this screenshot:  
 [[images/role-permissions-team-slug.png|width=300px]]
+
+# Syncing permissions
+
+## Syncing permissions when they change
+Use the sync/role api:
+```
+#link
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/sync/role?account=~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~&role=~~~role=Role {"default":"speedrun-"}~~~
+```
+
+## Deleting a link
+Use the delete/role api, this will revert permissions to assume the role to those on the account, it will not prevent assuming the role:
+```
+#link
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/delete/role?account=~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~&role=~~~role=Role {"default":"speedrun-"}~~~
+```
+
 
 # Example Trust Policy
 The following Condition allows the username `perpil`, the Organization `No Backspace Crew` and the team `Speedrun Collaborator`.
