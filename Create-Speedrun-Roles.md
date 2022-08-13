@@ -90,6 +90,47 @@ Now set the **AWS Account Id for Classic** to your account id and **Role** to `s
 //This will launch settings
 ```
 
+# Cloudformation
+```
+#copy {'ignoreErrors':true}
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Create Speedrun Roles
+
+Resources:
+  SpeedrunAccountAndRoleLinking:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              AWS:
+                - ''
+            Action:
+              - 'sts:AssumeRole'
+            Condition:
+              StringEquals:
+                'sts:ExternalId'
+                  - '${user}'
+          - Effect: Allow
+            Principal:
+              AWS:
+                - '453798891045'
+            Action:
+              - 'sts:SetSourceIdentity'
+      Description: Role to provide access to S3
+      Policies:
+        - PolicyName: AllowSpeedrunToGetPermissionsForSpeedrunRoles
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: 'iam:GetRole'
+                Resource: !Sub 'arn:aws:iam::${AWS::AccountId}:role/speedrun-*'
+      RoleName: 'speedrun-account-and-role-linking'
+```
+
 # Addendum
 ## Getting your AWS Account Id
 
