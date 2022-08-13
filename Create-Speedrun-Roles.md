@@ -92,7 +92,7 @@ Now set the **AWS Account Id for Classic** to your account id and **Role** to `s
 
 # Cloudformation
 ```
-#copy {'ignoreErrors':true}
+#copy {"ignoreErrors":true}
 AWSTemplateFormatVersion: '2010-09-09'
 Description: Create Speedrun Roles
 
