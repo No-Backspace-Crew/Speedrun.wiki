@@ -106,7 +106,7 @@ Resources:
           - Effect: Allow
             Principal:
               AWS:
-                - ''
+                - '${speedrunProdAccountId}'
             Action:
               - 'sts:AssumeRole'
             Condition:
@@ -116,7 +116,7 @@ Resources:
           - Effect: Allow
             Principal:
               AWS:
-                - '453798891045'
+                - '${speedrunProdAccountId}'
             Action:
               - 'sts:SetSourceIdentity'
       Description: Role to provide access to S3
