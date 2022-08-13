@@ -160,8 +160,10 @@ $(aws sts assume-role \
 #srConfig
 {
   "principal" : {
-      "betaAndProd": "{ \"AWS\": [\"531576858710\", \"453798891045\"]}",
-      "prod" : "{\"AWS\": [\"453798891045\"]}"
-  }
+      "betaAndProd": "{ \"AWS\": [\"${speedrunBetaAccountId}\", \"${speedrunProdAccountId}\"]}",
+      "prod" : "{\"AWS\": [\"${speedrunProdAccountId}\"]}"
+  },
+  "speedrunBetaAccountId": "453798891045",
+  "speedrunProdAccountId": "531576858710"
 }
 ```
