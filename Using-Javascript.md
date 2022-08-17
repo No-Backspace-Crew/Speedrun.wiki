@@ -10,12 +10,12 @@ ${user}
 ```
 
 # Built-in Variables
-|Name|Description
-|---|---
-|user|username of GitHub user
-|region|region
-|account|account
-|partition|aws partition for region
+|Name|Description|Example
+|---|---|---
+|user|username of GitHub user|perpil
+|region|region|us-east-2
+|account|account|123456789120
+|partition|aws partition for region|aws
 
 # Functions
 Aside from the standard Javascript functions like `String.toLowerCase()` there are several built-in functions and a few libraries available.
