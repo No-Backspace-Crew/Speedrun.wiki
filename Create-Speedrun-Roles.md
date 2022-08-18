@@ -1,7 +1,10 @@
 # Overview
-To use AWS IAM roles with Speedrun, first you register your AWS accounts with Speedrun. Then you create Speedrun IAM roles that specify the GitHub users, organizations and teams who can assume the role and what AWS resources and actions they can access.  These Speedrun IAM roles are used to access the AWS console and get credentials.
+To use roles with Speedrun to access the AWS console or get credentials for the CLI:
 
-> **Note**
+1. [Register](#create-a-role-to-prove-access-of-aws-account) your AWS account with Speedrun.
+2. [Create Speedrun IAM roles](#create-role-for-use-with-speedrun) that specify the GitHub users, organizations and teams who can assume the role and what AWS resources and actions they can access.
+
+> 💡 **Note**
 > To run the following commands, use the AWS CLI with credentials that allow `iam:create-role`, `iam:put-role-policy` and `iam:attach-role-policy` actions.  If you don't know your AWS Account Id, follow [these instructions](#getting-your-aws-account-id).
 
 # Create a role to prove access of AWS account
@@ -65,7 +68,7 @@ aws iam put-role-policy --role-name speedrun-account-and-role-linking --policy-n
 
 # Register Account with Speedrun
 
-Now invoke the Speedrun register/account api to register your account.  Speedrun will attempt to assume the role you created above and verify that it can only assume the role when the ExternalId is set to your GitHub username.
+Invoke the Speedrun register/account api to link your account.  Speedrun will attempt to assume the role you created above and verify that it can only assume the role when the ExternalId is set to your GitHub username.
 
 ```
 #link
@@ -74,7 +77,7 @@ https://speedrun-api.us-west-2.nobackspacecrew.com/v1/register/account?account=~
 
 # Create role for use with Speedrun
 
-Now that you've established a link, you can create a role.  This will create a role called `speedrun-ReadOnly` or `speedrun-Administrator` with the respective role policies.  They will inherit the access permissions of the account, so only your GitHub account can assume them. 
+Now that you've established a link, you can create a role.  This will create a role called `speedrun-ReadOnly` or `speedrun-Administrator` with the respective role policies.  They will inherit the access permissions of the account, so only your GitHub account can assume them.
 
 ```
 #copy
