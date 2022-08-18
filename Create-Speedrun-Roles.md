@@ -114,7 +114,7 @@ Resources:
               - 'sts:AssumeRole'
             Condition:
               StringEquals:
-                'sts:ExternalId'
+                'sts:ExternalId':
                   - '${user}'
           - Effect: Allow
             Principal:
@@ -146,7 +146,7 @@ Resources:
               - 'sts:AssumeRole'
             Condition:
               StringEquals:
-                'sts:ExternalId'
+                'sts:ExternalId':
                   - '${user}'
           - Effect: Allow
             Principal:
@@ -158,7 +158,7 @@ Resources:
       ManagedPolicyArns:
         - arn:aws:iam::aws:policy/ReadOnlyAccess
       RoleName: 'speedrun-ReadOnly'
-~~~Create Administrator Role {"type":"checkbox", "transform":"value?\"  SpeedrunAdministrator:\\n    Type: AWS::IAM::Role\\n    Properties:\\n      AssumeRolePolicyDocument:\\n        Version: \\\"2012-10-17\\\"\\n        Statement:\\n          - Effect: Allow\\n            Principal:\\n              AWS:\\n                - '${speedrunProdAccountId}'\\n            Action:\\n              - 'sts:AssumeRole'\\n            Condition:\\n              StringEquals:\\n                'sts:ExternalId'\\n                  - '${user}'\\n          - Effect: Allow\\n            Principal:\\n              AWS:\\n                - '${speedrunProdAccountId}'\\n            Action:\\n              - 'sts:SetSourceIdentity'\\n      Description: Role to enable Speedrun to authorize users Administrator access to this account\\n      ManagedPolicyArns:\\n        - arn:aws:iam::aws:policy/AdministratorAccess\\n      RoleName: 'speedrun-Administrator'\\n\":''"}~~~
+~~~Create Administrator Role {"type":"checkbox", "transform":"value?\"  SpeedrunAdministrator:\\n    Type: AWS::IAM::Role\\n    Properties:\\n      AssumeRolePolicyDocument:\\n        Version: \\\"2012-10-17\\\"\\n        Statement:\\n          - Effect: Allow\\n            Principal:\\n              AWS:\\n                - '${speedrunProdAccountId}'\\n            Action:\\n              - 'sts:AssumeRole'\\n            Condition:\\n              StringEquals:\\n                'sts:ExternalId':\\n                  - '${user}'\\n          - Effect: Allow\\n            Principal:\\n              AWS:\\n                - '${speedrunProdAccountId}'\\n            Action:\\n              - 'sts:SetSourceIdentity'\\n      Description: Role to enable Speedrun to authorize users Administrator access to this account\\n      ManagedPolicyArns:\\n        - arn:aws:iam::aws:policy/AdministratorAccess\\n      RoleName: 'speedrun-Administrator'\\n\":''"}~~~
 ```
 
 # Addendum
