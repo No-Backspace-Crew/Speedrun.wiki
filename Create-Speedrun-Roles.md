@@ -122,7 +122,7 @@ Resources:
                 - '${speedrunProdAccountId}'
             Action:
               - 'sts:SetSourceIdentity'
-      Description: Role to provide access to S3
+      Description: Role to register this account with Speedrun and sync role permissions
       Policies:
         - PolicyName: AllowSpeedrunToGetPermissionsForSpeedrunRoles
           PolicyDocument:
@@ -132,6 +132,33 @@ Resources:
                 Action: 'iam:GetRole'
                 Resource: !Sub 'arn:aws:iam::${AWS::AccountId}:role/speedrun-*'
       RoleName: 'speedrun-account-and-role-linking'
+  SpeedrunReadOnly:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              AWS:
+                - '${speedrunProdAccountId}'
+            Action:
+              - 'sts:AssumeRole'
+            Condition:
+              StringEquals:
+                'sts:ExternalId'
+                  - '${user}'
+          - Effect: Allow
+            Principal:
+              AWS:
+                - '${speedrunProdAccountId}'
+            Action:
+              - 'sts:SetSourceIdentity'
+      Description: Role to enable Speedrun to authorize users ReadOnly access to this account
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/ReadOnlyAccess
+      RoleName: 'speedrun-ReadOnly'
+~~~Create Administrator Role {"type":"checkbox", "transform":"value?\"  SpeedrunAdministrator:\\n    Type: AWS::IAM::Role\\n    Properties:\\n      AssumeRolePolicyDocument:\\n        Version: \\\"2012-10-17\\\"\\n        Statement:\\n          - Effect: Allow\\n            Principal:\\n              AWS:\\n                - '${speedrunProdAccountId}'\\n            Action:\\n              - 'sts:AssumeRole'\\n            Condition:\\n              StringEquals:\\n                'sts:ExternalId'\\n                  - '${user}'\\n          - Effect: Allow\\n            Principal:\\n              AWS:\\n                - '${speedrunProdAccountId}'\\n            Action:\\n              - 'sts:SetSourceIdentity'\\n      Description: Role to enable Speedrun to authorize users Administrator access to this account\\n      ManagedPolicyArns:\\n        - arn:aws:iam::aws:policy/AdministratorAccess\\n      RoleName: 'speedrun-Administrator'\\n\":''"}~~~
 ```
 
 # Addendum
