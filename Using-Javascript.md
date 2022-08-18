@@ -26,20 +26,38 @@ Aside from the standard Javascript functions like `String.toLowerCase()` there a
 |bashEscapeForSingleQuotes|Escapes single quotes for Bash shells|str|`bashEscapeForSingleQuotes("a'b")` = `"a'\''b"`
 |dayjs|The [day.js](https://day.js.org/) library|See docs|`dayjs().format()` = `"2022-08-17T15:02:17-07:00"`
 |encodeCloudWatchInsightsParam|Encodes a string for usages as a parameter in a Cloudwatch Insights url|str|`encodeCloudWatchInsightsParam("/lambda/speedrun-federation")` = `"\*2flambda\*2fspeedrun-api"`
-|encodeCloudWatchURL|||
-|firstGroup|||
-|firstNonNull|||
-|includesSearch|||
-|lastLine|||
-|nullSafe|||
-|prefixSearch|||
-|prepend|||
-|prettyJSON|||
-|regexSearch|||
-|srTimestamp|||
-|stringify|||
-|XRegExp|||
-|_||||
+|encodeCloudWatchURL|Encodes a string for usages as a parameter in a Cloudwatch url|str|`encodeCloudWatchuRL("/lambda/speedrun-federation")` = `"$252Faws$252Flambda$252Fspeedrun-federation-dev"`
+|firstGroup|get the first matcher group of a regex|regex, str|`${firstGroup(/#(\w+)/,"#hashtag")}` = `"hashtag"`
+|firstNonNull|Return the first value that isn't undefined or null|...str|`firstNonNull(null,undefined,"defined")` = `"defined"`
+|includesSearch|Return all elements that include str|str, ["str","str2"]|`includesSearch("a",["ab","ba","cd"])` = `["ab","ba"]`
+|lastLine|Return the last line of str|str|`lastLine('A long time ago\nIn a faraway land')` = `"In a faraway land"`
+|nullSafe|Returns a empty {} if o is undefined|o|`nullSafe(undefined)` = `{}`<br>`nullSafe("str")` = `"str"`
+|prefixSearch|Return all elements that are prefixed with str|str, ["str","str2"]|`includesSearch("a",["ab","ba","cd"])` = `["ab"]`
+|prepend|Return all elements prepended with str|str, ["str1","str2",...]|`prepend('a',["b","c"])` = `["ab","ac"]`
+|prettyJSON|Formats json|o, spaces=4|`prettyJSON({region:"us-east-1", account:"10203456789"})` = `{`<br>&nbsp;&nbsp;`"region": "us-east-1",`<br>&nbsp;&nbsp;`"account": "10203456789"`<br>`}`
+|regexSearch|Return all elements that are match regex|regex, ["str","str2"]|`regexSearch(/a/,["ab","ba","cd"])` = `["ab","ba"]`
+|srTimestamp|Prompt user for recorded time interval and turn it into url form|n/a|`srTimestamp()` = `"end~'2022-08-06T17:45:42.557Z~start~'2022-08-06T17:42:35.544Z~timeType~'ABSOLUTE~tz~'UTC"`
+|stringify|Converts o to a Javascript escaped string|o|`stringify({"region":"us-west-2"})` = `"{\"region\":\"us-west-2\"}"`
+|_|The [lodash](https://lodash.com) library|See docs|`_.camelCase('Two Words')` = `"twoWords"`
 
 
 # Writing your own functions
+
+You can define your own functions in your srConfig.  Functions must be prefixed with `function:`  The body must be converted to a one line JSON string.
+
+If there is only one argument, reference it with `str`.
+
+```
+"function:stripNewLines" : {
+    "body" : "return str.replaceAll('\\n','')"
+}
+```
+
+To define a function with multiple arguments specify `args` containing an array of their names:
+
+```
+"function:concatenate" : {
+    "args" : ["str1","str2"],
+    "body" : "return str1 + str2"
+}
+```
