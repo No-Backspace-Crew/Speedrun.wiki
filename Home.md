@@ -5,3 +5,13 @@ Documentation can tell you how to do something, but can't do it for you. Speedru
 # Why?
 
 When you document how to do something, you are only getting someone half-way there.  Someone can find your steps and follow them, but they are still responsible for setting up their environment, getting credentials, and replacing inputs.  Any mistakes and they have lost time.  You can create a tool that makes it easier, but you need to deploy it, patch libraries and manage hosting infrastructure.  Speedrun gets your customers the whole way there by enabling you to build documentation and tools at the same time with instant, serverless hosting.
+
+# Use Cases
+1. Creating executable runbooks
+1. Dynamically deeplinking into the AWS console or any website
+1. Wrapping a command line with a UI
+1. Reducing toil, clicks, and user error
+1. Enabling a non-technical user to click a button to do something
+1. Encouraging least privilege access by reducing effort to use scoped-down roles
+1. Encouraging a "Fix It" culture, it's easier to do it than put it in the backlog
+1. Auditing who did what, every AWS interaction is associated with a user and can be seen in CloudTrail
