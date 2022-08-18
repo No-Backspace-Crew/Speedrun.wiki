@@ -95,7 +95,7 @@ Now set the **AWS Account Id for Classic** to your account id and **Role** to `s
 
 # Cloudformation
 ```
-#download {"ignoreErrors":true, "saveAs":true, "filename": "speedrun-cfn.yml"}
+#download {"ignoreErrors":true, "saveAs":true, "filename": "speedrun-cfn.yml.txt"}
 AWSTemplateFormatVersion: '2010-09-09'
 Description: Create Speedrun Roles
 
