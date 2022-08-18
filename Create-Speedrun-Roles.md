@@ -11,6 +11,8 @@ To use roles with Speedrun to access the AWS console or get credentials for the 
 
 The following commands will create a role with name `speedrun-account-and-role-linking` that allows Speedrun to call GetRole on roles named speedrun-* in your AWS account. This allows Speedrun to inspect the trust policy on Speedrun roles to get the GitHub users, organizations and teams that can assume a role.  The trust policy only allows Speedrun to assume the role when you are authenticated with **your** GitHub account.  This is how Speedrun proves you have access to the AWS account to register it. Only someone with access to the AWS account can create this role and associate it with **your** GitHub account.
 
+> 🌶️ **Note** If you prefer using Cloudformation to the CLI, follow [these](#cloudformation) instructions, then proceed with [Register your account](#register-account-with-speedrun)
+
 ```
 #copy
 ~~~principalKey=Enable beta {"type":"checkbox", "default":false, "suppress": true, "transform":"value?'betaAndProd':'prod'"}~~~
@@ -94,6 +96,8 @@ Now set the **AWS Account Id for Classic** to your account id and **Role** to `s
 ```
 
 # Cloudformation
+This helper will build a Cloudformation template with the necessary `speedrun-account-and-role-linking`, `speedrun-ReadOnly` and optionally `speedrun-Administrator` roles.  Upload it using the Cloudformation console, then proceed with [register your account](#register-account-with-speedrun)
+
 ```
 #download {"ignoreErrors":true, "saveAs":true, "filename": "speedrun-cfn.yml.txt"}
 AWSTemplateFormatVersion: '2010-09-09'
