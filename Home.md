@@ -1,6 +1,6 @@
 # What is it?
 
-Wikis can tell you how to do something, but they can't do it for you. Speedrun can.  Speedrun is a markdown layer that enhances wikis with the ability to prompt for inputs, run JavaScript code, reference centralized configuration and seamlessly get credentials for authorized users.  Now your wiki is a tool with the context necessary to do what you want with a simple click.
+Documentation can tell you how to do something, but can't do it for you. Speedrun can.  Speedrun is a markdown layer that enhances wikis with the ability to prompt for inputs, run JavaScript code, reference centralized configuration and seamlessly get credentials for authorized users.  Now your wiki is a tool with the context necessary to do what you want with a simple click.
 
 # Why?
 
