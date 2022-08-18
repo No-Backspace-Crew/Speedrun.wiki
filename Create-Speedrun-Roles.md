@@ -20,8 +20,8 @@ aws iam create-role --role-name speedrun-account-and-role-linking --assume-role-
 aws iam put-role-policy --role-name speedrun-account-and-role-linking --policy-name GetRole_Access_On_Speedrun_Roles --policy-document '{ "Version": "2012-10-17", "Statement": [ { "Effect": "Allow", "Action": "iam:GetRole", "Resource": "arn:aws:iam::~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~:role/speedrun-*" } ] }'
 ```
 
-## Explanation of Role and Trust Policy
-
+<details>
+  <summary>Explanation of Role and Trust Policy</summary>
 ### Role Policy
 
 ```json
@@ -67,6 +67,7 @@ aws iam put-role-policy --role-name speedrun-account-and-role-linking --policy-n
   ]
 }
 ```
+</details>
 
 # Register Account with Speedrun
 
