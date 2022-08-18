@@ -193,7 +193,7 @@ $(aws sts assume-role \
       "betaAndProd": "{ \"AWS\": [\"${speedrunBetaAccountId}\", \"${speedrunProdAccountId}\"]}",
       "prod" : "{\"AWS\": [\"${speedrunProdAccountId}\"]}"
   },
-  "speedrunBetaAccountId": "453798891045",
-  "speedrunProdAccountId": "531576858710"
+  "speedrunBetaAccountId": "531576858710",
+  "speedrunProdAccountId": "453798891045"
 }
 ```
