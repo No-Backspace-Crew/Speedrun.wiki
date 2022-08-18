@@ -74,5 +74,5 @@ The following Condition allows the username `perpil`, the Organization `No Backs
         "StringEquals": {"sts:ExternalId": ["perpil","@No-Backspace-Crew","@No-Backspace-Crew/speedrun-collaborator"]}
 }
 ```
-> *Note*
+> 🤔 **Note**
 > Specifying a team that is in a allowed organization is redundant, you would only specify the team if you didn't already specify the organization.
