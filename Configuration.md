@@ -20,7 +20,7 @@ Speedrun uses json called `srConfig` to set the context for a wiki page.  The co
        "account" : "123456789012", //default aws account for all regions in the Sweet Monkey Service
        "serviceShortName" : "SMS", //service variable, it is defined whenever you are using the Sweet Monkey Service
        "logGroup": "/lambda/sweetmonkeyservice-${region}",
-       "regions: {
+       "regions: { //shows up in the region dropdown, if there are no regions, there is no region dropdown
          "us-east-1" : { //aws region or partition this config is for, shows up in the region dropdown
             "account" : "234567890123", //region specific aws account for the Sweet Monkey Service in us-east-1
             "logGroup": "/lambda/sweetmonkeyservice" //override the service variable to not include -${region}
