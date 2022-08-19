@@ -7,7 +7,7 @@ Speedrun uses json called `srConfig` to set the context for a wiki page.  The co
 #srConfig
 {
   "role" : "ReadOnly", //this is a global variable, it is available to all templates, services and wiki entries.
-                       //role must be defined at some level to use federate or copy.withCredentials
+                       //"role" must be defined at some level to use federate or copy.withCredentials
   "templates" : {
     "AnnotatedCopy" : { //the template name
         "type" : "copy", //one of copy, federate, link, download
@@ -19,6 +19,7 @@ Speedrun uses json called `srConfig` to set the context for a wiki page.  The co
   "services" : {
     "SweetMonkeyService" : { //will add a service to the dropdown called Sweet Monkey Service
        "account" : "123456789012", //default aws account for all regions in the Sweet Monkey Service
+                                   //"account" must be defined at some level to use federate or copy.withCredentials
        "serviceShortName" : "SMS", //service variable, it is defined whenever you are using the Sweet Monkey Service
        "logGroup": "/lambda/sweetmonkeyservice-${region}",
        "regions: { //shows up in the region dropdown, if there are no regions, there is no region dropdown
