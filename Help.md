@@ -28,7 +28,7 @@ Templates live in the `templates` section of the config.  They have a `name`, `t
 {
    "templates" : {
        "name" : {
-           "type" : "copy|federate|link",
+           "type" : "copy|federate|link|download",
            "value" : "template content use ${content} to reference wiki content"
        }
    },
