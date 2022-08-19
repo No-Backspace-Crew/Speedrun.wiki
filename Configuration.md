@@ -26,6 +26,7 @@ Speedrun uses json called `srConfig` to set the context for a wiki page.  The co
        },
        "us-west-2" : { //this adds us-west-2 to the region dropdown and uses the service defaults for account, serviceShortName and logGroup
        }
+    }
   }
 }
 ```
