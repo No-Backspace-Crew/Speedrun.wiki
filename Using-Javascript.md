@@ -64,7 +64,7 @@ To define a function with multiple arguments specify `args` containing an array 
 ```
 
 # Multiline javascript
-This is a sample of how to use multiline javascript. You can use ` `` ` within a `${}`. Click the code tab to see exact code.
+This is a sample of how to use multiline javascript. You can use ` `` ` ([Template string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) syntax) within a `${}`. Click the code tab to see exact code.
 ```
 #copy
 ~~~multiline=Multiline? {"type":"checkbox","suppress":"true"}~~~
