@@ -13,7 +13,7 @@ You can add inline configuration to a page by adding a `#srConfig` code block.
 ```
 ````
 
-# Transcluded configuration
+## Transcluded configuration
 You can transclude configuration from another page by setting the `transclude` variable.
 ````
 #copy {"stripComments":false}
