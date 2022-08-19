@@ -2,6 +2,7 @@ Speedrun uses json called `srConfig` to set the context for a wiki page.  The co
 
 # Annotated srConfig Spec
 ```
+#copy.raw {"stripComments": true}
 #srConfig
 {
   "role" : "ReadOnly", //this is a global variable, it is available to all templates, services and wiki entries.
