@@ -1,10 +1,10 @@
 Speedrun uses json called `srConfig` to set the context for a wiki page.  The configuration contains any templates, services, variables and functions to expose on a page.
 
 # Adding configuration to a page
+> 💡 **Note** If you include multiple `srConfig` configurations on the same page, they are overlayed in the order they appear on the page.
+
 ## Inline configuration
 You can add inline configuration to a page by adding a `#srConfig` code block.
-
-> 💡 **Note** If you include multiple `srConfig` configurations on the same page, they are overlayed in the order they appear on the page.
 
 ````
 #copy {"stripComments":false}
