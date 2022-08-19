@@ -22,9 +22,8 @@ You can transclude configuration from another page by setting the `transclude` v
 ```
 ````
 
-It supports transcluding multiple pages.
+It supports transcluding multiple pages if you use array syntax
 
-You can transclude configuration from another page by setting the `transclude` variable.
 ````
 #copy {"stripComments":false}
 ```
