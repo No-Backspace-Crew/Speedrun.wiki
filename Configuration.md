@@ -30,3 +30,15 @@ It supports transcluding multiple pages if you use array syntax
 #srConfig {"transclude" : ["S3Templates", "TeamConfiguration"]}
 ```
 ````
+
+It supports transcluding pages and inline configuration too
+
+````
+#copy {"stripComments":false}
+```
+#srConfig {"transclude" : "TeamConfiguration"}
+{
+  //Page specific configuration
+}
+```
+````
