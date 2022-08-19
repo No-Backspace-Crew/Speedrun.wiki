@@ -191,8 +191,6 @@ $(aws sts assume-role \
 --query "Credentials.[AccessKeyId,SecretAccessKey,SessionToken]" \
 --output text))
 ```
-
-# Page Configuration
 ```
 #srConfig
 {
