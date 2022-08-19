@@ -110,7 +110,7 @@ To extend the service `Speedrun` to add an additional service called `Speedrun A
 }
 ```
 
-It works for multiple levels, so if you define services `Speedrun`, `Speedrun.SpeedrunFederate` and `Speedrun.SpeedrunFederate.SpeedrunFederateAdmin`, `Speedrun`, `Speedrun Federate` and `Speedrun Federate Admin` will show up in the service dropdown.  `Speedrun` will display as `Speedrun` in the dropdown and have config for `Speedrun`. Speedrun.SpeedrunFederate will display as `Speedrun Federate` in the dropdown and have config for `Speedrun` overlayed with `Speedrun.SpeedrunFederate`. `Speedrun.SpeedrunFederate.SpeedrunFederateAdmin` will display as `Speedrun Federate Admin` in the dropdown and have config for `Speedrun` overlayed with `Speedrun.SpeedrunFederate` overlayed with `SpeedrunFederateAdmin`
+It works for multiple levels, so if you define services `Speedrun`, `Speedrun.SpeedrunFederate` and `Speedrun.SpeedrunFederate.SpeedrunFederateAdmin`, `Speedrun`, `Speedrun Federate` and `Speedrun Federate Admin` will show up in the service dropdown.  `Speedrun` will display as `Speedrun` in the dropdown and have config for `Speedrun`. `Speedrun.SpeedrunFederate` will display as `Speedrun Federate` in the dropdown and have config for `Speedrun` overlayed with `Speedrun.SpeedrunFederate`. `Speedrun.SpeedrunFederate.SpeedrunFederateAdmin` will display as `Speedrun Federate Admin` in the dropdown and have config for `Speedrun` overlayed with `Speedrun.SpeedrunFederate` overlayed with `SpeedrunFederateAdmin`
 
 # Composing a template from multiple templates
 
