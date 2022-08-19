@@ -1,5 +1,5 @@
 # Usage
-Javascript can be used to transform inputs, generate strings, manipulate content and access variables.  Anything between `${}` is interpolated as a [Template string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) Everything between `${}` must be on 1 line unless you've wrapped it with ``.
+Javascript can be used to transform inputs, generate strings, manipulate content and access variables.  Anything between `${}` is interpolated as a [Template string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) Everything between `${}` must be on 1 line unless it's in the wiki entry and you've wrapped it with ``.
 
 # Variables
 Interpolate a variable with `${variableName}`
@@ -61,4 +61,14 @@ To define a function with multiple arguments specify `args` containing an array 
     "args" : ["str1","str2"],
     "body" : "return str1 + str2"
 }
+```
+
+# Multiline javascript
+```
+#copy
+~~~multiline=Multiline? {"type":"checkbox","suppress"="true"}~~~
+${multiline?`This
+is
+some
+beautiful multiline content`:'One line'}
 ```
