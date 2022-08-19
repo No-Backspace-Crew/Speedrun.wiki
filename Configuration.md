@@ -7,7 +7,7 @@ Speedrun uses json called `srConfig` to set the context for a wiki page.  The co
 #srConfig
 {
   "role" : "ReadOnly", //this is a global variable, it is available to all templates, services and wiki entries.
-  "templates" : 
+  "templates" : {
     "AnnotatedCopy" : { //the template name
         "type" : "copy", //one of copy, federate, link, download
         "value" : "${header}${content}", //value of the template, here it will append the header with wiki content.
