@@ -66,7 +66,7 @@ To define a function with multiple arguments specify `args` containing an array 
 # Multiline javascript
 ```
 #copy
-~~~multiline=Multiline? {"type":"checkbox","suppress"="true"}~~~
+~~~multiline=Multiline? {"type":"checkbox","suppress":"true"}~~~
 ${multiline?`This
 is
 some
