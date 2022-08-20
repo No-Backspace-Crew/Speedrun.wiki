@@ -20,7 +20,7 @@ so that all you need to put on your wiki to is the template name, a table name a
 ```
 
 ### Syntax
-Templates live in the `templates` section of the config.  They have a `name`, `type` (one of copy, federate, or link) and `value` (the template content).  Variables defined in the template other than `type` and `value` are available when the template is used.
+Templates live in the `templates` section of the config.  They have a `name`, `type` (one of copy, federate, download, or link) and `value` (the template content).  Variables defined in the template other than `type` and `value` are available when the template is used.
 
 ```
 #copy.raw {"stripComments":true}
