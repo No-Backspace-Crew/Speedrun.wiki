@@ -69,3 +69,18 @@ If set to `true`, it will replace the prompt with an empty string instead of the
 |default|valid values
 |---|---
 |false|true\|false
+
+## cast
+The return value of a prompt is always a `String`, if you are assigning it to a variable, it is possible to cast it to another type that is easier to work with.
+
+|default|valid values
+|---|---
+|undefined|"json" \| "Number" \| "Boolean" \| "dayjs" \| "dayjs.utc"
+
+|cast|implementation
+|---|---
+|json|`parseJSON(value)`
+|Number|`Number(value)`
+|Boolean|`(String(value).toLowerCase() == "true"
+|dayjs|`dayjs(_.isNumeric(value) ? _.toNumber(value)*1000 : value)`
+|dayjs.utc|`dayjs.utc(_.isNumeric(value) ? _.toNumber(value)*1000 : value);`
