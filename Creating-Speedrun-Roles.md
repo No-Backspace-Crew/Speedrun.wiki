@@ -2,7 +2,7 @@
 Using roles with Speedrun to access the AWS console or get credentials for the CLI requires you to create roles and make api calls to register them with Speedrun.
 1. [Create a Speedrun linking role](#create-a-role-to-prove-access-of-aws-account) to prove you have access to an AWS account
 1. [Register your AWS account](#register-account-with-speedrun) with Speedrun. 
-2. [Create Speedrun IAM roles](#create-role-for-use-with-speedrun) that specify the GitHub users, organizations and teams who can assume the role and what AWS resources and actions they can access.
+2. [Create Speedrun IAM roles](#create-role-for-use-with-speedrun) that specify the GitHub Organizations, Teams and Users who can assume the role and what AWS resources and actions they can access.
 
 > 💡 **Note**
 > To run the following commands, use the AWS CLI with credentials that allow `iam:create-role`, `iam:put-role-policy` and `iam:attach-role-policy` actions.  If you don't know your AWS Account Id, follow [these instructions](#getting-your-aws-account-id).
