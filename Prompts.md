@@ -68,7 +68,7 @@ Set the valid options in the select.  `type` must be set to select.  Options sup
 If set to `true`, it will replace the prompt with an empty string instead of the value the user entered.  If it is on a line of its own, it will omit the line from the output.
 |default|valid values
 |---|---
-|false|true\|false
+|false|true \| false
 
 ## cast
 The return value of a prompt is always a `String`, if you are assigning it to a variable, it is possible to cast it to another type that is easier to work with.
