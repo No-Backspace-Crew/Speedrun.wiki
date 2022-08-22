@@ -19,7 +19,7 @@ Hello ~~~What is your name?~~~
 ```
 
 # Assigning a prompt to a variable
-To assign a prompt to a variable that you can reference, prefix the prompt name with `variableName=`.  For example `~~~name=What is your name?~~~`.  It does some hoisting on the variable when it is evaluated so it can be used before (or after) it is defined.
+You can optionally assign a prompt to a variable. To do this, prefix the prompt name with `variableName=`.  For example `~~~name=What is your name?~~~`, will replace the prompt with what you enter and set the variable `name` to it.  It does some hoisting on the variable so it can be used before (or after) it is defined.
 
 ## Example
 
@@ -29,7 +29,7 @@ This:
 #copy.raw.noPrompts
 ```
 #copy
-If I wanted to get your attention I'd say '${name.toUpperCase()}!!!!'
+If I wanted to get your attention I'd say ${name.toUpperCase()}!!!!
 Otherwise I'd simply call you ~~~name=What is your name?~~~
 ```
 ````
@@ -38,6 +38,13 @@ Produces this, which will prompt you for your name, assign it to a variable and 
 
 ```
 #copy
-If I wanted to get your attention I'd say '${name.toUpperCase()}!!!!'
+If I wanted to get your attention I'd say ${name.toUpperCase()}!!!!
 Otherwise I'd simply call you ~~~name=What is your name?~~~
+```
+
+# Prompt Options
+To change the type of the prompt (i.e. dropdown or checkbox), set default values, transforms and other options enter json after the prompt name.  ~~~What is your name? {"default":"${user}"}~~~
+
+```
+
 ```
