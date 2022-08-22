@@ -45,10 +45,27 @@ Otherwise I'd simply call you ~~~name=What is your name?~~~
 # Prompt Options
 To change the prompt type, set default values, transforms and other options enter json after the prompt name.  `~~~What is your name? {"default":"${user}"}~~~`
 
-```
+## type
+Changes the type of input. It can be set to `checkbox`, `textarea`, `select` or `text`.
+|default|valid values
+|---|---
+|"text"|"checkbox" \| "textarea" \| "text" \| "select"
+
+>💡 **Note**
+> `select` requires you also set the `options` parameter
+
+
+## options
+Set the valid options in the select.  `type` must be set to select.  Options supports both maps and arrays of options.
+|default|valid values
+|---|---
+|undefined|["option1","option2",...] \| {"option1":"value1","option2":"value2"}
+
+>💡 **Note**
+> template literal `${}` content is allowed in both options and values.  It can even reference an array or map in your configuration.
+
 ## suppress
 If set to `true`, it will replace the prompt with an empty string instead of the value the user entered.  If it is on a line of its own, it will omit the line from the output.
 |default|valid values
 |---|---
 |false|true\|false
-```
