@@ -81,6 +81,6 @@ The return value of a prompt is always a `String`, if you are assigning it to a 
 |---|---
 |json|`parseJSON(value)`
 |Number|`Number(value)`
-|Boolean|`(String(value).toLowerCase() == "true"
+|Boolean|`(String(value).toLowerCase() == "true"`
 |dayjs|`dayjs(_.isNumeric(value) ? _.toNumber(value)*1000 : value)`
-|dayjs.utc|`dayjs.utc(_.isNumeric(value) ? _.toNumber(value)*1000 : value);`
+|dayjs.utc|`dayjs.utc(_.isNumeric(value) ? _.toNumber(value)*1000 : value)`
