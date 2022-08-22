@@ -21,7 +21,7 @@ Hello ~~~What is your name?~~~
 ```
 
 # Assigning a prompt to a variable
-To assign a prompt to a variable that you can reference, prefix the prompt name with `variableName=`.  For example `~~~name=What is your name?~~~`.
+To assign a prompt to a variable that you can reference, prefix the prompt name with `variableName=`.  For example `~~~name=What is your name?~~~`.  It does some hoisting on the variable when it is evaluated so it can be used before (or after) it is defined.
 
 ## Example
 
