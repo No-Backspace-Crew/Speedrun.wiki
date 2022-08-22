@@ -1,4 +1,4 @@
-Speedrun uses json called `srConfig` to set the context for a wiki page.  The configuration contains any [[templates|Templates]], services, variables and [[functions|Using-Javascript#writing-your-own-functions]] to expose on a page.
+Speedrun uses json called `srConfig` to set the context for a wiki page.  The configuration contains any [[templates|Templates]], services, [[variables|Using-Javascript#variables]] and [[functions|Using-Javascript#writing-your-own-functions]] for the page.
 
 # Annotated srConfig Specification
 ````
