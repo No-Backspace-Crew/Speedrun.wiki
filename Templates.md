@@ -39,7 +39,7 @@ Templates live in the `templates` section of the config.  They have a `name`, `t
            "regions" : {
                "us-east-1" : {
                    //config for us-east-1 region goes here
-               }
+               },
                "aws" : {
                    //config for aws partition goes here
                }
