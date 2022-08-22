@@ -43,8 +43,12 @@ Otherwise I'd simply call you ~~~name=What is your name?~~~
 ```
 
 # Prompt Options
-To change the type of the prompt (i.e. dropdown or checkbox), set default values, transforms and other options enter json after the prompt name.  ~~~What is your name? {"default":"${user}"}~~~
+To change the prompt type, set default values, transforms and other options enter json after the prompt name.  `~~~What is your name? {"default":"${user}"}~~~`
 
 ```
-
+## suppress
+If set to `true`, it will replace the prompt with an empty string instead of the value the user entered.  If it is on a line of its own, it will omit the line from the output.
+|default|valid values
+|---|---
+|false|true\|false
 ```
