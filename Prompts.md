@@ -8,15 +8,13 @@ This:
 #copy.raw.noPrompts
 ```
 #copy
-//this will prompt you for your name, then copy your name to the clipboard
 Hello ~~~What is your name?~~~
 ```
 ````
-Produces this:
+Produces this, which will prompt you for your name, then copy your name to the clipboard:
 
 ```
 #copy
-//this will prompt you for your name, then copy your name to the clipboard
 Hello ~~~What is your name?~~~
 ```
 
@@ -36,7 +34,7 @@ Otherwise I'd simply call you ~~~name=What is your name?~~~
 ```
 ````
 
-Produces:
+Produces this, which will prompt you for your name, assign it to a variable and make it uppercase:
 
 ```
 #copy
