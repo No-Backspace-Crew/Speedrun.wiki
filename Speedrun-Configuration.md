@@ -35,6 +35,7 @@ Speedrun uses json called `srConfig` to set the context for a wiki page.  The co
 ```
 ````
 
+
 # Adding configuration to a page
 > 💡 **Note** If you include multiple `srConfig` configurations on the same page, they are overlayed in the order they appear on the page.
 
