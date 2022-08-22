@@ -6,6 +6,16 @@ Documentation can tell you how to do something, but can't do it for you. Speedru
 
 When you document how to do something, you are only getting someone half-way there.  Someone can find your steps and follow them, but they are still responsible for setting up their environment, getting credentials, and replacing inputs.  Any mistakes and they have lost time.  You can create a tool that makes it easier, but you need to deploy it, patch libraries and manage hosting infrastructure.  Speedrun gets your customers the whole way there by enabling you to build documentation and tools at the same time with instant, serverless hosting.
 
+# When?
+
+```mermaid
+flowchart TD
+    A[Build a tool] --> B{Do you want to do it fast?}
+    B -- Yes --> C
+    C[Use Speedrun]
+    B -- No --> C
+```
+
 # Use Cases
 1. Creating executable runbooks
 1. Dynamically deeplinking into the AWS console or any website
