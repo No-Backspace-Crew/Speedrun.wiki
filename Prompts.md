@@ -51,8 +51,8 @@ Changes the type of input. It can be set to `checkbox`, `textarea`, `select` or 
 |---|---
 |"text"|"checkbox" \| "textarea" \| "text" \| "select"
 
->💡 **Note**
-> `select` requires you also set the `options` parameter
+> ⚠️ **Note**
+> `select` requires you also set the `options` parameter below
 
 
 ## options
