@@ -70,7 +70,7 @@ If set to `true`, it will replace the prompt with an empty string instead of the
 |---|---
 |false|true \| false
 ## transform
-Apply javascript code to input before replacing or assigning text content.  The value entered by the user is entered as `value`.
+Apply javascript code to input before replacing or assigning text content.  The value entered by the user is referenced as `value`.
 |default|valid values
 |---|---
 |undefined|<any javascript with value as input> i.e. "value.toUpperCase()" or || "stripNewLines(value)"
