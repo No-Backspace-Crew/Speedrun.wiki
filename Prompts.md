@@ -1,5 +1,5 @@
 # Overview
-To prompt for an input, surround the prompt with tildes `~~~What is your name?~~~`. This will prompt the user with "What is your name?" and replace the prompt with what they enter.  Prompts can be in a wiki entry and in a template.
+To prompt for an input, surround the prompt with tildes `~~~What is your name?~~~`. This will prompt the user with `What is your name?` and replace the prompt with what they enter.  Prompts can be in a wiki entry and in a template.
 
 ## Example
 This:
