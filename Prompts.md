@@ -69,9 +69,17 @@ If set to `true`, it will replace the prompt with an empty string instead of the
 |default|valid values
 |---|---
 |false|true \| false
+## transform
+Apply javascript code to input before replacing or assigning text content.  The value entered by the user is entered as `value`.
+|default|valid values
+|---|---
+|undefined|<any javascript with value as input> i.e. "value.toUpperCase()" or || "stripNewLines(value)"
+
+>💡 **Note**
+> The value of is treated as a template literal, no need to wrap it with `${}`
 
 ## cast
-The return value of a prompt is always a `String`, if you are assigning it to a variable, it is possible to cast it to another type that is easier to work with.
+The return value of a prompt is always a `String`, if you are assigning it to a variable, it is possible to cast it to another type that is easier to work with.  Transforms are applied before casts.
 
 |default|valid values
 |---|---
@@ -84,3 +92,4 @@ The return value of a prompt is always a `String`, if you are assigning it to a 
 |Boolean|`(String(value).toLowerCase() == "true"`
 |dayjs|`dayjs(_.isNumeric(value) ? _.toNumber(value)*1000 : value)`
 |dayjs.utc|`dayjs.utc(_.isNumeric(value) ? _.toNumber(value)*1000 : value)`
+
