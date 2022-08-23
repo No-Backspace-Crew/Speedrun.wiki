@@ -23,3 +23,41 @@ The template name is on the first new line and is prefixed by a #.
 Some content to copy
 ```
 ````
+
+# Comments
+## Trailing comments
+At least one character of whitespace followed by `//` followed by the comment at the end of a line is a trailing comment.  Just the whitespace and comment are removed from the output.
+
+```
+#copy
+{
+   "This" : "is",
+   "Some" : "json" //this is a trailing comment that will be removed
+}
+```
+
+## Whole line comments
+Any line that is optional whitespace followed by `//` followed by the comment is a whole line comment.  The whole line is removed.
+
+```
+#copy
+//This is whole line comment and will be removed
+  //This is also a whole line comment and will be removed
+This is not a comment
+```
+
+## Escaping comments
+Use the html code `&#47;` instead of a `/` so it will not be processed.
+```
+#copy
+/&#47One slash is escaped so it is not a comment
+```
+
+
+## Leaving comments in the output
+Set the variable `"stripComments":false`
+
+```
+#copy {"stripComments":false}
+//This comment will be left in
+```
