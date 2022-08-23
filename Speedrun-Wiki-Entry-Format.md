@@ -14,7 +14,7 @@ Hi there, ${bigUser} //this is the wiki content
 ````
 
 # The template name
-The template name is on the first new line and is prefixed by a #.
+The template name is on the first new line and is prefixed by a #.  In the example below the template is the `copy` template.
 
 ````
 #copy.raw {"stripComments":true}
