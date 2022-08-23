@@ -1,5 +1,5 @@
 # Overview
-Speedrun looks for code blocks wrapped with the \`\`\` code fences on wikis to determine what to do.  Each wiki entry is made up of a template, optional service, optional entry variables and optional content.
+Speedrun looks for code blocks wrapped with the ` ``` ` code fences on wikis to determine what to do.  Each wiki entry is made up of a template, optional service, optional entry variables and optional content.
 
 ````
 #copy.raw {"stripComments":true}
