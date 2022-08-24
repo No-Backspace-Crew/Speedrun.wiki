@@ -24,7 +24,7 @@ Aside from the standard Javascript functions like `String.toLowerCase()` there a
 |Function|Description|Parameters|Example
 |---|---|---|---
 |arrayify|Converts a string or array into an array|str \|\| [str]|`arrayify("str") = ["str"]`<br>`arrayify(["str","str2"])` = `["str","str2"]`
-|bashEscapeForSingleQuotes|Escapes single quotes for Bash shells|str|`bashEscapeForSingleQuotes("echo \"It'sa me Mario\"")` = `"echo \"It'\'s'a me Mario\""`
+|bashEscapeForSingleQuotes|Escapes single quotes for Bash shells|str|`"echo '${bashEscapeForSingleQuotes("It'sa me Mario")'"` = `"echo \"It'\'s'a me Mario\""`
 |dayjs|The [day.js](https://day.js.org/) library|See docs|`dayjs().format()` = `"2022-08-17T15:02:17-07:00"`
 |encodeCloudWatchInsightsParam|Encodes a string for usages as a parameter in a Cloudwatch Insights url|str|`encodeCloudWatchInsightsParam("/lambda/speedrun-federation")` = `"\*2flambda\*2fspeedrun-api"`
 |encodeCloudWatchURL|Encodes a string for usages as a parameter in a Cloudwatch url|str|`encodeCloudWatchuRL("/lambda/speedrun-federation")` = `"$252Faws$252Flambda$252Fspeedrun-federation-dev"`
