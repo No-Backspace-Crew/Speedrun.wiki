@@ -9,4 +9,12 @@
 
 # Using it with AWS credentials
 
+## Installing srinit
+srinit is a command line tool that authenticates you with GitHub so you can assume speedrun roles you have permissions to
+
+```
+#copy
+python3 -m pip install --extra-index-url https://speedrun.nobackspacecrew.com/packages srinit
+```
+
 # How it works
