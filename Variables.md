@@ -6,10 +6,10 @@ If the role you are using contains the word admin, full or write the button will
 Sometimes you don't want to interpolate anything in the wiki body. In that case set the variable "raw" : true
 and it won't replace anything within the interpolation braces: ${} . If you want it to attempt to interpolate stuff between the interpolation braces but not fail if it encounters an error and leave the content as is, set the variable "ignoreErrors" : true
 
-> 💡 **Note** Alternatively you can add .raw to your template name when you use it to automatically set `raw` to true
+> 💡 **Note** Alternatively you can add `.raw` to your template name when you use it to automatically set `raw` to `true`
 
 # Turning off prompts
 
 To turn off prompt evaluation, set `"noPrompts":true` it will leave them as is.
 
-> 💡 **Note** Alternatively you can add .noPrompts to your template name when you use it to automatically set the `noPrompts` to true
+> 💡 **Note** Alternatively you can add `.noPrompts` to your template name when you use it to automatically set `noPrompts` to `true`
