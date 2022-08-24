@@ -1,0 +1,2 @@
+# Setting button danger
+If the role you are using contains the word admin, full or write the button will be red, indicating this is more dangerous.  If your role doesn't contain those words and you want to make the button red, force it with  `"danger": true`
