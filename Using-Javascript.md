@@ -73,3 +73,7 @@ is
 some
 beautiful multiline content`:'One line'}
 ```
+
+# Default values
+If you want use a default only if a variable is not defined use this syntax:
+`${typeof start === 'undefined' ? '-3600' : start}`
