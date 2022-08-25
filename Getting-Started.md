@@ -9,8 +9,8 @@
 
 # Using it with AWS credentials
 
-## Installing srinit
-srinit is a command line tool that authenticates you with GitHub so you can assume speedrun roles you have permissions to
+## Installing `srinit`
+`srinit` is a command line tool that authenticates you with GitHub so you can assume speedrun roles you have permissions to
 
 ```
 #copy
