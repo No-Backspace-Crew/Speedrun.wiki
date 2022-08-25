@@ -9,7 +9,10 @@
 
 # Using it with AWS credentials
 
-## Installing `srinit`
+## Create Speedrun Roles
+Follow [this wiki](Creating-Speedrun-Roles) to create the necessary Speedrun roles and to register your AWS account
+
+## Install `srinit`
 `srinit` is a command line tool that authenticates you with GitHub so you can assume speedrun roles you have permissions to
 
 ```
