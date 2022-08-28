@@ -37,6 +37,29 @@ Speedrun uses json called `srConfig` to set the context for a wiki page.  The co
 ```
 ````
 
+# Create Configuration Wiki
+This will create a new wiki
+```
+#NewGitHubWiki {"title":"Speedrun Configuration"}
+~~~GitHub Organization {"default":"${user}"}~~~
+~~~GitHub Repository {"default":"${user}"}~~~
+#srConfig
+{
+  "role" : "~~~Role Name {"default":"ReadOnly"}~~~",
+  "templates" : {
+  },
+  "services" : {
+    "~~~Service Name~~~" : { //will add a service to the dropdown called Sweet Monkey Service
+       "regions: { //shows up in the region dropdown, if there are no regions, there is no region dropdown
+         "~~~Region {"type":"select","options":["us-east-1","us-west-2","us-east-2","us-west-1"]}~~~" : {
+            "account" : "~~~Service Account Id~~~"
+         }
+       }
+     }
+  }
+}
+```
+
 # Adding configuration to a page
 > 💡 **Note** If you include multiple `srConfig` configurations on the same page, they are overlayed in the order they appear on the page.
 
