@@ -17,7 +17,7 @@ To federate into the AWS console, use the `#federate` or `#federateService` temp
 Or this:
 ```
 #federate
-/s3/home
+/s3/home?region=${region}
 ```
 
 ## Requesting CLI credentials with a template
