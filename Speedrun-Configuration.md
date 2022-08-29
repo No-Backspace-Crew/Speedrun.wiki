@@ -61,6 +61,14 @@ This will create a new wiki
 }
 ```
 ````
+# Edit Configuration Wiki
+This will edit an existing wiki
+
+```
+#EditGitHubWiki {"title":"Speedrun Configuration"}
+~~~org=GitHub Organization {"default":"${user}", "suppress":true}~~~
+~~~repo=GitHub Repository {"default":"${user}", "suppress":true}~~~
+```
 
 # Adding configuration to a page
 > 💡 **Note** If you include multiple `srConfig` configurations on the same page, they are overlayed in the order they appear on the page.
