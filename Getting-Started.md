@@ -52,7 +52,7 @@ Speedrun takes a template that defines what you want it to do, populates it and 
 
 1. **Wiki content** Wiki content, referenced by ${content} is what you put in your code fence.  It can be any text content including things like json, a url, prompts and javascript code.
 2. **Prompts** Prompts prompt the user for input.  By default, they are set to what was entered last time the user was prompted for the same thing.
-3. **Credentials**
+3. **Credentials** Speedrun is operates as a credentials broker, if the authenticated GitHub user is authorized to assume your Speedrun Roles, it can get the credentials necessary to do something on the wiki.
 4. **Configuration** Configuration defines things like what AWS accounts and roles to use, what your services are called and any configuration you want to associate with your services like the log groups they use, or the stage.
 5. **Javascript** Javascript is used to manipulate inputs, reference configuration and set default values.
 
