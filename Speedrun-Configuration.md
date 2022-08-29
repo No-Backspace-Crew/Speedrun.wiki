@@ -37,7 +37,7 @@ Speedrun uses json called `srConfig` to set the context for a wiki page.  The co
 ```
 ````
 
-# Create Configuration Wiki
+# Edit existing configuration Wiki
 This will create a new wiki
 ````
 #NewGitHubWiki {"title":"Speedrun Configuration"}
