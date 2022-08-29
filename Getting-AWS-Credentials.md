@@ -7,6 +7,19 @@ Getting AWS credentials requires you to either have configured your personal AWS
 1. First install [[srinit|Getting-Started#install-srinit]])
 2. Each day run `srinit` once to authenticate your account.
 
+## Federating into the AWS Console
+To federate into the AWS console, use the `#federate` or `#federateService` template.  To use federate, you must set the value of `path` or the wiki content to the path in the AWS console.  For example to federate into S3, you could either do this.
+
+```
+#federate {"path":"s3"}
+```
+
+Or this:
+```
+#federate
+/s3/home
+```
+
 ## Requesting CLI credentials with a template
 To wrap a command with credentials, either set `"credentials": true` in your template or add the `.withCreds` extension when you use the template i.e. use `#copy.withCreds`
 
