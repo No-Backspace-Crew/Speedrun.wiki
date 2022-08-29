@@ -51,7 +51,7 @@ This will create a new wiki
   },
   "services" : {
     "~~~Service Name~~~" : {
-       "regions: {
+       "regions": {
          "~~~Region {"type":"select","options":["us-east-1","us-west-2","us-east-2","us-west-1"]}~~~" : {
             "account" : "~~~Service Account Id~~~"
          }
