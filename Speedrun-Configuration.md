@@ -39,10 +39,11 @@ Speedrun uses json called `srConfig` to set the context for a wiki page.  The co
 
 # Create Configuration Wiki
 This will create a new wiki
-```
+````
 #NewGitHubWiki {"title":"Speedrun Configuration"}
 ~~~org=GitHub Organization {"default":"${user}", "suppress":true}~~~
 ~~~repo=GitHub Repository {"default":"${user}", "suppress":true}~~~
+```
 #srConfig
 {
   "role" : "~~~Role Name {"default":"ReadOnly"}~~~",
@@ -59,6 +60,7 @@ This will create a new wiki
   }
 }
 ```
+````
 
 # Adding configuration to a page
 > 💡 **Note** If you include multiple `srConfig` configurations on the same page, they are overlayed in the order they appear on the page.
