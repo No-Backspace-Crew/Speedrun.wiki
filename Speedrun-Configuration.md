@@ -37,12 +37,12 @@ Speedrun uses json called `srConfig` to set the context for a wiki page.  The co
 ```
 ````
 
-# Edit existing configuration Wiki
+# Create a new configuration Wiki
 This will create a new wiki
 ````
 #NewGitHubWiki {"title":"Speedrun Configuration"}
-~~~org=GitHub Organization {"default":"${user}", "suppress":true}~~~
-~~~repo=GitHub Repository {"default":"${user}", "suppress":true}~~~
+~~~org=GitHub Organization {"default":"${user}", "suppress":true, "transform":"slugify(value)"}~~~
+~~~repo=GitHub Repository {"default":"${user}", "suppress":true, "transform":"slugify(value)"}~~~
 ```
 #srConfig
 {
@@ -62,12 +62,12 @@ This will create a new wiki
 ```
 ````
 # Edit Configuration Wiki
-This will edit an existing wiki
+This will edit an existing Speedrun Configuration wiki
 
 ```
 #EditGitHubWiki {"title":"Speedrun Configuration"}
-~~~org=GitHub Organization {"default":"${user}", "suppress":true}~~~
-~~~repo=GitHub Repository {"default":"${user}", "suppress":true}~~~
+~~~org=GitHub Organization {"default":"${user}", "suppress":true, "transform":"slugify(value)"}~~~
+~~~repo=GitHub Repository {"default":"${user}", "suppress":true, "transform":"slugify(value)"}~~~
 ```
 
 # Adding configuration to a page
