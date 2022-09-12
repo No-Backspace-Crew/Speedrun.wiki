@@ -5,6 +5,8 @@
 
 # See some examples
 
+TBD
+
 # Learn the basics
 ## Using a template
 A template reduces the amount of code you need to write to do something.  Surround your content with code fences, put the #template you want to use on a new line and enter your content.  This will use the copy template to copy something to the clipboard.
