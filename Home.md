@@ -1,3 +1,5 @@
+<img alt="Speedrun" src="https://speedrun.nobackspacecrew.com/images/speedrun.png" align="right">
+
 # What is it?
 
 Documentation can tell you how to do something, but can't do it for you. Speedrun can.  Speedrun is a power up for GitHub markdown that infuses GitHub wikis with the ability to [[prompt for inputs|Prompts]], [[run JavaScript code|Using-Javascript]], reference [[centralized configuration|Speedrun-Configuration]] and seamlessly [[get credentials|Getting-AWS-Credentials]] for authorized users.  Now your wiki is a tool with the context necessary to do what you want with a simple click.
