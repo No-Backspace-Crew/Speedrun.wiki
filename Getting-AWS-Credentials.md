@@ -4,7 +4,7 @@ Getting AWS credentials requires you to either have configured your personal AWS
 # Getting CLI credentials
 > **Note** Getting CLI credentials requires that you have a working version of `perl` installed on your computer and a `bash` or `zsh` like shell.  If you don't have this setup, you can use [AWS CloudShell](https://aws.amazon.com/cloudshell/)
 
-1. First install [[srinit|Getting-Started#install-srinit]])
+1. First install [[srinit|Getting-Started#install-srinit]]
 2. Each day run `srinit` once to authenticate your account.
 
 ## Federating into the AWS Console
