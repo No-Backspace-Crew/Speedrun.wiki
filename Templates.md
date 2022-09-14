@@ -52,10 +52,10 @@ Templates live in the `templates` section of the config.  They have a `name`, `t
 ### Template Types
 
 #### federate
-Federate is used to federate to a path in the AWS console in an IAM role
+Federate is used to federate to a path in the AWS console in an IAM role. An example would be to go to a specific AWS Step Machine execution using a role.
 #### link
-Link is used to deeplink to a url
+Link is used to deeplink to a url.  An example would be to link to a specific YouTube video.
 #### download
-Download is used to build a file and download it
+Download is used to build a file and download it.  An example would be to build a CloudFormation template.
 #### copy
-Copy is used to copy something to the clipboard.  If you need to get credentials and copy, use [[these instructions|Getting-AWS-Credentials#requesting-cli-credentials-with-a-template]]
+Copy is used to copy something to the clipboard.  An example would be to build a command line.  If you need to get credentials **and** copy, use [[these instructions|Getting-AWS-Credentials#requesting-cli-credentials-with-a-template]]
