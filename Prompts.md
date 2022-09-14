@@ -59,7 +59,7 @@ Changes the type of input. It can be set to `checkbox`, `textarea`, `select` or 
 Set the valid options in the select.  `type` must be set to `select`.  Options supports both maps and arrays of options.
 |default|valid values
 |---|---
-|undefined|["option1","option2",...] \| {"option1":"value1","option2":"value2"}
+|`undefined`|`["option1","option2",...]` \| `{"option1":"value1","option2":"value2"}`
 
 >💡 **Note**
 > template literal `${}` content is allowed in both options and values.  It can even reference an array or map in your configuration.
@@ -68,12 +68,12 @@ Set the valid options in the select.  `type` must be set to `select`.  Options s
 If set to `true`, it will replace the prompt with an empty string instead of the value the user entered.  If it is on a line of its own, it will omit the line from the output.
 |default|valid values
 |---|---
-|false|true \| false
+|`false`|`true` \| `false`
 ## transform
 Apply javascript code to input before replacing or assigning text content.  The value entered by the user is referenced as `value`.
 |default|valid values
 |---|---
-|undefined|<any javascript with value as input> i.e. `"value.toUpperCase()"` or `"stripNewLines(value)"`
+|`undefined`|<any javascript with value as input> i.e. `"value.toUpperCase()"` or `"stripNewLines(value)"`
 
 >💡 **Note**
 > The value of is treated as a template literal, no need to wrap it with `${}`. The output of a transform is always a `String`, to change the type use [[cast|#cast]] below.
@@ -83,13 +83,13 @@ The return value of a prompt is always a `String`, if you are assigning it to a 
 
 |default|valid values
 |---|---
-|undefined|"json" \| "Number" \| "Boolean" \| "dayjs" \| "dayjs.utc"
+|`undefined`|`"json"` \| `"Number"` \| `"Boolean"` \| `"dayjs"` \| `"dayjs.utc"`
 
 |cast|implementation
 |---|---
 |json|`parseJSON(value)`
 |Number|`Number(value)`
 |Boolean|`(String(value).toLowerCase() == "true"`
-|dayjs|`dayjs(_.isNumeric(value) ? _.toNumber(value)*1000 : value)`
-|dayjs.utc|`dayjs.utc(_.isNumeric(value) ? _.toNumber(value)*1000 : value)`
+|dayjs|`dayjs(isNumeric(value) ? _.toNumber(value)*1000 : value)`
+|dayjs.utc|`dayjs.utc(isNumeric(value) ? _.toNumber(value)*1000 : value)`
 
