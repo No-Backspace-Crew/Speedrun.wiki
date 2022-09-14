@@ -58,4 +58,4 @@ Link is used to deeplink to a url
 #### download
 Download is used to build a file and download it
 #### copy
-Copy is used to copy something to the clipboard
+Copy is used to copy something to the clipboard.  If you need to get credentials and copy, use [[these instructions|Getting-AWS-Credentials#requesting-cli-credentials-with-a-template]]
