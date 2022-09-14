@@ -19,6 +19,9 @@ The toolbar is used to set the context of the page and to access shortcuts.
 
 # Wiki Entry
 
+The wiki entry previews your content and lets you run it.
+
+## Entry Description
 ![Wiki Entry](images/entry.png)
 
 1. **Do it** Click this to do it.  The color is green if there is no danger, red if credentials are involved with elevated privileges.  If credentials are used, service and role are displayed on hover.
