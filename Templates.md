@@ -1,6 +1,6 @@
 ## Templates
 
-A template is a reusable blueprint that defines what you are trying to do.  When you reference one, your wiki entry must only provide the [[variables|Variables]] and wiki content needed by the template; it relies on the template for the rest.  Use templates when you repeatedly are doing the same thing, i.e. if you constantly need to go to an item in a dynamo table, define a template that takes a table name and an item key like this called `DDBItem`: 
+A template is a reusable blueprint that defines what you are trying to do.  When you reference one, your wiki entry must only provide the [[variables|Variables]] and wiki content needed by the template; it relies on the template for the rest.  Use templates to simplify repeated effort, i.e. if you constantly need to go to an item in a dynamo table, define a template that takes a table name and an item key like this called `DDBItem`: 
 
 ```
 #copy.raw
@@ -10,7 +10,7 @@ A template is a reusable blueprint that defines what you are trying to do.  When
 }
 ```
 
-so that all you need to put on your wiki to is the template name, a table name and a prompt for the key like this:
+Then, all you need to put on your wiki to is the template name, a table name and a prompt for the key like this:
 
 ````
 #copy.raw.noPrompts
@@ -22,7 +22,7 @@ so that all you need to put on your wiki to is the template name, a table name a
 ````
 
 ### Syntax
-Templates live in the `templates` section of the config.  They have a `name`, `type` (one of copy, federate, download, or link) and `value` (the template content).  Variables defined in the template other than `type` and `value` are available when the template is used.
+Templates live in the `templates` section of the config.  They have a `name`, `type` (one of `copy`, `federate`, `download`, or `link`) and `value` (the template content).  [[Variables|Variables]] defined in the template other than `type` and `value` are available when the template is used.
 
 ```
 #copy.raw {"stripComments":true}
@@ -48,3 +48,14 @@ Templates live in the `templates` section of the config.  They have a `name`, `t
    }
 }
 ```
+
+### Template Types
+
+#### federate
+Federate is used to federate to a path in the AWS console in an IAM role
+#### link
+Link is used to deeplink to a url
+#### download
+Download is used to build a file and download it
+#### copy
+Copy is used to copy something to the clipboard
