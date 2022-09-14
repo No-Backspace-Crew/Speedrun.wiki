@@ -29,7 +29,9 @@ aws sts get-caller-identity
 ```
 
 # Launching CloudShell
-If you have configured your personal AWS account role in settings to have at least [these permissions](https://docs.aws.amazon.com/cloudshell/latest/userguide/sec-auth-with-identities.html) launch it using the button below.  It is important to use a non-shared account to access cloudshell, otherwise your instance of `srinit` may be authenticated as the last person who used it.
+If you have configured your personal AWS account role in settings to have at least [these permissions](https://docs.aws.amazon.com/cloudshell/latest/userguide/sec-auth-with-identities.html) launch it using the button below.  
+
+>  ❗ **Alert** It is important to use a non-shared account to access cloudshell, i.e. a personal account, otherwise your instance of `srinit` may be authenticated as the last person who used it.
 
 ```
 #federate {"path":"cloudshell"}
