@@ -9,7 +9,7 @@ TBD
 
 # Learn the basics
 ## Using a template
-A template reduces the amount of code you need to write to do something.  Surround your content with code fences, put the #template you want to use on a new line and enter your content.  This will use the copy template to copy something to the clipboard.  Click the code tab to see the underlying markdown you put on your wiki.  Click the copy button in the upper right corner to copy the markdown to your clipboard.
+A template reduces the amount of code you need to write to do something.  Surround your content with code fences, put the #template you want to use on a new line and enter your content.  This will use the copy template to copy something to the clipboard.  Click the code tab to see the underlying markdown you put on your wiki.  Click the copy image in the upper right corner of the preview to copy it to your clipboard.
 
 ```
 #copy
