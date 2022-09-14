@@ -33,6 +33,10 @@ To use Javascript wrap content with `${}`
 This is ${user.toUpperCase()}'s favorite color: ~~~Favorite Color~~~
 ```
 
+## Learning the User Interface
+
+[[User Interface Documentation|Speedrun-User-Interface]]
+
 ## Getting Credentials
 Hold on champ, first you need to configure credentials.
 
