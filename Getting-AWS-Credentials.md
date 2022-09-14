@@ -21,7 +21,7 @@ Or this:
 ```
 
 ## Requesting CLI credentials with a template
-To wrap a command with credentials, either set `"credentials": true` in your template or add the `.withCreds` extension when you use the template i.e. use `#copy.withCreds`
+To wrap a command with credentials, either set `"credentials": true` (in your template or config) or add the `.withCreds` extension when you use the template i.e. use `#copy.withCreds`
 
 ```
 #copy.withCreds
