@@ -56,7 +56,7 @@ Changes the type of input. It can be set to `checkbox`, `textarea`, `select` or 
 
 
 ## options
-Set the valid options in the select.  `type` must be set to select.  Options supports both maps and arrays of options.
+Set the valid options in the select.  `type` must be set to `select`.  Options supports both maps and arrays of options.
 |default|valid values
 |---|---
 |undefined|["option1","option2",...] \| {"option1":"value1","option2":"value2"}
