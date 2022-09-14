@@ -75,5 +75,5 @@ beautiful multiline content`:'One line'}
 ```
 
 # Default values
-If you want use a default only if a variable is not defined use this syntax:
+If you want to use a default ***only if*** a variable isn't defined use this syntax:
 `${typeof start === 'undefined' ? '-3600' : start}`
