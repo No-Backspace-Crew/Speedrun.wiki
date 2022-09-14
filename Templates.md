@@ -1,4 +1,4 @@
-## Templates
+# Overview
 
 A template is a reusable blueprint that defines what you are trying to do.  When you reference one, your wiki entry must only provide the [[variables|Variables]] and wiki content needed by the template; it relies on the template for the rest.  Use templates to simplify repeated effort, i.e. if you constantly need to go to an item in a dynamo table, define a template that takes a table name and an item key like this called `DDBItem`: 
 
@@ -21,7 +21,7 @@ Then, all you need to put on your wiki to is the template name, a table name and
 ```
 ````
 
-### Syntax
+# Syntax
 Templates live in the `templates` section of the config.  They have a `name`, `type` (one of `copy`, `federate`, `download`, or `link`) and `value` (the template content).  [[Variables|Variables]] defined in the template other than `type` and `value` are available when the template is used.
 
 ```
@@ -49,10 +49,10 @@ Templates live in the `templates` section of the config.  They have a `name`, `t
 }
 ```
 
-### Template Types
+# Types
 
 #### federate
-Federate is used to federate to a path in the AWS console in an IAM role. An example would be to go to a specific AWS Step Machine execution using a role.
+Federate is used to federate to a path in the AWS console in an IAM role. An example would be to go to a specific AWS Step Machine execution using a role. Read more [[here|Getting-AWS-Credentials#federating-into-the-aws-console]].
 #### link
 Link is used to deeplink to a url.  An example would be to link to a specific YouTube video.
 #### download
