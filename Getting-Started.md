@@ -11,8 +11,6 @@ TBD
 ## Using a template
 A template reduces the amount of code you need to write to do something.  Surround your content with code fences, put the #template you want to use on a new line and enter your content.  
 
-Click the **code tab** to see the underlying markdown you put on your wiki. Click the **copy image** in the upper right corner of the preview to copy the markdown to your clipboard.
-
 This will use the copy template to copy something to the clipboard.  
 ```
 #copy
@@ -49,6 +47,21 @@ Follow [this wiki](Creating-Speedrun-Roles) to create the necessary Speedrun rol
 ```
 #copy
 python3 -m pip install --extra-index-url https://speedrun.nobackspacecrew.com/packages srinit
+```
+
+## Test
+
+If you've added your account and role to the settings, you can now use them.
+
+```
+#federate
+```
+
+If you've run `srinit` in your terminal and have the aws cli installed.
+
+```
+#copy.withCreds
+aws sts get-caller-identity
 ```
 
 # How it works
