@@ -49,6 +49,12 @@ Follow [this wiki](Creating-Speedrun-Roles) to create the necessary Speedrun rol
 python3 -m pip install --extra-index-url https://speedrun.nobackspacecrew.com/packages srinit
 ```
 
+Now run `srinit` to authenticate so you can run AWS CLI commands. This needs to be done once per day.
+```
+#copy
+srinit
+```
+
 ## Test
 
 If you've added your account and role to the settings, you can now use them.
@@ -57,8 +63,7 @@ If you've added your account and role to the settings, you can now use them.
 #federate
 ```
 
-If you've run `srinit` in your terminal and have the aws cli installed.
-
+If you have the [AWS CLI installed](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html), you can run commands with credentials like this.
 ```
 #copy.withCreds
 aws sts get-caller-identity
@@ -78,7 +83,7 @@ Speedrun takes a template that defines what you want it to do, populates it and 
 Speedrun does the following when you load a wiki page.
 
 1. Find all configuration for current page, and uses it to build the toolbar
-2. Look for code fences that use a defined template and add buttons to them, and render a preview.
-3. When the button is clicked on, prompt for any inputs, resolve any variables, and run all javascript code to process the template.
+2. Look for code fences that use a defined template, add buttons to them and render a preview.
+3. When the button is clicked on, prompt for any inputs, resolve any variables, and run all JavaScript code to process the template.
 4. Depending on the template type, copy the result to the clipboard, open a link, federate into the AWS Console or download the result as a file.
 
