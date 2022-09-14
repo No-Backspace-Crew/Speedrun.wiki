@@ -16,6 +16,7 @@ ${user}
 |region|region|us-east-2
 |account|account|123456789120
 |partition|aws partition for region|aws
+|srServiceName|current service name|LightSpeedService
 |content|content of the wiki entry|
 
 # Functions
