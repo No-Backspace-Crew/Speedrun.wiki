@@ -33,7 +33,7 @@ The service name is optional.  It is used to hardcode a wiki entry to a specific
 The variables is [json5](https://json5.org) content that defines the [[variables|Variables]] for this specific wiki entry.
 
 # The content (optional)
-The content appears 
+The content appears after the header.  It can contain prompts and javascript.
 
 # Comments
 ## Trailing comments
