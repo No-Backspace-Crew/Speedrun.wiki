@@ -24,6 +24,9 @@ Some content to copy
 ```
 ````
 
+# The service name
+The service name is optional.  It is used to hardcode a wiki entry to a specific service so only the region dropdown changes the context. This is rarely necessary and can be a source of confusion.  If the wiki entry doesn't match the service in the toolbar, a 📌 is shown after the service name when you hover over the do it button.
+
 # Comments
 ## Trailing comments
 At least one character of whitespace followed by `//` followed by the comment at the end of a line is a trailing comment.  Just the whitespace and comment are removed from the output.
