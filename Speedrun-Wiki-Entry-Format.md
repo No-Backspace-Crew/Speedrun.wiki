@@ -7,13 +7,14 @@ Speedrun wires up code blocks wrapped with code fences (` ``` `) on wikis.  Each
 ````
 #copy.raw {"stripComments":true}
 ``` //this is the start of the code fence
-// This uses the template 'copy', a hardcoded service and defines variables specific to this wiki entry
-#template service=MyService {"variable1" : "value1", "bigUser" : "${user}.toUpperCase()"}
+// This is the header, it uses the template 'copy', a hardcoded service
+// and defines variables specific to this wiki entry
+#template service=MyService {"variable1" : "value1", "bigUser" : "${user.toUpperCase()}"}
 Hi there, ${bigUser} //this is the wiki content
 ``` //this is the end of the code fence
 ````
 
-# The template name
+# The template name (required)
 The template name is on the first new line and is prefixed by a #.  In the example below the template is the `copy` template.
 
 ````
@@ -24,8 +25,15 @@ Some content to copy
 ```
 ````
 
-# The service name
-The service name is optional.  It is used to hardcode a wiki entry to a specific service so only the region dropdown changes the context. This is rarely necessary and can be a source of confusion.  If the wiki entry doesn't match the service in the toolbar, a 📌 is shown after the service name when you hover over the do it button.
+# The service name (optional)
+The service name is optional.  It is used to hardcode a wiki entry to a specific service so only the region dropdown changes the context. This is rarely necessary and can be a source of confusion.  If the wiki entry doesn't match the service in the toolbar, a 📌 is shown after the service name when you hover over the do it button. The service name is prefixed by ` service=` and matches the service name in your config, there should be no spaces in the name. `service=MyService`
+
+
+# The wiki entry variables (optional)
+The variables is [json5](https://json5.org) content that defines the [[variables|Variables]] for this specific wiki entry.
+
+# The content (optional)
+The content appears 
 
 # Comments
 ## Trailing comments
