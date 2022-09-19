@@ -1,10 +1,29 @@
-# Interpolation
-Variables can contain interpolation of other variables.  i.e. `"lastEditedBy" : "${user} @ ${dayjs()}"`
+# Variables
+Interpolate a variable with `${variableName}`
+
+```
+#copy
+${user}
+```
+
+## Expressions
+Variables can contain other variables and expressions.  i.e. `"copiedBy" : "${user} @ ${dayjs()}"`
 
 ```
 #copy {"copiedBy" : "${user} @ ${dayjs()}"}
 This was copied by ${copiedBy}
 ```
+
+
+# Built-in Variables
+|Name|Description|Example
+|---|---|---
+|user|username of GitHub user|perpil
+|region|region|us-east-2
+|account|account|123456789120
+|partition|aws partition for region|aws
+|srServiceName|current service name|LightSpeedService
+|content|content of the wiki entry|
 
 # Special Variables
 ## Setting button danger
