@@ -41,3 +41,8 @@ and it won't replace anything within the interpolation braces: ${} . If you want
 To turn off prompt evaluation, set `"noPrompts":true` it will leave them as is.
 
 > 💡 **Note** Alternatively you can add `.noPrompts` to your template name when you use it to automatically set `noPrompts` to `true`
+
+## account, role, region
+`account`, `role` and `region` set the account, role and region for AWS credentials.  These are typically set by the service and region dropdowns in the toolbar from srConfig, but you can override them for a specific wiki entry or in the wiki content itself.  
+
+> **❗ Warning** If you override them in the wiki content, the do it button will not display the correct values.
