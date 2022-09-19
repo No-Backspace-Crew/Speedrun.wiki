@@ -1,5 +1,5 @@
 # Usage
-Javascript can be used to transform inputs, generate strings, manipulate content and access variables.  Anything between `${}` is interpolated as a [Template string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) Everything between `${}` must be on 1 line [unless you use this approach](#multiline-javascript).
+Javascript expressions can be used to transform inputs, generate strings, manipulate content and access variables.  Anything between `${}` is interpolated as a [Template string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) Everything between `${}` must be on 1 line [unless you use this approach](#multiline-javascript).
 
 # Variables
 Interpolate a variable with `${variableName}`
