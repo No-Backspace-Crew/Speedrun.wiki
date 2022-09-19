@@ -9,16 +9,20 @@ TBD
 
 # Learn the basics
 ## Using a template
-A template reduces the amount of code you need to write to do something.  Surround your content with code fences, put the #template you want to use on a new line and enter your content.  
+A [[template|Templates]] tells Speedrun what to do and reduces the amount of code you need to write.  Surround your content with code fences, put the `#template` you want to use on a new line and enter your content.
 
-This will use the copy template to copy something to the clipboard.  
+> **💡 Tip**
+> Click the Code tab to see the underlying Markdown for an entry.  Click the Copy icon to copy the underlying Markdown to the clipboard.
+
+This will use the `copy` template to copy something to the clipboard.
+
 ```
 #copy
 This was copied by ${user}
 ```
 
 ## Prompting for inputs
-To prompt the user to enter something, surround what you want to prompt the user for with 3 tildes.
+To prompt the user, surround what you want to prompt the user for with 3 tildes.  Speedrun will replace it with what the user enters.
 
 ```
 #copy
@@ -35,7 +39,7 @@ This is ${user.toUpperCase()}'s favorite color: ~~~Favorite Color~~~
 
 ## Learning the User Interface
 
-[[User Interface Documentation|Speedrun-User-Interface]]
+Find out how to use the toolbar and the interface here: [[User Interface Documentation|Speedrun-User-Interface]]
 
 ## Getting Credentials
 Hold on champ, first you need to configure credentials.
