@@ -6,17 +6,18 @@ Variables can contain interpolation of other variables.  i.e. `"lastEditedBy" : 
 This was copied by ${copiedBy}
 ```
 
-# Setting button danger
+# Special Variables
+## Setting button danger
 If the role you are using contains the word admin, full or write the button will be red, indicating this is more dangerous.  If your role doesn't contain those words and you want to make the button red, force it with  `"danger": true`
 
-# Turning off interpolation and ignoring errors
+## Turning off interpolation and ignoring errors
 
 Sometimes you don't want to interpolate anything in the wiki body. In that case set the variable "raw" : true
 and it won't replace anything within the interpolation braces: ${} . If you want it to attempt to interpolate stuff between the interpolation braces but not fail if it encounters an error and leave the content as is, set the variable "ignoreErrors" : true
 
 > 💡 **Note** Alternatively you can add `.raw` to your template name when you use it to automatically set `raw` to `true`
 
-# Turning off prompts
+## Turning off prompts
 
 To turn off prompt evaluation, set `"noPrompts":true` it will leave them as is.
 
