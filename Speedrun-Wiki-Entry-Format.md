@@ -34,7 +34,7 @@ The variables section is [json5](https://json5.org) content that defines the [[v
 
 
 # The content (optional)
-The content appears after the header.  It can contain [[prompts|Prompts]] and [[javascript|Using-Javascript]].  In the annotated wiki entry format above, this is set to: `Hi there, ${bigUser} //this is the wiki content`
+The content appears after the header.  It can contain [[prompts|Prompts]] and [[JavaScript|Using-JavaScript]].  In the annotated wiki entry format above, this is set to: `Hi there, ${bigUser} //this is the wiki content`
 
 # Comments
 ## Trailing comments
