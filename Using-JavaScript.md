@@ -1,11 +1,11 @@
 # Usage
-Javascript expressions can be used to transform inputs, generate strings, manipulate content and access variables.  Anything between `${}` is interpolated as a [Template string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) Everything between `${}` must be on 1 line [unless you use this approach](#multiline-javascript).
+JavaScript expressions can be used to transform inputs, generate strings, manipulate content and access variables.  Anything between `${}` is interpolated as a [Template string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) Everything between `${}` must be on 1 line [unless you use this approach](#multiline-javascript).
 
 # Variables
 Read about [[variables here|Variables]]
 
 # Functions
-Aside from the standard Javascript functions like `String.toLowerCase()` there are several built-in functions and a few libraries available.
+Aside from the standard JavasScript functions like `String.toLowerCase()` there are several built-in functions and a few libraries available.
 
 |Function|Description|Parameters|Example
 |---|---|---|---
@@ -24,7 +24,7 @@ Aside from the standard Javascript functions like `String.toLowerCase()` there a
 |prettyJSON|Formats json|o, spaces=4|`prettyJSON({region:"us-east-1", account:"10203456789"})` = `{`<br>&nbsp;&nbsp;`"region": "us-east-1",`<br>&nbsp;&nbsp;`"account": "10203456789"`<br>`}`
 |regexSearch|Return all elements that are match regex|regex, ["str","str2"]|`regexSearch(/a/,["ab","ba","cd"])` = `["ab","ba"]`
 |srTimestamp|Prompt user for recorded time interval and turn it into url form|n/a|`srTimestamp()` = `"end~'2022-08-06T17:45:42.557Z~start~'2022-08-06T17:42:35.544Z~timeType~'ABSOLUTE~tz~'UTC"`
-|stringify|Converts o to a Javascript escaped string|o|`stringify({"region":"us-west-2"})` = `"{\"region\":\"us-west-2\"}"`
+|stringify|Converts o to a JavaScript escaped string|o|`stringify({"region":"us-west-2"})` = `"{\"region\":\"us-west-2\"}"`
 |_|The [lodash](https://lodash.com) library|See docs|`_.camelCase('Two Words')` = `"twoWords"`
 
 
@@ -49,8 +49,8 @@ To define a function with multiple arguments specify `args` containing an array 
 }
 ```
 
-# Multiline javascript
-This is a sample of how to use multiline javascript. You can use ` `` ` ([Template string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) syntax) within a `${}`. Click the code tab to see exact code.
+# Multiline JavaScript
+This is a sample of how to use multiline Javascript. You can use ` `` ` ([Template string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) syntax) within a `${}`. Click the code tab to see exact code.
 ```
 #copy
 ~~~multiline=Multiline? {"type":"checkbox","suppress":"true"}~~~
