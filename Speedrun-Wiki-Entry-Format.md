@@ -1,5 +1,5 @@
 # Overview
-Speedrun wires up code blocks wrapped with code fences (` ``` `) on wikis.  Each wiki entry is made up of a template, optional service, optional entry variables and optional content.
+Speedrun wires up code blocks wrapped with [code fences](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#fenced-code-blocks) (` ``` `) on wikis.  Each wiki entry is made up of a template, optional service, optional entry variables and optional content.
 
 
 # Annotated wiki entry format
