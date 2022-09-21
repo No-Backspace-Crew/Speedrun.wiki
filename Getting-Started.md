@@ -29,8 +29,8 @@ To prompt the user, surround what you want to prompt the user for with 3 tildes.
 This is ${user}'s favorite color: ~~~Favorite Color~~~
 ```
 
-## Running Javascript
-To use Javascript wrap content with `${}`
+## Running JavaScript
+To use JavaScript wrap content with `${}`
 
 ```
 #copy
@@ -77,13 +77,13 @@ aws sts get-caller-identity
 
 # How it works
 
-Speedrun takes a template that defines what you want it to do, sets the variables from the context and evaluates the javascript in the browser.  It can use any of the following to do what you need to do.
+Speedrun takes a template that defines what you want it to do, sets the variables from the context and evaluates the JavaScript in the browser.  It can use any of the following to do what you need to do.
 
-1. **Wiki content** Wiki content, referenced by ${content} is what you put in your code fence.  It can be any text content including things like json, a url, a command line or javascript code.
+1. **Wiki content** Wiki content, referenced by ${content} is what you put in your code fence.  It can be any text content including things like json, a url, a command line or JavaScript code.
 2. **Prompts** Prompts prompt the user for input.  By default, they are set to what was entered last time the user was prompted for the same thing.
 3. **Credentials** Speedrun is operates as a credentials broker, if the authenticated GitHub user is authorized to assume the role (specified by the `role` variable) in the account (specified by the `account` variable), it can get the necessary credentials to federate into the AWS Console or get credentials for the command line.
 4. **Configuration** Configuration defines things like what AWS accounts and roles to use, what your services are called and any configuration you want to associate with your services like the log groups they use, or the stage.
-5. **Javascript** Javascript is used to manipulate inputs, reference configuration and set default values.
+5. **JavaScript** JavaScript is used to manipulate inputs, reference configuration and set default values.
 
 
 Speedrun does the following when you load a wiki page.
