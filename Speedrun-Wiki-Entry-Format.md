@@ -26,14 +26,15 @@ Some content to copy
 ````
 
 # The service name (optional)
-The service name is optional.  It is used to hardcode a wiki entry to a specific service so only the region dropdown changes the context. This is rarely necessary and can be a source of confusion.  If the wiki entry doesn't match the service in the toolbar, a 📌 is shown after the service name when you hover over the do it button. The service name is prefixed by ` service=` and matches the service name in your config, there should be no spaces in the name. `service=MyService`
+The service name is optional.  It is used to hardcode a wiki entry to a specific service so only the region dropdown changes the context. This is rarely necessary and can be a source of confusion.  If the wiki entry doesn't match the service in the toolbar, a 📌 is shown after the service name when you hover over the do it button. The service name is prefixed by ` service=` and matches the service name in your config, there should be no spaces in the name. In the annotated wiki entry format above, this is set to: `service=MyService`
 
 
 # The wiki entry variables (optional)
-The variables section is [json5](https://json5.org) content that defines the [[variables|Variables]] for this specific wiki entry.
+The variables section is [json5](https://json5.org) content that defines the [[variables|Variables]] for this specific wiki entry.  In the annotated wiki entry format above, this is set to: `{"variable1" : "value1", "bigUser" : "${user.toUpperCase()}"}`
+
 
 # The content (optional)
-The content appears after the header.  It can contain [[prompts|Prompts]] and [[javascript|Using-Javascript]].
+The content appears after the header.  It can contain [[prompts|Prompts]] and [[javascript|Using-Javascript]].  In the annotated wiki entry format above, this is set to: `Hi there, ${bigUser} //this is the wiki content`
 
 # Comments
 ## Trailing comments
