@@ -9,7 +9,7 @@ TBD
 
 # Learn the basics
 ## Using a template
-A [[template|Templates]] tells Speedrun what to do and reduces the amount of code you need to write.  Surround your content with code fences, put the `#template` you want to use on a new line and enter your content.
+A [[template|Templates]] tells Speedrun what to do and reduces the amount of code you need to write.  Surround your content with [code fences](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#fenced-code-blocks), put the `#template` you want to use on a new line and enter your content.
 
 > **💡 Tip**
 > Click the Code tab to see the underlying Markdown for an entry.  Click the Copy icon to copy the underlying Markdown to the clipboard.
