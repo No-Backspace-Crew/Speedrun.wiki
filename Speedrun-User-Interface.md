@@ -26,7 +26,7 @@ The wiki entry previews your content and lets you run it.
 
 1. **Do it** Click this to do it.  The color is green if there is no danger, red if credentials are involved with elevated privileges.  If credentials are used, service and role are displayed on hover.
 2. **Preview Tab** This renders a preview of the wiki content.
-3. **Code Tab** This displays the underlying wiki code for this entry.
+3. **Code Tab** This displays the underlying markdown for this entry.
 4. **Debug Tab** This shows the variables that are available in the current context.
 5. **Tags** This shows the template name and type if it doesn't match the name.  Template content displayed on hover.
 6. **Resolved JavaScript** The value of the resolved JavaScript is displayed in green.  Underlying JavaScript displayed on hover.
