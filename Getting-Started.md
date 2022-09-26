@@ -22,7 +22,7 @@ This was copied by ${user}
 ```
 
 ## Prompting for inputs
-To prompt the user, surround what you want to prompt the user for with 3 tildes.  Speedrun will replace it with what the user enters.
+To prompt the user, surround what you want to prompt the user for with 3 tildes (`~~~`).  Speedrun will replace it with what the user enters.
 
 ```
 #copy
