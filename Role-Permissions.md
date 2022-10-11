@@ -8,7 +8,7 @@ The `speedrun-account-and-role-linking` role is used for linking an AWS account 
 Use the register/account api.  This is done the first time only, use sync below when the account is registered.
 ```
 #link
-https://speedrun-api.us-west-2.nobackspacecrew.com/v1/register/account?account=~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/register/~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~
 ```
 > ⚠️ **Note**
 > To invoke this api your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role.
@@ -18,7 +18,7 @@ https://speedrun-api.us-west-2.nobackspacecrew.com/v1/register/account?account=~
 Use the sync/role api:
 ```
 #link
-https://speedrun-api.us-west-2.nobackspacecrew.com/v1/sync/role?account=~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~&role=speedrun-account-and-role-linking
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/sync/role/~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~?role=speedrun-account-and-role-linking
 ```
 > ⚠️ **Note**
 > To invoke this api your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role. For other roles you must match one of the Users, Teams or Organizations listed in the trust policy for the `speedrun-account-and-role-linking` role.
@@ -28,7 +28,7 @@ https://speedrun-api.us-west-2.nobackspacecrew.com/v1/sync/role?account=~~~awsAc
 Use the delete/role api.  When the link on the `speedrun-account-and-role-linking` role is deleted, no roles can be assumed with Speedrun.
 ```
 #link
-https://speedrun-api.us-west-2.nobackspacecrew.com/v1/delete/role?account=~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~&role=speedrun-account-and-role-linking
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/delete/role/~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~?role=speedrun-account-and-role-linking
 ```
 
 > ⚠️ **Note**
@@ -52,7 +52,7 @@ Use `@slug-for-the-organization/slug-for-team`. This value can be obtained from 
 Use the sync/role api:
 ```
 #link
-https://speedrun-api.us-west-2.nobackspacecrew.com/v1/sync/role?account=~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~&role=~~~role=Role {"default":"speedrun-"}~~~
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/sync/role/~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~?role=~~~role=Role {"default":"speedrun-"}~~~
 ```
 > ⚠️ **Note**
 > To invoke this api your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role. For other roles you must match one of the Users, Teams or Organizations listed as an ExternalId in the trust policy for the `speedrun-account-and-role-linking` role.
@@ -61,7 +61,7 @@ https://speedrun-api.us-west-2.nobackspacecrew.com/v1/sync/role?account=~~~awsAc
 Use the delete/role api, this will revert permissions to assume the role to those on the account, it will not prevent assuming the role:
 ```
 #link
-https://speedrun-api.us-west-2.nobackspacecrew.com/v1/delete/role?account=~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~&role=~~~role=Role {"default":"speedrun-"}~~~
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/delete/role/~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~?role=~~~role=Role {"default":"speedrun-"}~~~
 ```
 > ⚠️ **Note**
 > To invoke this api your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role. For other roles you must match one of the Users, Teams or Organizations listed as an ExternalId in the trust policy for the `speedrun-account-and-role-linking` role.
