@@ -2,7 +2,7 @@
 Getting AWS credentials requires you to either have configured your personal AWS account in settings and created the necessary Speedrun roles, or to have setup some [Speedrun Configuration](Speedrun-Configuration) for the page.
 
 # Getting CLI credentials
-> **Note** Getting CLI credentials requires that you have a working version of `perl` installed on your computer and a `bash` or `zsh` like shell.  If you don't have this setup, you can use [AWS CloudShell](https://aws.amazon.com/cloudshell/)
+> 💡 **Note** Getting CLI credentials requires that you have a working version of `perl` installed on your computer and a `bash` or `zsh` like shell.  If you don't have this setup, you can use [AWS CloudShell](https://aws.amazon.com/cloudshell/).  On Windows, you need something akin to [WSL](https://learn.microsoft.com/en-us/windows/wsl/install) installed.
 
 1. First [[install srinit|Getting-Started#install-srinit]]
 2. Each day run `srinit` once to authenticate your account.
