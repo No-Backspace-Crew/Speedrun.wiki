@@ -45,7 +45,7 @@ Find out how to use the toolbar and the interface here: [[User Interface Documen
 Hold on champ, first you need to configure your accounts and roles.
 
 ## Create Speedrun Roles
-Follow [this wiki](Creating-Speedrun-Roles) to create the necessary Speedrun roles and to register your AWS account
+Follow [[this wiki|Creating-Speedrun-Roles]] to create the necessary Speedrun roles and to register your AWS account
 
 ## Install `srinit`
 `srinit` is a command line tool that authenticates you with GitHub so you can assume speedrun roles you have permissions to
