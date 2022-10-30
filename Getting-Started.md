@@ -1,11 +1,7 @@
 # Installation
 1. Install [Tampermonkey](https://www.tampermonkey.net/) if you don't already have it.
-2. Install [Speedrun](https://github.com/No-Backspace-Crew/Warp/raw/main/Speedrun.user.js)
+2. Install [Speedrun](https://speedrun.nobackspacecrew.com/userscripts/Speedrun.user.js)
 3. [Reload](?reload) this page
-
-# See some examples
-
-TBD
 
 # Learn the basics
 ## Using a template
