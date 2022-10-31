@@ -1,7 +1,7 @@
 # Installation
-1. Install <a href="https://www.tampermonkey.net/" target="_blank">Tampermonkey</a> if you don't already have it.
-2. Install <a href="https://speedrun.nobackspacecrew.com/userscripts/Speedrun.user.js" target="_blank">Speedrun</a>.
-3. [Reload](?reload) this page.
+1. Install [Tampermonkey](https://www.tampermonkey.net/) if you don't already have it.
+2. Install [Speedrun](https://speedrun.nobackspacecrew.com/userscripts/Speedrun.user.js)
+3. [Reload](?reload) this page
 
 # Learn the basics
 ## Using a template
