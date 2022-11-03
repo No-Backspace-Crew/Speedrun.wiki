@@ -15,7 +15,8 @@ flowchart TD
     A[Build a tool] --> B{Do you want to do it fast?}
     B -- Yes --> C
     C[Use Speedrun]
-    B -- No --> C
+    D[Use something else]
+    B -- No --> D
 ```
 
 # Use Cases
