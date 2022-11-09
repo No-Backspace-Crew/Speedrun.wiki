@@ -29,3 +29,6 @@ flowchart TD
 1. Encouraging [least privilege access](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html#grant-least-privilege) by reducing effort to use scoped-down roles
 1. Encouraging a "Fix It" culture, it's easier to do it than put it in the backlog
 1. Auditing who did what, every AWS interaction is associated with a user and can be traced in [CloudTrail](https://aws.amazon.com/cloudtrail/)
+
+# Getting Started
+Follow the [Getting-Started](Getting Started) guide
