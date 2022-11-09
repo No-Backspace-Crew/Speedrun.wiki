@@ -31,4 +31,4 @@ flowchart TD
 1. Auditing who did what, every AWS interaction is associated with a user and can be traced in [CloudTrail](https://aws.amazon.com/cloudtrail/)
 
 # Getting Started
-Follow the [Getting-Started](Getting Started) guide
+Follow the [[Getting Started|Getting-Started]] guide
