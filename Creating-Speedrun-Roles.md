@@ -100,7 +100,7 @@ Now set the **AWS Account Id for Classic** to your account id and **Role** to `s
 
 
 ## Cloudformation
-This helper will build a Cloudformation template with the necessary `speedrun-account-and-role-linking`, `speedrun-ReadOnly` and optionally `speedrun-Administrator` roles.  Upload it using the Cloudformation console, then proceed with [register your account](#register-account-with-speedrun)
+This helper will build a Cloudformation template with the necessary `speedrun-account-and-role-linking`, `speedrun-ReadOnly` and optionally `speedrun-Administrator` roles.  Upload it using the Cloudformation console, call it `Speedrun-Roles` and click through the prompts and accept that it will create IAM roles.  Upon completion, proceed with [register your account](#register-account-with-speedrun).
 
 ```
 #download {"ignoreErrors":true, "saveAs":true, "filename": "speedrun-cfn.yml.txt"}
