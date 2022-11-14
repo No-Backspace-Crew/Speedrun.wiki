@@ -76,7 +76,7 @@ Invoke the Speedrun register/account api to register your account.  Speedrun wil
 
 ```
 #link
-https://speedrun-api.us-west-2.nobackspacecrew.com/v1/register/account/~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/register/~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~
 ```
 
 # Create role for use with Speedrun
