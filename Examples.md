@@ -1,8 +1,8 @@
 # Query DynamoDB table
 
 ```
-#DDBItem {table:'nickleback-lyrics'}
-~~~pk=Lyric {transform:'value.toLowerCase().trim()'}~~~
+#DDBItem {tableName:'nickleback-lyrics'}
+~~~key=Lyric {transform:'value.toLowerCase().trim()'}~~~
 ```
 
 ```
