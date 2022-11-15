@@ -31,7 +31,7 @@ aws dynamodb get-item --table-name nickleback-lyrics \
           regions: {
             "us-west-2" : {
               account: '205348963185',
-            }
+            },
             "us-east-2" : {
               account: '330023003565'
             }
