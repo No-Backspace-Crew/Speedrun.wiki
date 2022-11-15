@@ -1,7 +1,14 @@
+# Query DynamoDB table
+
+```
+#DDBItem {table:'nickleback-lyrics'}
+~~~pk=Lyric {transform:'value.toLowerCase().trim()'}~~~
+```
+
 ```
 #srConfig
 {
-    role: 'Administrator',
+    role: 'Demo',
     services: {
        ThunderFlow: {
           regions: {
