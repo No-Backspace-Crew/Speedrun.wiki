@@ -1,4 +1,4 @@
-# Query DynamoDB table
+# Querying a DynamoDB table
 
 Your boss wants to know how many occurrences of a word are in the Nickleback song [Photograph](https://www.youtube.com/watch?v=BB0DU4DoPP4). Luckily you have a database containing the answer mirrored across two AWS accounts and in two geographically separate regions for availability.  You whip this together, slack him the link, he 😍's it and you get a raise.
 
