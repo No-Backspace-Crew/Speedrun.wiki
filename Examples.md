@@ -12,7 +12,7 @@ And because your Mom's [Dec PDP-1](https://en.wikipedia.org/wiki/PDP-1#/media/Fi
 ```
 #copy.withCreds
 aws dynamodb get-item --table-name nickleback-lyrics --key '{"word":{
-"S":"~~~Lyric {transform:'bashEscape(value)'}~~~"}}' --query Item.occurences --output text
+"S":"~~~Lyric {transform:'bashEscape(value.toLowerCase().trim())'}~~~"}}' --query Item.occurences --output text
 ```
 
 ```
