@@ -1,7 +1,7 @@
 ```
 #srConfig
 {
-    role: 'Admin',
+    role: 'Administrator',
     services: {
        ThunderFlow: {
           regions: {
