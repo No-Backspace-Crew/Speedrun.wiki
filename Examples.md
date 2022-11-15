@@ -23,7 +23,7 @@ aws dynamodb get-item --table-name nickleback-lyrics \
 
 ```
 #S3Object
-~~~key=Sticker {type:'dropdown', options: {'No Backspace Crew':'nobackspacecrew.svg','Speedrun':'speedrun.svg'}}~~~
+~~~key=Sticker {type:'select', options: {'No Backspace Crew':'nobackspacecrew.svg','Speedrun':'speedrun.svg'}}~~~
 ```
 ```
 #federateService {role:'Administrator'}
