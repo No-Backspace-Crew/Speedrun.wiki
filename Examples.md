@@ -1,6 +1,6 @@
 # Query DynamoDB table
 
-Your boss wants to know how many occurrences of a word are in the Nickleback song [Photograph](https://www.youtube.com/watch?v=BB0DU4DoPP4). Luckily you have a database containing the answer in two accounts in two geographically separate regions.  You whip this together, slack him the link he 😍's it and you get a raise.
+Your boss wants to know how many occurrences of a word are in the Nickleback song [Photograph](https://www.youtube.com/watch?v=BB0DU4DoPP4). Luckily you have a database containing the answer in two accounts in two geographically separate regions.  You whip this together, slack him the link, he 😍's it and you get a raise.
 
 ```
 #DDBItem {tableName:'nickleback-lyrics'}
