@@ -1,5 +1,7 @@
 # Query DynamoDB table
 
+Your boss wants to know how many occurrences of a word are in the Nickleback song [Photograph](https://www.youtube.com/watch?v=BB0DU4DoPP4). Luckily you have a database containing the answer in two accounts in two geographically separate regions.  You whip this together, he 😍 it and you get a raise.
+
 ```
 #DDBItem {tableName:'nickleback-lyrics'}
 ~~~key=Lyric {transform:'value.toLowerCase().trim()'}~~~
