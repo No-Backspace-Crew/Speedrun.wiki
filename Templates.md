@@ -1,6 +1,6 @@
 # Overview
 
-A template is a reusable blueprint that defines what you are trying to do.  When you reference one, your wiki entry must only provide the [[variables|Variables]] and wiki content needed by the template; it relies on the template for the rest.  Use templates to simplify repeated effort, i.e. if you constantly need to go to an item in a dynamo table, define a template that takes a table name and an item key like this called `DDBItem`: 
+A template is a reusable blueprint that defines what you are trying to do.  When you reference one, your wiki entry must only provide the [[variables|Variables]] and wiki content needed by the template; it relies on the template for the rest.  There are several [built-in templates](#built-in-templates), but if you can also create your own to simplify repeated effort, i.e. if you constantly need to go to an item in a dynamo table, define a template that takes a table name and an item key like this called `DDBItem`: 
 
 ```
 #copy.raw
@@ -59,3 +59,17 @@ Link is used to deeplink to a url.  An example would be to link to a specific Yo
 Download is used to build a file and download it.  An example would be to build a CloudFormation template.
 #### copy
 Copy is used to copy something to the clipboard.  An example would be to build a command line.  If you need to get credentials **and** copy, use [[these instructions|Getting-AWS-Credentials#requesting-cli-credentials-with-a-template]]
+
+# Built-in templates
+
+## CWInsights
+Docs incoming
+
+## CWInsightsGMTimestamp
+Docs incoming
+
+## DDBItem
+Docs incoming
+
+## S3
+Docs incoming
