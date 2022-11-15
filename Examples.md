@@ -8,6 +8,7 @@
             "us-west-2" : {
               account: '205348963185'
             }
+          } 
        },
        MoonYeet: {
          regions: {
