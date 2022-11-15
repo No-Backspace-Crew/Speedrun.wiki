@@ -7,7 +7,7 @@ Your boss wants to know how many occurrences of a word are in the Nickleback son
 ~~~key=Lyric {transform:'value.toLowerCase().trim()'}~~~
 ```
 
-And because your Mom's [Dec PDP-1](https://en.wikipedia.org/wiki/PDP-1#/media/File:DEC_PDP-1_Demo_Lab_at_Mountain_View's_Computer_History_Museum.jpg) doesn't have a browser, you make her a command line tool:
+And because your Mom's [Dec PDP-1](https://en.wikipedia.org/wiki/PDP-1#/media/File:DEC_PDP-1_Demo_Lab_at_Mountain_View's_Computer_History_Museum.jpg) doesn't have a browser, and she already has everything in the JC Penny catalog, you make her a command line tool for Christmas:
 
 ```
 #copy.withCreds
