@@ -18,6 +18,10 @@ aws dynamodb get-item --table-name nickleback-lyrics \
 ```
 
 ```
+#federateService {role:'Administrator'}
+```
+
+```
 #srConfig
 {
     role: 'Demo',
