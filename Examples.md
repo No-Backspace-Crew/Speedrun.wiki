@@ -40,6 +40,14 @@ You want to send a link to your sweet demo, but occasionally rick-roll the recip
 https://youtu.be/${Math.random() < (1.0/10)?'dQw4w9WgXcQ':'JJeGqmxCxW0'}
 ```
 
+# Copy the current epoch time to the clipboard
+
+```
+#copy
+//Epoch time is
+${Date.now()}
+```
+
 # Administrator access
 Sorry, you won't have access to this role, it is for `perpil` only.
 
