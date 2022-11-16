@@ -72,6 +72,10 @@ Sorry, you won't have access to this role, it is for `perpil` only.
           } 
        } 
     },
+    "function:randWord": {
+      "args" : ["words"],
+      "body" : "return words[Math.floor(Math.random()*words.length)]"
+    }
     srServiceFilter:'DecacornService'
 }
 ```
