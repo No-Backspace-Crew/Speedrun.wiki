@@ -31,10 +31,6 @@ But Nina has to transfer a call before you show her, so you improve the tool to 
 ~~~key=Sticker {type:'select', options: {'No Backspace Crew':'nobackspacecrew.svg','Speedrun':'speedrun.svg'}}~~~
 ```
 
-```
-#federateService {role:'Administrator'}
-```
-
 # Deep link to a site
 
 You want to send a link to your sweet demo, but occasionally rick-roll the recipient.
@@ -42,6 +38,13 @@ You want to send a link to your sweet demo, but occasionally rick-roll the recip
 ```
 #link
 https://youtu.be/${Math.random() < (1.0/10)?'dQw4w9WgXcQ':'JJeGqmxCxW0'}
+```
+
+# Administrator access
+Sorry, you won't have access to this role, it is for `perpil` only.
+
+```
+#federateService {role:'Administrator'}
 ```
 
 ```
