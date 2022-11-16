@@ -16,15 +16,21 @@ aws dynamodb get-item --table-name nickleback-lyrics \
 --query Item.occurences \
 --output text
 ```
+# Poking around in S3
+
+Nina from accounts payable had an extra moment and wants to see the new sticker designs before the Bobs see them. You oblige with this link to go to the sticker bucket for the region.
 
 ```
 #S3Bucket
 ```
 
+But Nina has to transfer a call before you show her, so you improve the tool to go straight to the file.
+
 ```
 #S3Object
 ~~~key=Sticker {type:'select', options: {'No Backspace Crew':'nobackspacecrew.svg','Speedrun':'speedrun.svg'}}~~~
 ```
+
 ```
 #federateService {role:'Administrator'}
 ```
