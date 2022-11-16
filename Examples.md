@@ -41,7 +41,7 @@ You want to send a link to your sweet demo, but occasionally rick-roll the recip
 
 ```
 #link
-https://youtu.be/${Math.rand() < (1/10)?'dQw4w9WgXcQ':'JJeGqmxCxW0'}
+https://youtu.be/${Math.random() < (1.0/10)?'dQw4w9WgXcQ':'JJeGqmxCxW0'}
 ```
 
 ```
