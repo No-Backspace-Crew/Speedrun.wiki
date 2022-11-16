@@ -35,6 +35,15 @@ But Nina has to transfer a call before you show her, so you improve the tool to 
 #federateService {role:'Administrator'}
 ```
 
+# Deep link to a site
+
+You want to send a link to your sweet demo, but occasionally rick-roll the recipient.
+
+```
+#link
+https://youtu.be/${Math.rand() < (1/10)?'dQw4w9WgXcQ':'JJeGqmxCxW0'}
+```
+
 ```
 #srConfig
 {
