@@ -55,6 +55,22 @@ Sorry, you won't have access to this role, it is for `perpil` only.
 #federateService {role:'Administrator'}
 ```
 
+# Complaint Letter
+You want to file a complaint about the documentation quality.
+
+```
+#download {'filename':'complaint.txt', 'words':['dirty','shady','funky','stanky', 'feral']}
+${dayjs.format('DD/MM/YYYY')}
+
+Dear ~~~Name~~~,
+
+Your docs did me dirty.  Never have a seen content that was so ${randWord(words)}.
+I did go ahead and make some edits to improve them.
+
+Cheers,
+${user}
+```
+
 ```
 #srConfig
 {
