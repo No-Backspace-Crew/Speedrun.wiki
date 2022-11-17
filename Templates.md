@@ -62,14 +62,29 @@ Copy is used to copy something to the clipboard.  An example would be to build a
 
 # Built-in templates
 
-## CWInsights
-Docs incoming
+## CWLInsights
+For running a query in Cloudwatch Logs Insights
 
-## CWInsightsGMTimestamp
-Docs incoming
+## CWLInsightsSRTimestamp
+For running a query in Cloudwatch Logs Insights using the last time interval you were looking at
 
 ## DDBItem
-Docs incoming
+For going directly to an item in a Dynamo Table
 
-## S3
-Docs incoming
+
+## S3Bucket
+Go to an S3 bucket
+
+| variable      | purpose       | required      | default
+| ------------- | ------------- | ------------- | -------
+| `bucket`        | S3 Bucket Name  | true | undefined
+
+## S3Bucket
+Go to an S3 bucket and key
+
+| variable      | purpose       | required      | default
+| ------------- | ------------- | ------------- | -------
+| `bucket`        | S3 Bucket Name  | true | undefined
+| `key`        | S3 Object Key | true | undefined
+
+
