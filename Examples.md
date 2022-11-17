@@ -37,7 +37,7 @@ As a side hustle, you landed a rover on the moon to collect moon rocks.  It emit
 
 ```
 #CWLInsights
-filter fault.1>0
+filter fault>0
 | stats count(), sum(rocks) by details, bin(1m)
 ```
 
