@@ -48,13 +48,6 @@ https://youtu.be/${Math.random() < (1.0/10)?'dQw4w9WgXcQ':'JJeGqmxCxW0'}
 ${Date.now()}
 ```
 
-# Administrator access
-Sorry, you won't have access to this role, it is for `perpil` only.
-
-```
-#federateService {role:'Administrator'}
-```
-
 # Complaint Letter
 You want to file a complaint about the documentation quality.
 
@@ -95,3 +88,21 @@ ${user}
     srServiceFilter:'DecacornService'
 }
 ```
+
+<details><summary>Super squirrel clearance required</summary>
+<p>
+# Administrator access
+Sorry, you won't have access to this role, it is for `perpil` only.
+
+## AWS Console
+```
+#federateService {role:'Administrator'}
+```
+
+## CLI
+```
+#copy.withCreds {role:'Administrator'}
+```
+
+</p>
+</details>
