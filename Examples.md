@@ -41,11 +41,13 @@ filter fault>0
 | stats count(), sum(rocks) by details, bin(1m)
 ```
 
+Now you want to see when you got more than a certain number of rocks
+
 ```
 #CWLInsights
-filter fault<1 and rocks > ~~~Rocks Collected {type:'select',options:['10','20','50']}~~~
+filter fault<1 and rocks > ~~~Rocks Collected {type:'select',options:['10','20','50']}~~~ |
 display @timestamp, rocks |
-sort by rocks asc
+sort by rocks desc
 ```
 
 # Deep link to a site
