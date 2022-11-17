@@ -33,12 +33,12 @@ But Nina has to transfer a call before you show her, so you improve the tool to 
 
 # Querying CloudWatch Logs
 
-As a side hustle, you landed a rover on the moon to collect moon rocks.  It emits metrics to cloudwatch, and you want to see why it keeps throwing faults at the 55th minute of every hour.
+As a side hustle, you landed a rover on the moon to collect moon rocks.  It emits metrics to cloudwatch, and you want to see why it keeps throwing faults at the 55th minute of every hour and how many rocks you are missing out on.
 
 ```
 #CWLInsights
-filter fault>0 |
-stats errorDetails, count() by bin(1m)
+filter fault.1>0
+| stats count(), sum(rocks) by details, bin(1m)
 ```
 
 ```
