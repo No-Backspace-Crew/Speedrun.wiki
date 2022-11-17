@@ -37,8 +37,15 @@ As a side hustle, you landed a rover on the moon to collect moon rocks.  It emit
 
 ```
 #CWLInsights
-filter fault>0
-stats errorDetails by bin(1m)
+filter fault>0 |
+stats errorDetails, count(*) by bin(1m)
+```
+
+```
+#CWLInsights
+filter fault<1 and rocks > ~~~Rocks Collected {type:'select',options:['10','20','50']}~~~
+display @timestamp, rocks |
+sort by rocks asc
 ```
 
 # Deep link to a site
