@@ -33,9 +33,12 @@ But Nina has to transfer a call before you show her, so you improve the tool to 
 
 # Querying CloudWatch Logs
 
+As a side hustle, you landed a rover on the moon to collect moon rocks.  It emits metrics to cloudwatch, and you want to see why it keeps throwing faults at the 55th minute of every hour.
+
 ```
 #CWLInsights
-limit 10
+filter fault>0
+stats errorDetails by bin(1m)
 ```
 
 # Deep link to a site
