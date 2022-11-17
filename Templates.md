@@ -72,14 +72,14 @@ For running a query in Cloudwatch Logs Insights using the last time interval you
 For going directly to an item in a Dynamo Table
 
 
-## S3Bucket
+## `S3Bucket`
 Go to an S3 bucket
 
 | variable      | purpose       | required      | default
 | ------------- | ------------- | ------------- | -------
 | `bucket`        | S3 Bucket Name  | true | undefined
 
-## S3Bucket
+## `S3Object`
 Go to an S3 bucket and key
 
 | variable      | purpose       | required      | default
