@@ -52,11 +52,11 @@ sort by rocks desc
 
 # Deep link to a site
 
-You want to send a link to your sweet demo, but occasionally rick-roll the recipient.
+You want to tell everyone about when you demoed to the CEO of GitHub, but occasionally rick-roll the recipient.
 
 ```
 #link
-https://youtu.be/${Math.random() < (1.0/10)?'dQw4w9WgXcQ':'JJeGqmxCxW0'}
+https://youtu.be/${Math.random() < (1.0/10)?'dQw4w9WgXcQ':'fu_MC0rujXw'}
 ```
 
 # Copy the current epoch time to the clipboard
