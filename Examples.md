@@ -34,7 +34,7 @@ But Nina has to transfer a call before you show her, so you improve the tool to 
 # Querying CloudWatch Logs
 
 ```
-#CWLogsInsights
+#CWLInsights
 limit 10
 ```
 
