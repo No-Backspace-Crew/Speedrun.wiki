@@ -78,7 +78,7 @@ ${user}
     services: {
        DecacornService: {
           bucket:"speedrun-demo-stickers-${region}",
-          logGroup:"/aws/lambda/MoonRocksService",
+          logGroups:"/aws/lambda/MoonRocksService",
           regions: {
             "us-west-2" : {
               account: '205348963185',
