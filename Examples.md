@@ -31,6 +31,13 @@ But Nina has to transfer a call before you show her, so you improve the tool to 
 ~~~key=Sticker {type:'select', options: {'No Backspace Crew':'nobackspacecrew.svg','Speedrun':'speedrun.svg'}}~~~
 ```
 
+# Querying CloudWatch Logs
+
+```
+#CWLogsInsights
+limit 10
+```
+
 # Deep link to a site
 
 You want to send a link to your sweet demo, but occasionally rick-roll the recipient.
@@ -71,6 +78,7 @@ ${user}
     services: {
        DecacornService: {
           bucket:"speedrun-demo-stickers-${region}",
+          logGroup:"/aws/lambda/MoonRocksService",
           regions: {
             "us-west-2" : {
               account: '205348963185',
