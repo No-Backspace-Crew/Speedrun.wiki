@@ -60,7 +60,7 @@ Now run `srinit` to authenticate so you can run AWS CLI commands. This needs to 
 srinit
 ```
 
-## Test
+## Using Credentials
 
 If you've added your account and role to the settings, you can now use them.
 
