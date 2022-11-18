@@ -3,10 +3,10 @@
 2. Install [Speedrun](https://speedrun.nobackspacecrew.com/userscripts/Speedrun.user.js)
 3. [Reload](?reload) this page
 
-# Learn the basics
-## See some examples
-Taste the sorcery on the [[examples|Examples]] page.
+# Play with a live demo
+Taste the sorcery on the [[demo|Demo]] page.
 
+# Learn the basics
 ## Using a template
 A [[template|Templates]] tells Speedrun what to do and reduces the amount of code you need to write.  Surround your content with [code fences](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#fenced-code-blocks) (```` ``` ````), put the `#template` you want to use on a new line and enter any content below that.
 
