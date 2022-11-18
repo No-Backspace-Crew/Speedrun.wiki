@@ -62,7 +62,7 @@ Copy is used to copy something to the clipboard.  An example would be to build a
 
 # Built-in templates
 
-## CWLInsights
+## `CWLInsights`
 For running a relative time query in CloudWatch Logs Insights
 | variable      | purpose       | required      | default
 | ------------- | ------------- | ------------- | -------
@@ -71,7 +71,7 @@ For running a relative time query in CloudWatch Logs Insights
 | `start`        | Start Time | false | -3600
 | `end`        | End Time | false | 0
 
-## CWLInsightsSRTimestamp
+## `CWLInsightsSRTimestamp`
 For running a query in CloudWatch Logs Insights with the last time interval you were looking at
 | variable      | purpose       | required      | default
 | ------------- | ------------- | ------------- | -------
