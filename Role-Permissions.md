@@ -46,6 +46,9 @@ Use `@slug-for-the-organization`.  The slug is the value in the url for the orga
 Use `@slug-for-the-organization/slug-for-team`. This value can be obtained from the sidebar on a team page. An example is circled in purple in this screenshot:  
 [[images/role-permissions-team-slug.png|width=300px]]
 
+## Everyone
+Use `@ny.` to allow anyone with a GitHub account to access your role.  This is how the roles on the [[Examples|examples]] page are setup.  Use extreme caution when doing this and make sure your roles are read-only and are aggressively scoped down to least-privilege access.
+
 # Syncing permissions
 
 ## Syncing permissions when they change
