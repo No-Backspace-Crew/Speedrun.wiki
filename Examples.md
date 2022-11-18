@@ -72,7 +72,7 @@ You want to file a complaint about the documentation quality.
 
 ```
 #download {'filename':'complaint.txt', 'words':['dirty','shady','funky','stanky', 'feral']}
-${dayjs().format('DD/MM/YYYY')}
+${dayjs().format('MM-DD-YYYY')}
 
 Dear ~~~Name {default:'Adam'}~~~,
 
