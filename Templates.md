@@ -63,14 +63,31 @@ Copy is used to copy something to the clipboard.  An example would be to build a
 # Built-in templates
 
 ## CWLInsights
-For running a query in Cloudwatch Logs Insights
+For running a relative time query in CloudWatch Logs Insights
+| variable      | purpose       | required      | default
+| ------------- | ------------- | ------------- | -------
+| `content`        | The query to run  | true | undefined
+| `logGroups`        | Array of log groups or single log group  | true | undefined
+| `start`        | Start Time | false | -3600
+| `end`        | End Time | false | 0
 
 ## CWLInsightsSRTimestamp
-For running a query in Cloudwatch Logs Insights using the last time interval you were looking at
+For running a query in CloudWatch Logs Insights with the last time interval you were looking at
+| variable      | purpose       | required      | default
+| ------------- | ------------- | ------------- | -------
+| `content`        | The query to run  | true | undefined
+| `logGroups`        | Array of log groups or single log group  | true | undefined
+| `start`        | Start Time if specified, no dropdown of last 5 times is displayed | false | undefined
+| `end`        | End Time | false | undefined
 
-## DDBItem
+## `DDBItem`
 For going directly to an item in a Dynamo Table
 
+| variable      | purpose       | required      | default
+| ------------- | ------------- | ------------- | -------
+| `tableName`        | Table Name  | true | undefined
+| `partitionKey`        | Partition Key  | true | undefined
+| `sortKey`        | Sort Key | false | undefined
 
 ## `S3Bucket`
 Go to an S3 bucket
