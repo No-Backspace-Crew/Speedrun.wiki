@@ -4,7 +4,7 @@
 3. [Reload](?reload) this page
 
 # Play with a live demo
-Taste the sorcery on the [[demo|Demo]] page.
+Get a taste for the power on the [[demo|Demo]] page.
 
 # Learn the basics
 ## Using a template
