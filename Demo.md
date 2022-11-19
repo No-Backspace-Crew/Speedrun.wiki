@@ -7,6 +7,9 @@ Your boss wants to know how many occurrences of a word are in the Nickleback son
 ~~~partitionKey=Lyric {transform:'value.toLowerCase().trim()', default:'photograph'}~~~
 ```
 
+> ⚠️ Note
+> To run this next command first [[install and run srinit|Getting-Started#install-srinit]] to authenticate your command line, feel free to skip if you'd rather do that later.
+
 And because your Mom's [Dec PDP-1](https://en.wikipedia.org/wiki/PDP-1#/media/File:DEC_PDP-1_Demo_Lab_at_Mountain_View's_Computer_History_Museum.jpg) doesn't have a browser, and she already has everything in the JC Penny catalog, you make her a command line tool for Christmas:
 
 ```
@@ -16,6 +19,7 @@ aws dynamodb get-item --table-name nickleback-lyrics \
 --query Item.occurences \
 --output text
 ```
+
 # Poking around in S3
 
 Nina from accounts payable had an extra moment and wants to see the new sticker designs before the Bobs see them. You oblige with this link to go to the sticker bucket for the region.
