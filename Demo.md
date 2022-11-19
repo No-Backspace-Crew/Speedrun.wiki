@@ -122,11 +122,11 @@ Click the Show Speedrun Config button below to see how little config is necessar
 }
 ```
 
-<details><summary>Super squirrel clearance required</summary>
+<details><summary>Super Secret Squirrel Clearance Required</summary>
 <p>
 
 # Administrator access
-Sorry, you won't have access to this elevated privilege role, it is for `perpil` only.  But you can click these anyway and get denied.
+Sorry, you won't have access to this elevated privilege role, it is for `perpil` only.  But you can click these red buttons anyway and get denied.
 
 ## AWS Console
 ```
