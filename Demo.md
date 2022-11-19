@@ -126,7 +126,7 @@ Click the Show Speedrun Config button below to see how little config is necessar
 <p>
 
 # Administrator access
-Sorry, you won't have access to this role, it is for `perpil` only.
+Sorry, you won't have access to this elevated privilege role, it is for `perpil` only.  But you can click these anyway and get denied.
 
 ## AWS Console
 ```
