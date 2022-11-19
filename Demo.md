@@ -37,7 +37,7 @@ But Nina has to transfer a call before you show her, so you improve the tool to 
 
 # Querying CloudWatch Logs
 
-As a side hustle, you landed a rover on the moon to collect moon rocks.  It emits metrics to cloudwatch, and you want to see why it keeps throwing faults at the 55th minute of every hour and how many rocks you are missing out on.
+As a side hustle, you landed a rover on the moon to collect moon rocks.  It's ludicrous how much you make on this.  The rover emits telemetry logs and metrics to cloudwatch (even though there is no atmosphere on the moon) and you want to see why it keeps throwing faults at the 55th minute of every hour and how many rocks you are missing out on.
 
 ```
 #CWLInsights
