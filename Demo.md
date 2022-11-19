@@ -8,7 +8,7 @@ Your boss wants to know how many occurrences of a word are in the Nickleback son
 ```
 
 > ⚠️ Note
-> To run this next command; first [[install and run srinit|Getting-Started#install-srinit]] to authenticate your command line. Feel free to skip to [Poking around with S3](#poking-around-in-s3) if you'd rather do that later.
+> To run this next command; first [[install and run srinit|Getting-AWS-Credentials#getting-cli-credentials)]] to authenticate your command line. Feel free to skip to [Poking around with S3](#poking-around-in-s3) if you'd rather do that later.
 
 And because your Mom's [Dec PDP-1](https://en.wikipedia.org/wiki/PDP-1#/media/File:DEC_PDP-1_Demo_Lab_at_Mountain_View's_Computer_History_Museum.jpg) doesn't have a browser, and she already has everything in the JC Penny catalog, you make her a Nickelback lyric command line tool for Christmas:
 
