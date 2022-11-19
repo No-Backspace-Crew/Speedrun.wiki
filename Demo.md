@@ -65,6 +65,8 @@ https://youtu.be/${Math.random() < (1.0/10)?'dQw4w9WgXcQ':'fu_MC0rujXw'}
 
 # Copy the current epoch time to the clipboard
 
+You can never remember the command to get seconds since 1970, for some reason everyone needs it.  So you make this.
+
 ```
 #copy
 //Epoch time is
