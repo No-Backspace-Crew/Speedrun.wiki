@@ -20,7 +20,7 @@ This will use the `copy` template to copy something to the clipboard.
 This was copied by ${user}
 ```
 
-Read more about templates [[here|Templates]].
+Read more about templates, the different template types and how to build your own [[here|Templates]].
 
 ## Prompting for inputs
 To prompt the user, wrap the prompt name with 3 tildes (`~~~`) on each side.  Speedrun will replace it with what the user enters.
@@ -29,6 +29,7 @@ To prompt the user, wrap the prompt name with 3 tildes (`~~~`) on each side.  Sp
 #copy
 This is ${user}'s favorite color: ~~~Favorite Color~~~
 ```
+Read more about prompts, changing the prompt type, default values and transforming inputs [[here|Prompts]].
 
 ## Running JavaScript
 To use JavaScript wrap content with `${}`
