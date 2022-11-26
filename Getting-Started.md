@@ -39,6 +39,8 @@ To use JavaScript wrap content with `${}`
 This is ${user.toUpperCase()}'s favorite color: ~~~Favorite Color~~~
 ```
 
+Read more about using Javascript, helper functions and defining your own functions [[here|Using-Javascript]].
+
 ## Learning the User Interface
 
 Find out how to use the toolbar and the interface here: [[User Interface Documentation|Speedrun-User-Interface]]
