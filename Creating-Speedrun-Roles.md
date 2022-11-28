@@ -81,7 +81,7 @@ https://speedrun-api.us-west-2.nobackspacecrew.com/v1/register/~~~awsAccountId=A
 
 # Create role for use with Speedrun
 
-Now that you've registered an account, you can create a role.  This will create a role called `speedrun-ReadOnly` or `speedrun-Administrator` with the respective role policies.  They will inherit the access permissions of the account, so only your GitHub account can assume them.  To enable other GitHub users, teams and organizations to assume roles [[modify the allowed ExternalIds in your role's trust policy|Role-Permissions]].
+Now that you've registered an account, you can create a role.  This will create a role called `speedrun-ReadOnly` or `speedrun-Administrator` with the respective role policies.  They will inherit the access permissions of the `speedrun-account-and-role-linking` role, so only your GitHub account can assume them.  To enable other GitHub users, teams and organizations to assume roles [[modify the allowed ExternalIds in your role's trust policy|Role-Permissions]] and then sync it.
 
 ```
 #copy
