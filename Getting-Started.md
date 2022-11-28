@@ -39,7 +39,7 @@ To use JavaScript wrap content with `${}`
 This is ${user.toUpperCase()}'s favorite color: ~~~Favorite Color~~~
 ```
 
-Read more about using Javascript, helper functions and defining your own functions [[here|Using-Javascript]].
+Read more about using JavaScript, helper functions and defining your own functions [[here|Using-Javascript]].
 
 ## Learning the User Interface
 
@@ -47,7 +47,7 @@ Find out how to use the toolbar and the interface here: [[User Interface Documen
 
 ## Configuration
 
-Speedrun configuration is used to define the services and regions that appear in the toolbar.  It is also sets variables used in the page context.  Read about it [[here|Speedrun Configuration]]
+Speedrun configuration is used to define the services and regions that appear in the toolbar.  It also sets variables, like optional AWS account and role used to set the context for each Speedrun block. You can see the variables that are set by clicking the `Debug` tab of any Speedrun block.  Read about configuring Speedrun for your environment [[here|Speedrun Configuration]]
 
 # Getting AWS Credentials
 Hold on champ, first you need to configure your accounts and roles.
@@ -87,7 +87,7 @@ aws sts get-caller-identity
 
 Speedrun takes a template that defines what you want it to do, sets the variables from the context and evaluates the JavaScript in the browser.  It can use any of the following to do what you need to do.
 
-1. **Wiki content** Wiki content, referenced by ${content} is what you put in your code fence.  It can be any text content including things like json, a url, a command line or JavaScript code.
+1. **Wiki content** Wiki content, referenced by ${content} in [[templates|Templates]] is what you put in your code fence.  It can be any text content including things like json, a url, a command line or JavaScript code.
 2. **Prompts** [[Prompts|Prompts]] prompt the user for input.  By default, they are set to what was entered last time the user was prompted for the same thing.
 3. **Credentials** Speedrun operates as a credentials broker, if the authenticated GitHub user is authorized to assume the role (specified by the `role` variable) in the account (specified by the `account` variable), it can get the necessary credentials to federate into the AWS Console or get credentials for the command line.
 4. **Configuration** [[Configuration|Speedrun Configuration]] defines things like what AWS accounts and roles to use, what your services are called and any configuration you want to associate with your services like the log groups they use, or the stage.
