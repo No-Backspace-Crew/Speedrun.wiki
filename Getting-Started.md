@@ -56,7 +56,7 @@ Hold on champ, first you need to configure your accounts and roles.
 Follow [[this wiki|Creating-Speedrun-Roles]] to create the necessary Speedrun roles and to register your AWS account
 
 ## Install `srinit`
-`srinit` is a command line tool that authenticates you with GitHub so you can assume speedrun roles you have permissions to
+`srinit` is a command line tool that authenticates you with GitHub so you can assume the Speedrun roles you have access to
 
 ```
 #copy
