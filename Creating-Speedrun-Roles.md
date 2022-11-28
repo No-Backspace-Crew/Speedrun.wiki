@@ -129,7 +129,8 @@ If you want to create a role with a custom policy, call it something prefixed wi
   ]
 }
 ```
-To allow access to users, groups and orgs other than yourself, [[modify the allowed ExternalIds|Role-Permissions]].
+
+To allow access to users, groups and orgs other than yourself, [[modify the allowed ExternalIds|Role-Permissions#speedrun-roles]].
 
 # Addendum
 
