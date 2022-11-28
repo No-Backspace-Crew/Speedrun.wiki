@@ -96,6 +96,41 @@ Now set the **AWS Account Id for Classic** to your account id and **Role** to `s
 #settings
 //This will launch settings
 ```
+
+# Creating custom roles
+If you want to create a role with a custom policy, call it something prefixed with `speedrun-` and set the trust policy to:
+
+```
+#copy
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",  // This allows
+      "Principal": [
+        "${speedrunProdAccountId}" // The Speedrun account
+      ],
+      "Action": "sts:AssumeRole",  // To assume this role
+      "Condition": {
+        "StringEquals": {
+          "sts:ExternalId": [
+            "${user}" // If your GitHub username, matches one of these usernames
+          ]
+        }
+      }
+    },
+    {
+      "Effect": "Allow",  // In addition it allows
+      "Principal": [
+        "${speedrunProdAccountId}"  // The Speedrun account
+      ],
+      "Action": "sts:SetSourceIdentity"  // To set the Source Identity when it assumes the role to your GitHub username
+    }
+  ]
+}
+```
+To allow access to users, groups and orgs other than yourself, [[modify the allowed ExternalIds|Role-Permissions]].
+
 # Addendum
 
 
