@@ -31,6 +31,6 @@ The wiki entry previews your content and lets you run it.
 5. **Tags** This shows the template name and type if it doesn't match the name.  Template content displayed on hover.
 6. **Resolved JavaScript** The value of the resolved JavaScript is displayed in green.  Underlying JavaScript displayed on hover.
 7. **Prompt** A prompt is displayed in blue.  Underlying prompt configuration displayed on hover.
-8. **Unresolved JavaScript**  If the JavaScript cannot be resolved, it is displayed in red.
+8. **Unresolved JavaScript**  If the JavaScript cannot be resolved, it is displayed in red.  This usually means a variable isn't set until it prompts you, or there is an error in your JavaScript.
 9. **Copy** Copies the raw wiki content needed to duplicate this entry.
 
