@@ -65,7 +65,7 @@ https://youtu.be/${Math.random() < (1.0/10)?'dQw4w9WgXcQ':'fu_MC0rujXw'}
 
 # Copy the current epoch time to the clipboard
 
-You can never remember the command to get seconds since 1970, for some reason everyone needs it.  So you make this.
+You can never remember the command to get milliseconds since 1970, for some reason everyone needs it.  So you make this.
 
 ```
 #copy
@@ -77,12 +77,12 @@ ${Date.now()}
 You want to file a complaint about the documentation quality.
 
 ```
-#download {'filename':'complaint.txt', 'words':['dirty','shady','funky','stanky', 'feral']}
+#download {'filename':'complaint.txt', 'words':['difficult','shady','funky','poor', 'feral']}
 ${dayjs().format('MM-DD-YYYY')}
 
 Dear ~~~Name {default:'Adam'}~~~,
 
-Your docs did me dirty.  Never have a seen content that was so ${randWord(words)}.
+Your docs did me dirty.  Never have I seen content that was so ${randWord(words)}.
 I did go ahead and make some edits to improve them.
 
 Cheers,
