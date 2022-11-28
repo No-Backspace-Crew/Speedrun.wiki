@@ -8,7 +8,7 @@ Get a taste for the power on the [[demo|Demo]] page.
 
 # Learn the basics
 ## Using a template
-A [[template|Templates]] tells Speedrun what to do and reduces the amount of code you need to write.  The most basic template is the `copy` template which copies something to the clipboard.  To get Speedrun to find and wire up your code, wrap your content with [code fences](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#fenced-code-blocks) (```` ``` ````), put the `#template` you want to use on a new line and enter any content below that.
+Each Speedrun block starts with the name of a [[template|Templates]] which tells Speedrun what to do and reduces the amount of code you need to write.  The most basic template is the `copy` template which copies something to the clipboard.  To get Speedrun to find and wire up your code, wrap your content with [code fences](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#fenced-code-blocks) (```` ``` ````), put the `#template` you want to use on a new line and enter any content below that.
 
 > **💡 Tip**
 > Click the Code tab to see the underlying Markdown for an entry.  Click the ![copy](https://user-images.githubusercontent.com/97474956/201821050-e1acc9f6-d41f-4485-9616-0b694f211d4e.svg) icon to copy the underlying Markdown to the clipboard.
@@ -44,6 +44,10 @@ Read more about using Javascript, helper functions and defining your own functio
 ## Learning the User Interface
 
 Find out how to use the toolbar and the interface here: [[User Interface Documentation|Speedrun-User-Interface]]
+
+## Configuration
+
+Speedrun configuration is used to define the services and regions that appear in the toolbar.  It is also sets variables used in the page context.  Read about it [[here|Speedrun Configuration]]
 
 # Getting AWS Credentials
 Hold on champ, first you need to configure your accounts and roles.
@@ -84,10 +88,10 @@ aws sts get-caller-identity
 Speedrun takes a template that defines what you want it to do, sets the variables from the context and evaluates the JavaScript in the browser.  It can use any of the following to do what you need to do.
 
 1. **Wiki content** Wiki content, referenced by ${content} is what you put in your code fence.  It can be any text content including things like json, a url, a command line or JavaScript code.
-2. **Prompts** Prompts prompt the user for input.  By default, they are set to what was entered last time the user was prompted for the same thing.
+2. **Prompts** [[Prompts|Prompts]] prompt the user for input.  By default, they are set to what was entered last time the user was prompted for the same thing.
 3. **Credentials** Speedrun operates as a credentials broker, if the authenticated GitHub user is authorized to assume the role (specified by the `role` variable) in the account (specified by the `account` variable), it can get the necessary credentials to federate into the AWS Console or get credentials for the command line.
-4. **Configuration** Configuration defines things like what AWS accounts and roles to use, what your services are called and any configuration you want to associate with your services like the log groups they use, or the stage.
-5. **JavaScript** JavaScript is used to manipulate inputs, reference configuration and set default values.
+4. **Configuration** [[Configuration|Speedrun Configuration]] defines things like what AWS accounts and roles to use, what your services are called and any configuration you want to associate with your services like the log groups they use, or the stage.
+5. **JavaScript** [[JavaScript|Using Javascript]] is used to manipulate inputs, reference configuration and set default values.
 
 
 Speedrun does the following when you load a wiki page.
