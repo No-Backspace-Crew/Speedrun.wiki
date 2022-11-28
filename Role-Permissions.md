@@ -69,7 +69,7 @@ https://speedrun-api.us-west-2.nobackspacecrew.com/v1/delete/role/~~~awsAccountI
 > ⚠️ **Note**
 > To invoke this api your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role. For other roles you must match one of the Users, Teams or Organizations listed as an ExternalId in the trust policy for the `speedrun-account-and-role-linking` role.
 
-# Example Trust Policy
+# Example ExternalId Condition for Trust Policy
 The following Condition allows the username `perpil`, the Organization `No Backspace Crew` and the team `Speedrun Collaborator`.
 
 ```
