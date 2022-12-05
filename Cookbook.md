@@ -1,34 +1,5 @@
 > 🚧 Note: The cookbook pages are a work in progress
 
-One of the best use-cases to use Speedrun is to build CloudWatch Insights queries.  To do this you need config somewhere that defines the `account`, `role`, `logGroups` and optional `start` and `end`.  Use the built-in [[CWLInsights template|Templates#cwlinsights]]
+The cookbook shows the minimal config necessary to perform some common use-cases with Speedrun.  Use these recipes to quickly grok the configuration you need to do the same thing.
 
-Here, we make a query that looks back 2 hours for a particular request id.
-
-```
-#CWLInsights {start:-7200}
-filter requestId='~~~RequestId~~~' |
-order by @timestamp asc
-```
-
-```
-#srConfig
-{
-  role: 'ReadOnly',
-  services:
-  {
-    WingWalker: {
-      logGroups: 'wingwalker-${region}',
-      regions: {
-        'us-west-2' : {
-           account:-111111111111 //at the minimum you need an account and role to be able to federate
-          },
-        'us-east-2' : {
-          account:-222222222222
-        }
-      }
-    }
-  },
-  srHideUserService: true,
-  srShowConfig: true
-}
-```
+1. [[CWLInsights|Cloudwatch Logs Insights Queries]]
