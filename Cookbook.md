@@ -26,6 +26,7 @@ order by @timestamp asc
       }
     }
   },
-  srHideUserService: true
+  srHideUserService: true,
+  srShowConfig: true
 }
 ```
