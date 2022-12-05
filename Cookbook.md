@@ -20,7 +20,7 @@ order by @timestamp asc
       logGroups: 'wingwalker-${region}',
       regions: {
         'us-west-2' : {
-           account:-111111111111 //at the minimum you need an account and role to be able to get federate
+           account:-111111111111 //at the minimum you need an account and role to be able to federate
           },
         'us-east-2' : {
           account:-222222222222
