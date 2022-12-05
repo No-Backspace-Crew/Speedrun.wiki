@@ -1,3 +1,5 @@
+> 🚧 Note: The cookbook pages are a work in progress
+
 One of the best use-cases to use Speedrun is to build CloudWatch Insights queries.  To do this you need config somewhere that defines the `account`, `role`, `logGroups` and optional `start` and `end`.  Use the built-in [[CWLInsights template|Templates#cwlinsights]]
 
 Here, we make a query that looks back 2 hours for a particular request id.
