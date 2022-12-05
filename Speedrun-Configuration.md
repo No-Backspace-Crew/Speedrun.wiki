@@ -111,7 +111,7 @@ It supports transcluding pages and inline configuration too
 ```
 #srConfig {"transclude" : "TeamConfiguration"}
 {
-  //Page specific configuration
+  //optional page specific configuration
 }
 ```
 ````
@@ -123,7 +123,7 @@ Finally it supports absolute paths so if you need to transclude wiki config into
 ```
 #srConfig {"transclude" : "https://github.com/No-Backspace-Crew/Speedrun/wiki/Configuration"}
 {
-  //Page specific configuration
+  //optional page specific configuration
 }
 ```
 ````
