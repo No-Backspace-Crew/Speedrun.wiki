@@ -2,4 +2,4 @@
 
 The cookbook shows the minimal config necessary to perform some common use-cases with Speedrun.  Use these recipes to quickly grok the configuration you need to do the same thing.
 
-1. [[Cloudwatch Logs Insights Queries|Cookbook-CWLInsights]]
+1. [Cloudwatch Logs Insights Queries](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/CWLInsights.md)
