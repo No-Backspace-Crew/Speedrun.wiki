@@ -145,7 +145,7 @@ If you have the same variable defined at the Global level and the Wiki entry lev
 
 # Extending a service
 
-To extend the service `Speedrun` to add an additional service called `Speedrun Admin` to the dropdown that uses the role Administrator, use the `.` syntax.
+To extend the service `Speedrun` to add an additional service called `Speedrun Admin` to the dropdown that uses the role `speedrun-Administrator`, use the `.` syntax.
 
 ```
 #copy
