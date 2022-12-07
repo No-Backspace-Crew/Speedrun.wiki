@@ -30,7 +30,7 @@ Templates live in the `templates` section of the config.  They have a `name`, `t
 {
    "templates" : {
        "name" : {
-           "type" : "copy|federate|link|download",
+           "type" : "copy|federate|link|download|iframe",
            "value" : "template content use ${content} to reference wiki content"
        }
    },
@@ -59,6 +59,8 @@ Link is used to deeplink to a url.  An example would be to link to a specific Yo
 Download is used to build a file and download it.  An example would be to build a CloudFormation template.
 #### copy
 Copy is used to copy something to the clipboard.  An example would be to build a command line.  If you need to get credentials **and** copy, use [[these instructions|Getting-AWS-Credentials#requesting-cli-credentials-with-a-template]]
+#### iframe
+Embed an iframe on the page, set the value to the `src` of the iframe.  See [iframe properties](#iframe-1) for supported configuration.
 
 # Built-in templates
 
@@ -103,5 +105,23 @@ Go to an S3 bucket and key
 | ------------- | ------------- | ------------- | -------
 | `bucket`        | S3 Bucket Name  | true | undefined
 | `key`        | S3 Object Key | true | undefined
+
+## `iframe`
+
+| variable      | purpose       | required      | default
+| ------------- | ------------- | ------------- | -------
+'allow','allowfullscreen','height','loading','name','sandbox','allow-top-navigation','src','width','frameBorder'
+| `src`        | The src of the iframe  | true | undefined
+| `allow`        | iframe allow value | false | undefined
+| `allow-top-navigation`        | iframe allow-top-navigation value  | false | undefined
+| `allowfullscreen`        | iframe allowfullscreen value | false | undefined
+| `frameBorder`        | iframe sandbox value  | false | 0
+| `height`        | iframe height value | false | 480
+| `loading`        | iframe loading value | false | undefined
+| `name`        | iframe name value | false | Speedrun Content
+| `sandbox`        | iframe sandbox value  | false | undefined
+| `width`        | iframe width value  | false | 100%
+
+
 
 
