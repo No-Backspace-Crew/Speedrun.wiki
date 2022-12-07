@@ -110,7 +110,6 @@ Go to an S3 bucket and key
 
 | variable      | purpose       | required      | default
 | ------------- | ------------- | ------------- | -------
-'allow','allowfullscreen','height','loading','name','sandbox','allow-top-navigation','src','width','frameBorder'
 | `src`        | The src of the iframe  | true | undefined
 | `allow`        | iframe allow value | false | undefined
 | `allow-top-navigation`        | iframe allow-top-navigation value  | false | undefined
