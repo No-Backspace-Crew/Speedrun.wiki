@@ -23,7 +23,7 @@ This was copied by ${copiedBy}
 |account|account|123456789120
 |partition|aws partition for region|aws
 |srServiceName|current service name|LightSpeedService
-|content|content of the wiki entry|
+|content|content of the Speedrun block|
 
 # Special Variables
 ## Setting button danger
@@ -31,7 +31,7 @@ If the role you are using contains the word `admin`, `full` or `write` the butto
 
 ## Turning off interpolation and ignoring errors
 
-Sometimes you don't want to interpolate anything in the wiki body. In that case set the variable `"raw" : true`
+Sometimes you don't want to interpolate anything in the content. In that case set the variable `"raw" : true`
 and it won't replace anything within the interpolation braces: `${}` . If you want it to attempt to interpolate stuff between the interpolation braces but not fail if it encounters an error and leave the content as is, set the variable `"ignoreErrors" : true`
 
 > 💡 **Note** Alternatively you can add the `.raw` extension on your template name to automatically set `raw` to `true`
@@ -42,7 +42,16 @@ To turn off prompt evaluation, set `"noPrompts":true` it will leave them as is.
 
 > 💡 **Note** Alternatively you can add `.noPrompts` to your template name when you use it to automatically set `noPrompts` to `true`
 
-## account, role, region
-`account`, `role` and `region` set the account, role and region for AWS credentials.  These are typically set by the service and region dropdowns in the toolbar from srConfig, but you can override them for a specific wiki entry or in the wiki content itself.  
+## Filtering dropdowns
+`srServiceFilter` and `srRegionFilter` can be used to display a subset of the services or regions on a page.  They support either a string or array for the filter: `srServiceFilter:'DecacornService'` or `srServiceFilter:['DecacornService','MoonWalkerService']` 
 
-> **❗ Warning** If you override them in the wiki content, the do it button will not display the correct values.
+## Forcing configuration to display
+`srShowConfig:true` will display config on a page instead of hiding it by default.  It will be automatically displayed if there is only 1 pre block on the page.
+
+## Including comments
+`stripComments:false` will leave comments in the output.
+
+## account, role, region
+`account`, `role` and `region` set the account, role and region for AWS credentials.  These are typically set by the service and region dropdowns in the toolbar from srConfig, but you can override them for a specific Speedrun block or in the Speedrun block content itself.  
+
+> **❗ Warning** If you override them in the Speedrun block content, the do it button will not display the correct values.
