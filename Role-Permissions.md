@@ -47,7 +47,7 @@ Use `@slug-for-the-organization/slug-for-team`. This value can be obtained from 
 [[images/role-permissions-team-slug.png|width=300px]]
 
 ## Everyone
-Use `@ny.` to allow anyone with a GitHub account to access your role.  This is how the roles on the [[examples|examples]] page are setup.  Use extreme caution when doing this and make sure your roles are read-only and are aggressively scoped down to least-privilege access.
+Use `@ny.` to allow anyone with a GitHub account to access your role.  This is how the roles on the [[demos|demos]] page are setup.  Use extreme caution when doing this and make sure your roles are read-only and are aggressively scoped down to least-privilege access.
 
 # Syncing permissions
 
