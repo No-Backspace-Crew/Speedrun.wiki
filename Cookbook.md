@@ -4,3 +4,4 @@ The cookbook shows the minimal config necessary to perform some common use-cases
 
 # [CloudWatch Logs Insights Queries](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/CWLInsights.md)
 # [Using the AWS CLI](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/CLI.md)
+# [iframes](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/iframes.md)
