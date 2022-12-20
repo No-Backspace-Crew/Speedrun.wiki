@@ -74,13 +74,13 @@ srinit
 
 ## Using Credentials
 
-If you've added your account and role to the settings, you can now use them.
+If you've added your account and role to the settings, you can now use them to federate into the AWS console using the `#federate` template.
 
 ```
 #federate
 ```
 
-If you have the [AWS CLI installed](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html), you can run commands with credentials like this.
+If you have the [AWS CLI installed](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html), you can run commands with credentials using the `#copy.withCreds` template like this.
 ```
 #copy.withCreds
 aws sts get-caller-identity
