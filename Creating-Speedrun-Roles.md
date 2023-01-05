@@ -134,8 +134,17 @@ To allow access to users, groups and orgs other than yourself, [[modify the allo
 
 # Addendum
 
-
 ## Cloudformation
+
+This deeplink will create the necessary `speedrun-account-and-role-linking`, `speedrun-ReadOnly` and optionally create the `speedrun-Administrator` roles.  Click through the prompts and accept that it will create IAM roles.  Upon completion, proceed with [register your account](#register-account-with-speedrun).
+
+```
+#link
+https://us-east-1.console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/quickcreate?templateURL=https://speedrun-beta-public-cfn-us-west-2.s3.us-west-2.amazonaws.com/speedrun-roles.yml&stackName=Speedrun-Roles&param_AuthorizedGitHubUsers=${user}&param_CreateAdministratorRole=false&param_EnableSpeedrunBetaEndpoint=false
+```
+
+## Cloudformation Template Download
+
 This helper will build a Cloudformation template with the necessary `speedrun-account-and-role-linking`, `speedrun-ReadOnly` and optionally `speedrun-Administrator` roles.  Upload it using the Cloudformation console, call it `Speedrun-Roles` and click through the prompts and accept that it will create IAM roles.  Upon completion, proceed with [register your account](#register-account-with-speedrun).
 
 ```
