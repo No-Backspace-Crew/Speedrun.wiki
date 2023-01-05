@@ -136,7 +136,7 @@ To allow access to users, groups and orgs other than yourself, [[modify the allo
 
 ## Cloudformation
 
-This deeplink will create the necessary `speedrun-account-and-role-linking`, `speedrun-ReadOnly` and optionally create the `speedrun-Administrator` roles using Cloudformation.  Click through the prompts and accept that it will create IAM roles.  Upon completion, proceed with [register your account](#register-account-with-speedrun).
+This creates the necessary `speedrun-account-and-role-linking`, `speedrun-ReadOnly` and optionally will create the `speedrun-Administrator` roles using Cloudformation.  Click through the prompts and accept that it will create IAM roles.  Upon completion, proceed with [register your account](#register-account-with-speedrun).
 
 ```
 #link
