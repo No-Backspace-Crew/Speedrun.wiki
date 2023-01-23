@@ -32,7 +32,7 @@ This is ${user}'s favorite color: ~~~Favorite Color~~~
 Read more about prompts, changing the prompt type, default values and transforming inputs [[here|Prompts]].
 
 ## Running JavaScript
-To use JavaScript wrap content with `${}`.  Here we use `${user.toUpperCase()}` to get the current user's name in uppercase.
+To use JavaScript wrap content with `${}`.  `${user.toUpperCase()}` is used to get the current user's name in uppercase.
 
 > **💡 Tip**
 > Click the Debug tab to see the variables that are defined for the current page context.
