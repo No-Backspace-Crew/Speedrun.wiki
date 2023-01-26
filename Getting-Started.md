@@ -52,7 +52,7 @@ Find out how to use the toolbar and the interface here: [[User Interface Documen
 
 ## Configuration
 
-Speedrun configuration is used to define the services and regions that appear in the toolbar.  It also sets variables, like optional AWS account and role used to set the context for each Speedrun block. You can see the variables that are set by clicking the `Debug` tab of any Speedrun block.  Read about configuring Speedrun for your environment [[here|Speedrun Configuration]]
+Speedrun configuration is used to define the services and regions that appear in the toolbar.  It also sets variables such as the optional AWS account and role used when setting the context for each Speedrun block. You can see the variables that are set by clicking the `Debug` tab of any Speedrun block.  Read about configuring Speedrun for your environment [[here|Speedrun Configuration]]
 
 # Getting AWS Credentials
 Hold on champ, first you need to configure your accounts and roles.
@@ -68,7 +68,7 @@ Follow [[this wiki|Creating-Speedrun-Roles]] to create the necessary Speedrun ro
 python3 -m pip install --extra-index-url https://speedrun.nobackspacecrew.com/packages srinit
 ```
 
-Now run `srinit` to authenticate so you can run AWS CLI commands. This needs to be done once per day.
+Now run `srinit` to authenticate so you can run AWS CLI commands. 📆 *srinit needs to be run once per 24 hours*.
 ```
 #copy
 srinit
