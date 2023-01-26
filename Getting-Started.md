@@ -20,7 +20,7 @@ This will use the `#copy` template to copy something to the clipboard.
 This was copied by ${user}
 ```
 
-Read more about templates, the different template types and how to build your own [[here|Templates]].
+Read more about templates, the different template types, built-in templates and how to build your own [[here|Templates]].
 
 ## Prompting for inputs
 To prompt the user, wrap the prompt name with 3 tildes (`~~~`) on each side.  Speedrun will replace it with what the user enters.
