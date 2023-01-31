@@ -8,7 +8,7 @@ Get a taste for the power on the [[demo|Demo]] page.
 
 # Learn the basics
 ## Using a template
-Each Speedrun block starts with a [[template|Templates]] name which tells Speedrun what to do and reduces the amount of code you need to write.  The most basic template is the `#copy` template which copies something to the clipboard.  To get Speedrun to find and wire up your code, wrap your content with [code fences](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#fenced-code-blocks) (```` ``` ````), put the `#template` you want to use on a new line and enter any content below that.
+Each Speedrun block starts with a [[template|Templates]] which tells Speedrun what to do.  The most basic template is the `#copy` template which copies something to the clipboard.  To get Speedrun to find and wire up your code, wrap your content with [code fences](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#fenced-code-blocks) (```` ``` ````), put the `#template` you want to use on a new line and enter any content below that.
 
 > **💡 Tip**
 > Click the Code tab to see the underlying Markdown for an entry.  Click the ![copy](https://user-images.githubusercontent.com/97474956/201821050-e1acc9f6-d41f-4485-9616-0b694f211d4e.svg) icon to copy the underlying Markdown to the clipboard.
@@ -52,7 +52,7 @@ Find out how to use the toolbar and the interface here: [[User Interface Documen
 
 ## Configuration
 
-Speedrun configuration is used to define the services and regions that appear in the toolbar.  It also sets variables such as the optional AWS account and role used when setting the context for each Speedrun block. You can see the variables that are set by clicking the `Debug` tab of any Speedrun block.  Read about configuring Speedrun for your environment [[here|Speedrun Configuration]]
+Speedrun configuration is used to define the services and regions that appear in the toolbar.  It also sets variables such as the optional AWS account and role used when setting the context for each Speedrun block. You can see the current context variables by clicking the `Debug` tab of any Speedrun block.  Read about configuring Speedrun for your environment [[here|Speedrun Configuration]]
 
 # Getting AWS Credentials
 Hold on champ, first you need to configure your accounts and roles.
@@ -68,7 +68,7 @@ Follow [[this wiki|Creating-Speedrun-Roles]] to create the necessary Speedrun ro
 python3 -m pip install --extra-index-url https://speedrun.nobackspacecrew.com/packages srinit
 ```
 
-Now run `srinit` to authenticate so you can run AWS CLI commands. **Note** `srinit` needs to be run once per 24 hours*.
+Now run `srinit` to authenticate so you can run AWS CLI commands. **Note** `srinit` needs to be run once every 24 hours*.
 ```
 #copy
 srinit
@@ -95,7 +95,7 @@ Speedrun takes a template that defines what you want it to do, sets the variable
 1. **Markdown content** referenced by `${content}` in [[templates|Templates]] is what you put in your code fences.  It can be any text content including things like json, a url, a command line or JavaScript code.
 2. **[[Prompts|Prompts]]** prompt the user for input.  By default, they are set to what was entered last time the user was prompted for the same thing.
 3. **[[Credentials|Getting-AWS-Credentials]]** Speedrun operates as a credentials broker, if the authenticated GitHub user is authorized to assume the role (specified by the `role` variable) in the account (specified by the `account` variable), it can get the necessary credentials to federate into the AWS Console or get credentials for the command line.
-4. **[[Configuration|Speedrun Configuration]]** defines things like what AWS accounts and roles to use, what your services are called and any configuration you want to associate with your services like the log groups they use, or the stage.
+4. **[[Configuration|Speedrun Configuration]]** defines things like what AWS accounts and roles to use, what your services are called and any configuration you want to associate with your services such as the log groups they use, or the stage.
 5. **[[JavaScript|Using Javascript]]** is used to manipulate inputs, reference configuration and set default values.
 
 
