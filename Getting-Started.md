@@ -55,7 +55,7 @@ Find out how to use the toolbar and the interface here: [[User Interface Documen
 Speedrun configuration is used to define the services and regions that appear in the toolbar.  It also sets variables such as the optional AWS account and role used when setting the context for each Speedrun block. You can see the current context variables by clicking the `Debug` tab of any Speedrun block.  Read about configuring Speedrun for your environment [[here|Speedrun Configuration]]
 
 # Getting AWS Credentials
-Hold on champ, first you need to configure your accounts and roles.
+Hold on speedy, first you need to configure your accounts and roles.
 
 ## Create Speedrun Roles
 Follow [[this wiki|Creating-Speedrun-Roles]] to create the necessary Speedrun roles and to register your AWS account
