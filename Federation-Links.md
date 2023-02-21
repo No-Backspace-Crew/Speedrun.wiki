@@ -1,6 +1,20 @@
 # Overview
-It is possible to use the Speedrun API directly to federate into the AWS console.  With federation links, you don't need to have the Speedrun script installed.  These links are bookmarkable and shareable and as long as the callee is authorized to access to the role, the link works.  To call the API directly, you need the AWS account id, Speedrun role name and optional destination.
+It is possible to use the Speedrun API directly to federate into the AWS console.  With federation links, you don't need to have the Speedrun script installed.  These links are bookmarkable and shareable, and, as long as the callee is authorized to access to the role, the link works.  To call the API directly, you need the AWS `account` id, Speedrun `role` name and optional `destination`.
 
-Use the Speedrun icon in the AWS console to automatically copy a federation link for the current console url to the clipboard.
+# Automatically building the link
 
-🚧 This page is under construction.
+Use the Speedrun button in the toolbar of the AWS console to automatically build and copy a federation link for the current console url in the current role to the clipboard.  
+
+> 💡**Note**
+> The Speedrun button will not appear on certain console pages that disallow running scripts like KMS.
+
+<img width="538" alt="image" src="https://user-images.githubusercontent.com/97474956/220422715-5ac37c8d-fe43-409e-8e76-a76b17873897.png">
+
+# Manually building a link
+
+Use the federate endpoint and set the `account`, `role`, and `destination`.  It requires cookies to be enabled to work.
+
+```
+#copy
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/federate/~~~Account~~~?role=~~~Role~~~&destination=~~~Console Destination {transform:'encodeURIComponent(value)'}~~~
+```
