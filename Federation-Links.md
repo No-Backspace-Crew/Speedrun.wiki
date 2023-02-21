@@ -12,7 +12,7 @@ Use the Speedrun button in the toolbar of the AWS console to automatically build
 
 # Manually building a link
 
-Use the federate endpoint and set the `account`, `role`, and `destination`.  It requires cookies to be enabled to work.
+Use the federate endpoint and set the `account`, `role`, and URI encoded console `destination`.  It requires cookies to be enabled to work.  This helper will help you build the link and URI encode the console destination.
 
 ```
 #copy
