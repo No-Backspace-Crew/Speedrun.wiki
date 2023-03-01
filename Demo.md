@@ -1,6 +1,8 @@
+> ⚠️ The blocks on this page require you to approve permissions for the Speedrun Prod Github App.  These permissions enable Speedrun to authorize access to AWS roles based on your GitHub username, teams and organizations.
+
 # Querying a DynamoDB table
 
-Your boss wants to know how many occurrences of a word are in the Nickleback song [Photograph](https://www.youtube.com/watch?v=BB0DU4DoPP4). Luckily you have a database with the word frequency mirrored across two AWS accounts and in two geographically separate regions for availability.  You whip this together, slack him the link. He 😍's it and you get a raise.
+Your boss wants to know how many occurrences of a word are in the Nickelback song [Photograph](https://www.youtube.com/watch?v=BB0DU4DoPP4). Luckily you have a database with the word frequency mirrored across two AWS accounts and in two geographically separate regions for availability.  You whip this together, slack him the link. He 😍's it and you get a raise.
 
 ```
 #DDBItem {tableName:'nickleback-lyrics'}
