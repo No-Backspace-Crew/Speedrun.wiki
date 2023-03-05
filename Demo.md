@@ -1,41 +1,5 @@
 > ⚠️ The blocks on this page require you to approve permissions for the Speedrun Prod Github App.  These permissions enable Speedrun to authorize access to AWS roles based on your GitHub username, teams and organizations.
 
-# Querying a DynamoDB table
-
-Your boss wants to know how many occurrences of a word are in the Nickelback song [Photograph](https://www.youtube.com/watch?v=BB0DU4DoPP4). Luckily you have a database with the word frequency mirrored across two AWS accounts and in two geographically separate regions for availability.  You whip this together, slack him the link. He 😍's it and you get a raise.
-
-```
-#DDBItem {tableName:'nickleback-lyrics'}
-~~~partitionKey=Lyric {transform:'value.toLowerCase().trim()', default:'photograph'}~~~
-```
-
-> ⚠️ Note
-> To run this next command; first [[install and run srinit|Getting-AWS-Credentials#getting-cli-credentials)]] to authenticate your command line and [install the AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) (if you don't already have it). Feel free to skip to [Poking around with S3](#poking-around-in-s3) if you'd rather do these steps later.
-
-And because your Mom's [Dec PDP-1](https://en.wikipedia.org/wiki/PDP-1#/media/File:DEC_PDP-1_Demo_Lab_at_Mountain_View's_Computer_History_Museum.jpg) doesn't have a browser, and she already has everything in the JC Penny catalog, you make her a Nickelback lyric command line tool for Christmas:
-
-```
-#copy.withCreds
-aws dynamodb get-item --table-name nickleback-lyrics \
---key $'{"word":{"S":"~~~partitionKey=Lyric {transform:'bashEscape(value.toLowerCase().trim())', default:'photograph'}~~~"}}' \
---query Item.occurences \
---output text
-```
-
-# Poking around in S3
-
-Nina from accounts payable had an extra moment and wants to see the new sticker designs before the Bobs see them. You oblige with this link to go to the sticker bucket for the region.
-
-```
-#S3Bucket
-```
-
-But Nina has to transfer a call before you show her, so you improve the tool to go straight to the file.
-
-```
-#S3Object
-~~~key=Sticker {type:'select', options: {'No Backspace Crew':'nobackspacecrew.svg','Speedrun':'speedrun.svg'}}~~~
-```
 
 # Querying CloudWatch Logs
 
@@ -54,6 +18,43 @@ Now you want to see when you got more than a certain number of rocks
 filter fault<1 and rocks > ~~~Rocks Collected {type:'select',options:['10','20','50']}~~~ |
 display @timestamp, rocks |
 sort by rocks desc
+```
+
+# Poking around in S3
+
+Nina from accounts payable had an extra moment and wants to see the new sticker designs before the Bobs see them. You oblige with this link to go to the sticker bucket for the region.
+
+```
+#S3Bucket
+```
+
+But Nina has to transfer a call before you show her, so you improve the tool to go straight to the file.
+
+```
+#S3Object
+~~~key=Sticker {type:'select', options: {'No Backspace Crew':'nobackspacecrew.svg','Speedrun':'speedrun.svg'}}~~~
+```
+
+# Querying a DynamoDB table
+
+Your boss wants to know how many occurrences of a word are in the Nickelback song [Photograph](https://www.youtube.com/watch?v=BB0DU4DoPP4). Luckily you have a database with the word frequency mirrored across two AWS accounts in separate regions for availability.  You whip this together, slack him the link. He 😍's it and you get a raise.
+
+```
+#DDBItem {tableName:'nickleback-lyrics'}
+~~~partitionKey=Lyric {transform:'value.toLowerCase().trim()', default:'photograph'}~~~
+```
+
+> ⚠️ Note
+> To run this next command; first [[install and run srinit|Getting-AWS-Credentials#getting-cli-credentials)]] to authenticate your command line and [install the AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) (if you don't already have it). Feel free to skip to [Poking around with S3](#poking-around-in-s3) if you'd rather do these steps later.
+
+And because your Mom's [Dec PDP-1](https://en.wikipedia.org/wiki/PDP-1#/media/File:DEC_PDP-1_Demo_Lab_at_Mountain_View's_Computer_History_Museum.jpg) doesn't have a browser, and she already has everything in the JC Penny catalog, you make her a Nickelback lyric command line tool for Christmas:
+
+```
+#copy.withCreds
+aws dynamodb get-item --table-name nickleback-lyrics \
+--key $'{"word":{"S":"~~~partitionKey=Lyric {transform:'bashEscape(value.toLowerCase().trim())', default:'photograph'}~~~"}}' \
+--query Item.occurences \
+--output text
 ```
 
 # Deep link to a site
