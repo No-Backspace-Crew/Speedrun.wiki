@@ -90,20 +90,20 @@ aws sts get-caller-identity
 
 # How it works
 
-Speedrun takes a template that defines what you want it to do, sets the variables from the context and evaluates the JavaScript in the browser.  It can use any of the following to do what you need to do.
+Speedrun takes a template that defines what you want it to do, sets the variables from the context set by the toolbar and evaluates the JavaScript locally in the browser.  It can use any of the following to do what you need to do.
 
 1. **Markdown content** referenced by `${content}` in [[templates|Templates]] is what you put in your code fences.  It can be any text content including things like json, a url, a command line or JavaScript code.
 2. **[[Prompts|Prompts]]** prompt the user for input.  By default, they are set to what was entered last time the user was prompted for the same thing.
-3. **[[Credentials|Getting-AWS-Credentials]]** Speedrun operates as a credentials broker, if the authenticated GitHub user is authorized to assume the role (specified by the `role` variable) in the account (specified by the `account` variable), it can get the necessary credentials to federate into the AWS Console or get credentials for the command line.
-4. **[[Configuration|Speedrun Configuration]]** defines things like what AWS accounts and roles to use, what your services are called and any configuration you want to associate with your services such as the log groups they use, or the stage.
-5. **[[JavaScript|Using Javascript]]** is used to manipulate inputs, reference configuration and set default values.
+3. **[[Credentials|Getting-AWS-Credentials]]** Speedrun operates as a credentials broker, if the authenticated GitHub user is authorized to assume the role (specified by the `role` variable) in the account (specified by the `account` variable), it can vend credentials to federate into the AWS Console or provide credentials for the command line.
+4. **[[Configuration|Speedrun Configuration]]** defines things like what AWS accounts and roles to use, what your services are called and any configuration you want to associate with your services such as the log groups or the stage.
+5. **[[JavaScript|Using Javascript]]** to manipulate inputs, reference configuration and set default values.
 
 
 Speedrun does the following when you load a markdown page.
 
 1. Finds all the configuration for current page and uses it to build the toolbar
 2. Looks for code fences that use a defined template, adds buttons to them and renders a preview.
-3. When the do it button is clicked; prompt for any inputs, resolve any variables, and run all JavaScript code to process the template.
+3. When the do it button is clicked; prompts for any inputs, resolve any variables, and run all JavaScript code to process the template.
 4. Depending on the template type, copy the result to the clipboard, open a link, federate into the AWS Console or download the result as a file.
 
 
