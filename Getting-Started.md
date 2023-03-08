@@ -8,7 +8,7 @@ Get a taste for the power on the [[demo|Demo]] page.
 
 # Learn the basics
 ## Using a template
-Each Speedrun block starts with a [[template|Templates]] which tells Speedrun what to do.  The most basic template is the `#copy` template which copies something to the clipboard.  To get Speedrun to find and wire up your code, wrap your content with [code fences](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#fenced-code-blocks) (```` ``` ````), put the `#template` you want to use on a new line and enter any content below that.
+Each Speedrun block starts with a [[template|Templates]] which tells Speedrun what to do.  The most basic template is the `#copy` template which copies something to the clipboard.  To get Speedrun to find and wire up your block, wrap your content with [code fences](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#fenced-code-blocks) (```` ``` ````), put the `#template` you want to use on a new line and enter any content below that.
 
 > **💡 Tip**
 > Click the Code tab to see the underlying Markdown for an entry.  Click the ![copy](https://user-images.githubusercontent.com/97474956/201821050-e1acc9f6-d41f-4485-9616-0b694f211d4e.svg) icon to copy the underlying Markdown to the clipboard.
@@ -35,7 +35,7 @@ Read more about prompts, changing the prompt type, default values and transformi
 To use JavaScript wrap content with `${}`.
 
 > **💡 Tip**
-> Click the Debug tab to see the variables that are defined for the current page context.
+> Click the Debug tab to see the variables Speedrun exposes for the current page context.
 
 Here `${user.toUpperCase()}` is used to get the current GitHub username in uppercase.
 
@@ -52,7 +52,7 @@ Find out how to use the toolbar and the interface here: [[User Interface Documen
 
 ## Configuration
 
-Speedrun configuration is used to define the services and regions that appear in the toolbar.  It also sets variables such as the optional AWS account and role used when setting the context for each Speedrun block. You can see the current context variables by clicking the `Debug` tab of any Speedrun block.  Read about configuring Speedrun for your environment [[here|Speedrun Configuration]]
+Speedrun configuration is used to define the services and regions that appear in the toolbar.  It also sets variables such as the optional AWS account and role used when setting the context for each Speedrun block. You can see the current context variables by clicking the `Debug` tab of any Speedrun block.  To configure all the AWS accounts and configuration your team uses read configuring Speedrun for your environment [[here|Speedrun Configuration]]
 
 # Getting AWS Credentials
 Hold on speedy, first you need to configure your accounts and roles.
