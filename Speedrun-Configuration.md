@@ -1,4 +1,4 @@
-Speedrun uses json called `srConfig` to set the context for a page.  The configuration contains any [[templates|Templates]], services, [[variables|Using-Javascript#variables]] and [[functions|Using-Javascript#writing-your-own-functions]] for the page.  It supports [supports composition](#overriding-configuration-with-composition), so you can define variables at one level, and override them at a more specific level.
+Speedrun uses json called `srConfig` to set the context for a page.  The configuration contains any [[templates|Templates]], services, [[variables|Using-Javascript#variables]] and [[functions|Using-Javascript#writing-your-own-functions]] for the page.  It supports [composition](#overriding-configuration-with-composition), so you can define variables at one level, and override them at a more specific level.
 
 # Annotated srConfig Specification
 ## Page Configuration
