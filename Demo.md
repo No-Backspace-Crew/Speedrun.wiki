@@ -4,7 +4,7 @@
 
 # Querying CloudWatch Logs
 
-As a side hustle, you landed a rover on the moon to collect moon rocks.  It's ludicrous how much you make on this.  The rover emits telemetry logs and metrics to cloudwatch (even though there is no atmosphere on the moon) and you want to see why it keeps throwing faults at the 55th minute of every hour and how many rocks you are missing out on.
+As a side hustle, you landed a rover on the moon to collect moon rocks.  The rover emits telemetry logs and metrics to CloudWatch and you want to see why it keeps throwing faults at the 55th minute of every hour and how many rocks you are missing out on.
 
 ```
 #CWLInsights
@@ -12,7 +12,7 @@ filter fault>0
 | stats count(*), sum(rocks) by details, bin(1m)
 ```
 
-Now you want to see when you got more than a certain number of rocks
+Now you want to see what timestamps you got more than a certain number of rocks
 
 ```
 #CWLInsights
