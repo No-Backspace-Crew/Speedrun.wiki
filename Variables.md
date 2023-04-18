@@ -23,6 +23,7 @@ This was copied by ${copiedBy}
 |account|account|123456789120
 |partition|aws partition for region|aws
 |srServiceName|current service name|LightSpeedService
+|srRegionName|current region name|us-west-2 - Prod
 |content|content of the Speedrun block|
 
 # Special Variables
