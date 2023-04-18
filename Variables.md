@@ -20,10 +20,11 @@ This was copied by ${copiedBy}
 |---|---|---
 |user|username of GitHub user|perpil
 |region|region|us-east-2
+|service|service|LightSpeedService
 |account|account|123456789120
 |partition|aws partition for region|aws
-|srServiceName|current service name|LightSpeedService
-|srRegionName|current region name|us-west-2 - Prod
+|srServiceName|current display service name|Light Speed Service
+|srRegionName|current display region name without suffix|us-west-2 - Prod
 |content|content of the Speedrun block|
 
 # Special Variables
