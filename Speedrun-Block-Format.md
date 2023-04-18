@@ -1,16 +1,16 @@
 # Overview
-Speedrun wires up code blocks wrapped with [code fences](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#fenced-code-blocks) (` ``` `) on wikis.  Each wiki entry is made up of a template, optional service, optional entry variables and optional content.
+Speedrun wires up code blocks wrapped with [code fences](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#fenced-code-blocks) (` ``` `) in GitHub markdown.  Each block is made up of a template, optional service, optional entry variables and optional content.
 
 
-# Annotated wiki entry format
+# Annotated block format
 
 ````
 #copy.raw {"stripComments":true}
 ``` //this is the start of the code fence
 // This is the header, it uses the template 'copy', a hardcoded service
-// and defines variables specific to this wiki entry
+// and defines variables specific to this block
 #template service=MyService {"variable1" : "value1", "bigUser" : "${user.toUpperCase()}"}
-Hi there, ${bigUser} //this is the wiki content
+Hi there, ${bigUser} //this is the block content
 ``` //this is the end of the code fence
 ````
 
@@ -26,15 +26,15 @@ Some content to copy
 ````
 
 # The service name (optional)
-The service name is optional.  It is used to hardcode a wiki entry to a specific service so only the region dropdown changes the context. This is rarely necessary and can be a source of confusion.  If the wiki entry doesn't match the service in the toolbar, a 📌 is shown after the service name when you hover over the do it button. The service name is prefixed by ` service=` and matches the service name in your config, there should be no spaces in the name. In the annotated wiki entry format above, this is set to: `service=MyService`
+The service name is optional.  It is used to hardcode a block to a specific service so only the region dropdown changes the context. This is rarely necessary and can be a source of confusion.  If the block service doesn't match the service in the toolbar, a 📌 is shown after the service name when you hover over the do it button. The service name is prefixed by ` service=` and matches the service name in your config, there should be no spaces in the name. In the annotated block format above, this is set to: `service=MyService`
 
 
-# The wiki entry variables (optional)
-The variables section is [json5](https://json5.org) content that defines the [[variables|Variables]] for this specific wiki entry.  In the annotated wiki entry format above, this is set to: `{"variable1" : "value1", "bigUser" : "${user.toUpperCase()}"}`
+# The block variables (optional)
+The variables section is [json5](https://json5.org) content that defines the [[variables|Variables]] for this specific block.  In the annotated block format above, this is set to: `{"variable1" : "value1", "bigUser" : "${user.toUpperCase()}"}`
 
 
 # The content (optional)
-The content appears after the header.  It can contain [[prompts|Prompts]] and [[JavaScript|Using-JavaScript]].  In the annotated wiki entry format above, this is set to: `Hi there, ${bigUser} //this is the wiki content`
+The content appears after the header.  It can contain [[prompts|Prompts]] and [[JavaScript|Using-JavaScript]].  In the annotated block format above, this is set to: `Hi there, ${bigUser} //this is the block content`
 
 # Comments
 ## Trailing comments
