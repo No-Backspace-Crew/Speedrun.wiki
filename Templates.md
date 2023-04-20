@@ -82,8 +82,15 @@ For running a query in CloudWatch Logs Insights with the last time interval you 
 | `start`        | Start Time if specified, no dropdown of last 5 times is displayed | false | undefined
 | `end`        | End Time | false | undefined
 
+## `CloudWatchLogs`
+Go to a log group in Cloudwatch Logs
+
+| variable      | purpose       | required      | default
+| ------------- | ------------- | ------------- | -------
+| `logGroup`        | The log group  | true | undefined
+
 ## `DDBItem`
-For going directly to an item in a Dynamo Table
+Go to an item in a Dynamo Table
 
 | variable      | purpose       | required      | default
 | ------------- | ------------- | ------------- | -------
@@ -92,14 +99,14 @@ For going directly to an item in a Dynamo Table
 | `sortKey`        | Sort Key | false | undefined
 
 ## `S3Bucket`
-Go to an S3 bucket
+Go to a S3 bucket
 
 | variable      | purpose       | required      | default
 | ------------- | ------------- | ------------- | -------
 | `bucket`        | S3 Bucket Name  | true | undefined
 
 ## `S3Object`
-Go to an S3 bucket and key
+Go to a S3 bucket and key
 
 | variable      | purpose       | required      | default
 | ------------- | ------------- | ------------- | -------
