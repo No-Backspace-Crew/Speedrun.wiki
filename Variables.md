@@ -50,10 +50,13 @@ To turn off prompt evaluation, set `"noPrompts":true` it will leave them as is.
 ## Forcing configuration to display
 `srShowConfig:true` will display config on a page instead of hiding it by default.  It will be automatically displayed if there is only 1 pre block on the page.
 
+## Hiding user service
+`srHideUserService:true` will cause your personal AWS account to not appear in the service dropdown
+
 ## Including comments
 `stripComments:false` will leave comments in the output.
 
 ## account, role, region
 `account`, `role` and `region` set the account, role and region for AWS credentials.  These are typically set by the service and region dropdowns in the toolbar from srConfig, but you can override them for a specific Speedrun block or in the Speedrun block content itself.  
 
-> **❗ Warning** If you override them in the Speedrun block content, the do it button will not display the correct values.
+> **❗ Warning** If you override these variables in Speedrun block content, the do it button will not display the correct values since it is evaluated before the button is clicked.
