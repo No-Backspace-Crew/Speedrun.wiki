@@ -38,4 +38,4 @@ The wiki entry previews your content and lets you run it.
 
 Magic copy allows you to copy `inline code` with a click.  Just click the copy icon.
 
-![magiccopy](https://user-images.githubusercontent.com/97474956/233498740-f646df87-b204-4324-83e4-f9fed773f490.gif)
+![magiccopy-looped](https://user-images.githubusercontent.com/97474956/233499060-b99da96a-4a13-416a-bd26-610467c685dd.gif)
