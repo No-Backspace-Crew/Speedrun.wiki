@@ -62,7 +62,7 @@ Copy is used to copy something to the clipboard.  An example would be to build a
 #### iframe
 Embed an iframe on the page, set the value to the `src` of the iframe.  See [iframe properties](#iframe-1) for supported configuration, or the [cookbook](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/iframes.md) for examples.
 #### lambda
-Invoke an AWS lambda function with content and copy the result to the clipboard
+Invoke an AWS lambda function with content as the payload and copy the result to the clipboard
 
 # Built-in templates
 
@@ -116,6 +116,7 @@ Go to a S3 bucket and key
 | `key`        | S3 Object Key | true | undefined
 
 ## `iframe`
+Render a website in an iframe, the block content is the url for the iframe.
 
 | variable      | purpose       | required      | default
 | ------------- | ------------- | ------------- | -------
@@ -131,6 +132,7 @@ Go to a S3 bucket and key
 | `width`        | iframe width value  | false | 100%
 
 ## `lambda`
+Invoke a lambda with the block content as the payload
 
 | variable      | purpose       | required      | default
 | ------------- | ------------- | ------------- | -------
