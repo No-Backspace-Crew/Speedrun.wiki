@@ -61,6 +61,8 @@ Download is used to build a file and download it.  An example would be to build 
 Copy is used to copy something to the clipboard.  An example would be to build a command line.  If you need to get credentials **and** copy, use [[these instructions|Getting-AWS-Credentials#requesting-cli-credentials-with-a-template]]
 #### iframe
 Embed an iframe on the page, set the value to the `src` of the iframe.  See [iframe properties](#iframe-1) for supported configuration, or the [cookbook](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/iframes.md) for examples.
+#### lambda
+Invoke an AWS lambda function with content and copy the result to the clipboard
 
 # Built-in templates
 
@@ -128,6 +130,8 @@ Go to a S3 bucket and key
 | `sandbox`        | iframe sandbox value  | false | undefined
 | `width`        | iframe width value  | false | 100%
 
+## `lambda`
 
-
-
+| variable      | purpose       | required      | default
+| ------------- | ------------- | ------------- | -------
+| `functionName`        | The name of the lambda function to invoke  | true | undefined
