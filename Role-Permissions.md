@@ -78,4 +78,4 @@ The following Condition allows the username `perpil`, the Organization `No Backs
 }
 ```
 > 🤔 **Note**
-> Specifying a team that is in a allowed organization is redundant, you would only specify the team if you didn't already specify the organization.
+> Specifying a team that is in an allowed organization like the above example is redundant, you would only need to specify the team if you didn't already specify the organization.
