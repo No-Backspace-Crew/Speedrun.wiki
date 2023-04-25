@@ -4,20 +4,40 @@ To access the AWS console or get temporary credentials for the AWS CLI requires 
 1. [Register your AWS account](#register-account-with-speedrun) with Speedrun. 
 2. [Create Speedrun IAM roles](#create-role-for-use-with-speedrun) that specify the GitHub Organizations, Teams and Users who can assume the role and what AWS resources and actions they can access.
 
+# Create a role to prove access of AWS account
+
+First create a role with name `speedrun-account-and-role-linking`. This role allows Speedrun to call GetRole on roles named speedrun-* in your AWS account. Speedrun uses it to inspect the trust policy on Speedrun roles to get the GitHub Organizations, Teams and Users that can assume a role.  The trust policy only allows Speedrun to assume the role when you are authenticated with **your** GitHub account.  This is how Speedrun proves you have access to the AWS account to register it. Only someone with access to the AWS account can create this role and associate it with **your** GitHub account.
+
+## Creating roles with CloudFormation (preferred)
+
+This creates the necessary `speedrun-account-and-role-linking`, `speedrun-ReadOnly` and optionally will create the `speedrun-Administrator` roles using Cloudformation.  Log into the AWS console in the account you want to register before running.  Click through the prompts and accept that it will create IAM roles.  Upon completion, proceed with [register your account](#register-account-with-speedrun).
+
+```
+#link
+https://us-east-1.console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/quickcreate?templateURL=https://speedrun-prod-public-cfn-us-west-2.s3.us-west-2.amazonaws.com/speedrun-roles.yml&stackName=Speedrun-Roles&param_AuthorizedGitHubUsers=${user}&param_CreateAdministratorRole=~~~Create Administrator Role {"type":"checkbox", "default": false}~~~&param_EnableSpeedrunBetaEndpoint=~~~Enable Beta Endpoint {"type":"checkbox", "default": false}~~~
+```
+
+## Creating roles with the CLI (alternate)
+
 > 💡 **Note**
 > To run the following commands, use the AWS CLI with credentials that allow `iam:create-role`, `iam:put-role-policy` and `iam:attach-role-policy` actions.  If you don't know your AWS Account Id, follow [these instructions](#getting-your-aws-account-id).
 
-# Create a role to prove access of AWS account
-
-First use these commands to create a role with name `speedrun-account-and-role-linking`. This role allows Speedrun to call GetRole on roles named speedrun-* in your AWS account. Speedrun uses it to inspect the trust policy on Speedrun roles to get the GitHub Organizations, Teams and Users that can assume a role.  The trust policy only allows Speedrun to assume the role when you are authenticated with **your** GitHub account.  This is how Speedrun proves you have access to the AWS account to register it. Only someone with access to the AWS account can create this role and associate it with **your** GitHub account.
-
-> ⏩ **Note** If you prefer using Cloudformation to the CLI, follow [these](#cloudformation) instructions, then proceed with [Register your account](#register-account-with-speedrun)
+This creates the necessary `speedrun-account-and-role-linking` role
 
 ```
 #copy
 ~~~principalKey=Enable beta {"type":"checkbox", "default":false, "suppress": true, "transform":"value?'betaAndProd':'prod'"}~~~
 aws iam create-role --role-name speedrun-account-and-role-linking --assume-role-policy-document '{ "Version": "2012-10-17", "Statement": [ { "Effect": "Allow", "Principal": ${principal[principalKey]}, "Action": "sts:AssumeRole", "Condition": { "StringEquals": { "sts:ExternalId": "${user}" } } }, { "Effect": "Allow", "Principal": ${principal[principalKey]}, "Action": "sts:SetSourceIdentity" } ]}'
 aws iam put-role-policy --role-name speedrun-account-and-role-linking --policy-name GetRole_Access_On_Speedrun_Roles --policy-document '{ "Version": "2012-10-17", "Statement": [ { "Effect": "Allow", "Action": "iam:GetRole", "Resource": "arn:aws:iam::~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~:role/speedrun-*" } ] }'
+```
+
+Next create a role called `speedrun-ReadOnly` or `speedrun-Administrator` with the respective role policies.  They will inherit the access permissions of the `speedrun-account-and-role-linking` role, so only your GitHub account can assume them.  To enable other GitHub users, teams and organizations to assume roles after [registering your account](#register-account-with-speedrun) [[modify the allowed ExternalIds in your role's trust policy|Role-Permissions]] and then [[sync it|Role-Permissions#syncing-permissions-when-they-change-1]].
+
+```
+#copy
+~~~principalKey=Enable beta {"type":"checkbox", "default":false, "suppress": true, "transform":"value?'betaAndProd':'prod'"}~~~
+aws iam create-role --role-name speedrun-~~~roleType=Role Type {"type":"select", "options":["Administrator","ReadOnly"], "default":"ReadOnly"}~~~ --assume-role-policy-document '{ "Version": "2012-10-17", "Statement": [ { "Effect": "Allow", "Principal": ${principal[principalKey]}, "Action": "sts:AssumeRole" }, { "Effect": "Allow", "Principal": ${principal[principalKey]}, "Action": "sts:SetSourceIdentity" } ]}'
+aws iam attach-role-policy --role-name speedrun-${roleType} --policy-arn arn:aws:iam::aws:policy/${roleType}Access
 ```
 
 <details>
@@ -79,17 +99,6 @@ Invoke the Speedrun register/account api to register your account.  Speedrun wil
 https://speedrun-api.us-west-2.nobackspacecrew.com/v1/register/~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~
 ```
 
-# Create role for use with Speedrun
-
-Now that you've registered an account, you can create a role.  This will create a role called `speedrun-ReadOnly` or `speedrun-Administrator` with the respective role policies.  They will inherit the access permissions of the `speedrun-account-and-role-linking` role, so only your GitHub account can assume them.  To enable other GitHub users, teams and organizations to assume roles [[modify the allowed ExternalIds in your role's trust policy|Role-Permissions]] and then [[sync it|Role-Permissions#syncing-permissions-when-they-change-1]].
-
-```
-#copy
-~~~principalKey=Enable beta {"type":"checkbox", "default":false, "suppress": true, "transform":"value?'betaAndProd':'prod'"}~~~
-aws iam create-role --role-name speedrun-~~~roleType=Role Type {"type":"select", "options":["Administrator","ReadOnly"], "default":"ReadOnly"}~~~ --assume-role-policy-document '{ "Version": "2012-10-17", "Statement": [ { "Effect": "Allow", "Principal": ${principal[principalKey]}, "Action": "sts:AssumeRole" }, { "Effect": "Allow", "Principal": ${principal[principalKey]}, "Action": "sts:SetSourceIdentity" } ]}'
-aws iam attach-role-policy --role-name speedrun-${roleType} --policy-arn arn:aws:iam::aws:policy/${roleType}Access
-```
-
 # Update settings with your account id and role name
 Now set the **AWS Account Id for Classic** to your account id and **Role** to `speedrun-Administrator` or `speedrun-ReadOnly` in Speedrun settings
 ```
@@ -133,15 +142,6 @@ If you want to create a role with a custom policy, call it something prefixed wi
 To allow access to users, groups and orgs other than yourself, [[modify the allowed ExternalIds|Role-Permissions#speedrun-roles]].
 
 # Addendum
-
-## Cloudformation
-
-This creates the necessary `speedrun-account-and-role-linking`, `speedrun-ReadOnly` and optionally will create the `speedrun-Administrator` roles using Cloudformation.  Click through the prompts and accept that it will create IAM roles.  Upon completion, proceed with [register your account](#register-account-with-speedrun).
-
-```
-#link
-https://us-east-1.console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/quickcreate?templateURL=https://speedrun-prod-public-cfn-us-west-2.s3.us-west-2.amazonaws.com/speedrun-roles.yml&stackName=Speedrun-Roles&param_AuthorizedGitHubUsers=${user}&param_CreateAdministratorRole=~~~Create Administrator Role {"type":"checkbox", "default": false}~~~&param_EnableSpeedrunBetaEndpoint=~~~Enable Beta Endpoint {"type":"checkbox", "default": false}~~~
-```
 
 ## Cloudformation Template Download
 
