@@ -31,7 +31,7 @@ aws iam create-role --role-name speedrun-account-and-role-linking --assume-role-
 aws iam put-role-policy --role-name speedrun-account-and-role-linking --policy-name GetRole_Access_On_Speedrun_Roles --policy-document '{ "Version": "2012-10-17", "Statement": [ { "Effect": "Allow", "Action": "iam:GetRole", "Resource": "arn:aws:iam::~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~:role/speedrun-*" } ] }'
 ```
 
-Next create a role called `speedrun-ReadOnly` or `speedrun-Administrator` with the respective role policies.  They will inherit the access permissions of the `speedrun-account-and-role-linking` role, so only your GitHub account can assume them.  To enable other GitHub users, teams and organizations to assume roles after [registering your account](#register-account-with-speedrun) [[modify the allowed ExternalIds in your role's trust policy|Role-Permissions]] and then [[sync it|Role-Permissions#syncing-permissions-when-they-change-1]].
+Next create a role called `speedrun-ReadOnly` or `speedrun-Administrator` with the respective role policies.  They will inherit the access permissions of the `speedrun-account-and-role-linking` role, so only your GitHub account can assume them.  To enable other GitHub users, teams and organizations to assume roles after [registering your account](#register-account-with-speedrun) follow the instructions to [[modify the allowed ExternalIds in your role's trust policy|Role-Permissions]] and then [[sync it|Role-Permissions#syncing-permissions-when-they-change-1]].
 
 ```
 #copy
