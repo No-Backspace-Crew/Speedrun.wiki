@@ -4,7 +4,7 @@
 3. [Reload](?reload) this page
 
 # Play with a live demo
-Get a taste for the power on the [[demo|Demo]] page.
+Since Speedrun is different than anything out there, to wrap your head around it's capabilities, try the live [[demo|Demo]].  You don't even need an AWS account, it uses ours!
 
 # Learn the basics
 ## Using a template
