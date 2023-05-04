@@ -20,7 +20,7 @@ This will use the `#copy` template to copy something to the clipboard.
 This was copied by ${user}
 ```
 
-Read more about templates, the different template types, built-in templates and how to build your own [[here|Templates]].
+Read more about templates, the different template types, built-in templates for running things like CloudWatch queries and how to build your own [[here|Templates]].
 
 ## Prompting for inputs
 To prompt the user, wrap the prompt name with 3 tildes (`~~~`) on each side.  Speedrun will replace it with what the user enters.
@@ -44,7 +44,7 @@ Here `${user.toUpperCase()}` is used to get the current GitHub username in upper
 This is ${user.toUpperCase()}'s favorite color: ~~~Favorite Color~~~
 ```
 
-Read more about using JavaScript, helper functions and defining your own functions [[here|Using-Javascript]].
+Read more about using JavaScript, the built-in helper functions and defining your own functions [[here|Using-Javascript]].
 
 ## Learning the User Interface
 
