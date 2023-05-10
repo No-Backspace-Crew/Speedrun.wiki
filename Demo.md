@@ -120,9 +120,11 @@ Click the Show Speedrun Config button below to see how little config is powering
           regions: {
             "us-west-2" : {
               account: '205348963185',
+              functionUrl: 'a2bocmnz4calxsxunj4ht7uibm0qcbsm'
             },
             "us-east-2" : {
-              account: '330023003565'
+              account: '330023003565',
+              functionUrl: 'TBD'
             }
           } 
        } 
