@@ -124,7 +124,7 @@ Click the Show Speedrun Config button below to see how little config is powering
             },
             "us-east-2" : {
               account: '330023003565',
-              functionUrl: 'TBD'
+              functionUrl: 'g37mubrn2y3mlbqacsow64wz4m0rfjky'
             }
           } 
        } 
