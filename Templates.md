@@ -132,8 +132,9 @@ Render a website in an iframe, the block content is the url for the iframe.
 | `width`        | iframe width value  | false | 100%
 
 ## `lambda`
-Invoke a lambda with the block content as the payload
+Invoke a lambda with the block content as the payload.  If you use `functionName` your role requires InvokeFunction.  If you use `functionUrl` your role requires InvokeFunctionUrl, you get access to caller identity in your Lambda, and it uses [Lambda Function Urls](https://docs.aws.amazon.com/lambda/latest/dg/lambda-urls.html)
 
 | variable      | purpose       | required      | default
 | ------------- | ------------- | ------------- | -------
-| `functionName`        | The name of the lambda function to invoke  | true | undefined
+| `functionName`        | The name of the lambda function to invoke  | this or functionUrl is required | undefined
+| `functionUrl`        | The subdomain for the lambda function url or full lambda function url | this or functionName is required | undefined
