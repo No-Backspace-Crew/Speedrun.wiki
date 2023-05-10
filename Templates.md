@@ -62,7 +62,7 @@ Copy is used to copy something to the clipboard.  An example would be to build a
 #### iframe
 Embed an iframe on the page, set the block content to the `src` of the iframe.  An example would be to embed a CloudWatch dashboard on your page.  See [iframe properties](#iframe-1) for supported configuration, or the [cookbook](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/iframes.md) for examples.
 #### lambda
-Invoke an AWS lambda function with content as the payload and copy the result to the clipboard.  An example would be to invoke a lambda function that blocks a username the user is prompted for.
+Invoke an AWS Lambda function with content as the payload and copy the result to the clipboard.  An example would be to invoke a lambda function that blocks a username the user is prompted for.  It also works for AWS Lambda function urls.
 
 # Built-in templates
 
