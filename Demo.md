@@ -36,6 +36,25 @@ But Nina has to transfer a call before you show her, so you improve the tool to 
 ~~~key=Sticker {type:'select', options: {'No Backspace Crew':'nobackspacecrew.svg','Speedrun':'speedrun.svg'}}~~~
 ```
 
+# Invoking a Lambda
+
+Now you want someone to say "Hello" to you, but no one is in the office, so you get a Lambda to greet you instead.
+
+```
+#lambda {function:"HelloWorldService"}
+{
+  "name": "~~~Name {default:'Samuel L. Jackson'}~~~"
+}
+```
+
+But then you get to thinking, maybe you want to get some warm nuts.  You go to the break room and use the Lambda powered warm nuts dispenser.  Somehow it knows your GitHub login!
+
+#lambda {functionUrl:"${lambdaFunctionUrl}"}
+{
+  "warmed": ~~~Warm the nuts? {type: 'checkbox', default:true}~~~
+}
+```
+
 # Querying a DynamoDB table
 
 Your boss wants to know how many occurrences of a word are in the Nickelback song [Photograph](https://www.youtube.com/watch?v=BB0DU4DoPP4). Luckily you have a database with the word frequency mirrored across two AWS accounts in separate regions for availability.  You whip this together, slack him the link. He 😍's it and you get a raise.
