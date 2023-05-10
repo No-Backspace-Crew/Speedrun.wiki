@@ -41,7 +41,7 @@ But Nina has to transfer a call before you show her, so you improve the tool to 
 Now you want someone to say "Hello" to you, but no one is in the office, so you get a Lambda to greet you instead.
 
 ```
-#lambda {function:"HelloWorldService"}
+#lambda {functionName:"HelloWorldService"}
 {
   "name": "~~~Name {default:'Samuel L. Jackson'}~~~"
 }
