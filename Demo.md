@@ -47,7 +47,7 @@ Now you want someone to say "Hello" to you, but no one is in the office, so you 
 }
 ```
 
-But then you get to thinking, maybe you want to get some warm nuts.  You go to the break room and use the Lambda powered warm nuts dispenser.  Somehow it knows your GitHub login!
+This demo is sweet, but you're hungry.  You go to the break room and use the Lambda powered warm nuts dispenser.  Somehow it knows your GitHub login!
 
 ```
 #lambda {functionUrl:"${lambdaFunctionUrl}"}
