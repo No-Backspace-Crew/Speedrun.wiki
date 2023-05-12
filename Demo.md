@@ -124,7 +124,7 @@ ${user}
 
 The [Getting Started](Getting-Started#learn-the-basics) page goes into more details about the markdown syntax and how it all works.
 
-Click the Show Speedrun Config button below to see how little config is powering all of this.  The trust policy on the Demo role is set to allow any GitHub user that is using the Speedrun app.
+Below if you look for `#srConfig` you'll see how little config is powering all of this.  The trust policy on the Demo role is set to allow any GitHub user that is using the Speedrun app.
 
 > **💡 Tip**
 > Click the Code tab on any block to see the underlying Markdown that you would put on your wiki page.  Click the ![copy](https://user-images.githubusercontent.com/97474956/201821050-e1acc9f6-d41f-4485-9616-0b694f211d4e.svg) icon to copy the underlying Markdown to the clipboard.
@@ -153,7 +153,8 @@ Click the Show Speedrun Config button below to see how little config is powering
       "args" : ["words"],
       "body" : "return words[Math.floor(Math.random()*words.length)]"
     },
-    srServiceFilter:'DecacornService'
+    srServiceFilter:'DecacornService',
+    showSRConfig: true
 }
 ```
 
