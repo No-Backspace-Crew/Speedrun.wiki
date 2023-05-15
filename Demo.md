@@ -14,7 +14,7 @@ filter fault>0
 | stats count(*), sum(rocks) by details, bin(1m)
 ```
 
-Now you want to see what timestamps you got more than a certain number of rocks
+Now you want to see what timestamps you got more than a certain number of rocks.  Click **Open AWS Console**, then **Ok** after you've selected your number of rocks.  Finally click **Run query** in the console to execute it.
 
 ```
 #CWLInsights
@@ -25,7 +25,7 @@ sort by rocks desc
 
 # Poking around in S3
 
-Nina from accounts payable had an extra moment and wants to see the new sticker designs before the Bobs see them. You oblige with this link to go to the sticker bucket for the region.
+Nina from accounts payable had an extra moment and wants to see the new sticker designs before the Bobs see them. You oblige with this link to go to the sticker bucket for the region.  I'll leave off the exact buttons you need to click, see if you understand the interface enough to do it.
 
 ```
 #S3Bucket
@@ -40,7 +40,7 @@ But Nina has to transfer a call before you show her, so you improve the tool to 
 
 # Invoking a Lambda
 
-Now you want someone to say "Hello" to you, but no one is in the office, so you get a Lambda to greet you instead.
+Now you want someone to say "Hello" to you, but no one is in the office, so you get a Lambda to greet you instead.  Paste what it copies to the clipboard somewhere to see the result after you've run it.
 
 ```
 #lambda {functionName:"HelloWorldService"}
@@ -49,7 +49,7 @@ Now you want someone to say "Hello" to you, but no one is in the office, so you 
 }
 ```
 
-This demo is sweet, but you're hungry.  You go to the break room and use the Lambda powered warm nuts dispenser.  Somehow it knows your GitHub login!
+This demo is sweet, but you're hungry.  You go to the break room and use the Lambda powered warm nuts dispenser.  Somehow it knows your GitHub login!  Paste what it copies to the clipboard somewhere to see the result after you've run it.
 
 ```
 #lambda {functionUrl:"${lambdaFunctionUrl}"}
@@ -110,13 +110,13 @@ ${Date.now()}
 You want to file a complaint about the documentation quality.
 
 ```
-#download {'filename':'complaint.txt', 'words':['difficult','shady','funky','poor', 'feral']}
+#download {'filename':'complaint.txt', 'words':['difficult','unclear','obtuse','unpolished','hard']}
 ${dayjs().format('MM-DD-YYYY')}
 
 Dear ~~~Name {default:'Adam'}~~~,
 
-Your docs did me dirty.  Never have I seen content that was so ${randWord(words)}.
-I did go ahead and make some edits to improve them.
+Your docs did me dirty.  There were so many steps! They were so ${randWord(words)}!
+I've submitted a pull request to improve them and make them easier.
 
 Cheers,
 ${user}
