@@ -63,6 +63,8 @@ Copy is used to copy something to the clipboard.  An example would be to build a
 Embed an iframe on the page, set the block content to the `src` of the iframe.  An example would be to embed a CloudWatch dashboard on your page.  See [iframe properties](#iframe-1) for supported configuration, or the [cookbook](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/iframes.md) for examples.
 #### lambda
 Invoke an AWS Lambda function with content as the payload and copy the result to the clipboard.  An example would be to invoke a lambda function that blocks a username the user is prompted for.  It also works for AWS Lambda function urls.
+#### stepfunction
+Invoke an AWS Step Function with content as the payload and open the execution in a new tab.  An example would be to kick off a account unlock step function that checks for fraud before reactivating an account.
 
 # Built-in templates
 
@@ -132,9 +134,16 @@ Render a website in an iframe, the block content is the url for the iframe.
 | `width`        | iframe width value  | false | 100%
 
 ## `lambda`
-Invoke a lambda with the block content as the payload.  If you use `functionName` your role requires InvokeFunction.  If you use `functionUrl` your role requires InvokeFunctionUrl, you get access to caller identity in your Lambda, and it uses [Lambda Function Urls](https://docs.aws.amazon.com/lambda/latest/dg/lambda-urls.html)
+Invoke a lambda with the block content as the payload.  If you use `functionName` your role requires `InvokeFunction` permissions.  If you use `functionUrl` your role requires `InvokeFunctionUrl` permissions, you get access to caller identity in your Lambda, and it uses [Lambda Function Urls](https://docs.aws.amazon.com/lambda/latest/dg/lambda-urls.html)
 
 | variable      | purpose       | required      | default
 | ------------- | ------------- | ------------- | -------
 | `functionName`        | The name of the lambda function to invoke  | this or functionUrl is required | undefined
 | `functionUrl`        | The subdomain for the lambda function url or full lambda function url | this or functionName is required | undefined
+
+## `!stepfunction`
+Invoke a step function with the block content as the payload.  Your role requires `stepfunction:StartExecution` and `stepfunction:DescribeExecution` permissions.
+
+| variable      | purpose       | required      | default
+| ------------- | ------------- | ------------- | -------
+| `functionName`        | The name of the step function to invoke  | true | undefined
