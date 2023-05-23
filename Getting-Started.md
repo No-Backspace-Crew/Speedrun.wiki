@@ -104,6 +104,6 @@ Speedrun does the following when you load a markdown page.
 1. Finds all the configuration for current page and uses it to build the toolbar
 2. Looks for code fences that use a defined template, adds buttons to them and renders a preview.
 3. When the do it button is clicked; prompts for any inputs, resolve any variables, and run all JavaScript code to process the template.
-4. Depending on the template type, copy the result to the clipboard, open a link, federate into the AWS Console or download the result as a file.
+4. Depending on the template type, copy the result to the clipboard, open a link, federate into the AWS Console, invoke a lambda or step function or download the result as a file.
 
 
