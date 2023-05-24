@@ -2,7 +2,7 @@
 > <br>⚠️ The blocks on this page require you to approve permissions for the Speedrun Prod Github App.  These permissions enable Speedrun to authorize access to AWS roles based on your GitHub username, teams and organizations.
 
 > **💡 Tip**
-> Click the Code tab on any block to see the underlying raw Markdown.  Click the ![copy](https://user-images.githubusercontent.com/97474956/201821050-e1acc9f6-d41f-4485-9616-0b694f211d4e.svg) icon to copy the underlying Markdown to the clipboard.
+> Click the **Code** tab on any block to see the underlying raw Markdown.  Click the ![copy](https://user-images.githubusercontent.com/97474956/201821050-e1acc9f6-d41f-4485-9616-0b694f211d4e.svg) icon to copy the underlying Markdown to the clipboard.
 
 # Querying CloudWatch Logs
 
