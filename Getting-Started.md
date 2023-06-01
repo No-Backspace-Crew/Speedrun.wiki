@@ -8,7 +8,7 @@ Since Speedrun is different than anything out there, to wrap your head around it
 
 # Learn the basics
 ## Using a template
-Each Speedrun block starts with a [[template|Templates]] which tells Speedrun what to do.  The most basic template is the `#copy` template which copies something to the clipboard.  To get Speedrun to find and wire up your block, wrap your content with [code fences](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#fenced-code-blocks) (```` ``` ````), put the `#template` you want to use on a new line and enter any content below that.
+Each Speedrun block starts with a [[template|Templates]] which tells Speedrun what to do.  The simplest template is the `#copy` template which copies something to the clipboard, but there are others including ones to federate into the AWS console, invoke Lambdas and Step Functions.  To get Speedrun to find and wire up your block, wrap your content with [code fences](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#fenced-code-blocks) (```` ``` ````), put the `#template` you want to use on a new line and enter any content below that.
 
 > **💡 Tip**
 > Click the Code tab to see the underlying Markdown for an entry.  Click the ![copy](https://user-images.githubusercontent.com/97474956/201821050-e1acc9f6-d41f-4485-9616-0b694f211d4e.svg) icon to copy the underlying Markdown to the clipboard.
@@ -55,7 +55,7 @@ Find out how to use the toolbar and the interface here: [[User Interface Documen
 Speedrun configuration is used to define the services and regions that appear in the toolbar.  It also sets variables such as the optional AWS account and role used when setting the context for each Speedrun block. You can see the current context variables by clicking the `Debug` tab of any Speedrun block.  To configure all the AWS accounts and configuration your team uses read configuring Speedrun for your environment [[here|Speedrun Configuration]]
 
 # Getting AWS Credentials
-Hold on speedy, first you need to configure your accounts and roles.
+Hold on speedy, first you need to configure your accounts and roles.  If you wanted to use [Granted](https://granted.dev) as a credentials broker instead of the more feature rich Speedrun one, follow this [cookbook](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/granted.md).
 
 ## Create Speedrun Roles
 Follow [[this wiki|Creating-Speedrun-Roles]] to create the necessary Speedrun roles and to register your AWS account
