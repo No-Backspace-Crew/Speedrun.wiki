@@ -107,7 +107,7 @@ ${Date.now()}
 ```
 
 # Complaint Letter
-You want to file a complaint about the documentation quality.
+You want to file a complaint about the documentation quality. **Note** You must be signed into GitHub for it to populate your username in the signature.
 
 ```
 #download {'filename':'complaint.txt', 'words':['difficult','unclear','obtuse','unpolished','hard']}
