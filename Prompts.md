@@ -55,6 +55,12 @@ Changes the type of input. It can be set to `checkbox`, `textarea`, `select` or 
 > `select` requires you also set the `options` parameter below
 
 
+## label
+Put a label below the input to describe it.  Supports some html tags for rich formatting including `a`,`b`,`i`,`u` and `st`.
+|default|valid values
+|---|---
+|`undefined`|Any string i.e. `Enter a valid <a href='https://docs.aws.amazon.com/accounts/latest/reference/welcome-first-time-user.html'>AWS Account</a> number`
+
 ## options
 Set the valid options in the select.  `type` must be set to `select`.  Options supports both maps and arrays of options.
 |default|valid values
@@ -63,6 +69,12 @@ Set the valid options in the select.  `type` must be set to `select`.  Options s
 
 >💡 **Note**
 > template literal `${}` content is allowed in both options and values.  It can even reference an array or map in your configuration.
+
+## placeholder
+Set the placeholder text for an input of type `text` or `textarea`
+|default|valid values
+|---|---
+|`undefined`|Any string i.e. `Your account number`
 
 ## suppress
 If set to `true`, it will replace the prompt with an empty string instead of the value the user entered.  If it is on a line of its own, it will omit the line from the output.
@@ -93,3 +105,12 @@ The return value of a prompt is always a `String`, if you are assigning it to a 
 |dayjs|`dayjs(isNumeric(value) ? _.toNumber(value)*1000 : value)`
 |dayjs.utc|`dayjs.utc(isNumeric(value) ? _.toNumber(value)*1000 : value)`
 
+# Input Validation
+You can prevent user from submitting until all inputs are valid.  Invalid inputs are outlined in red.  The following validations are supported: `required`, `pattern`, `minlength`, `maxlength`.  Add the key to your prompt options to use, i.e. `~~~Required Text {required:true}~~~`
+
+|key|purpose|valid values
+|---|---|---
+|`required`|Require input for this prompt| `true`\|`false`
+|`pattern`| Require input matches a [regex](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions)|  regex as a string i.e. `"\\w{4}"`
+|`minlength`|Require input has min length| A number i.e. `4`
+|`maxlength`|Require input has a max length| A number i.e. `10`
