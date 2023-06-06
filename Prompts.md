@@ -118,6 +118,15 @@ You can prevent user from submitting until all inputs are valid.  Invalid inputs
 # Setting Title of Prompts
 By default the title of the modal for prompting the user is `Input`, if you'd like to change the title, set the variable `inputTitle` somewhere in your `srConfig` hierarchy.  For example, this will change the prompt to `Enter your name`
 
+````
+```
+#copy {inputTitle: 'Enter your name'}
+My name is: ~~~Name~~~
+```
+````
+
+Results in:
+
 ```
 #copy {inputTitle: 'Enter your name'}
 My name is: ~~~Name~~~
