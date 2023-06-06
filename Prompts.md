@@ -114,3 +114,10 @@ You can prevent user from submitting until all inputs are valid.  Invalid inputs
 |`pattern`| Require input matches a [regex](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions)|  regex as a string i.e. `"\\w{4}"`
 |`minlength`|Require input has min length| A number i.e. `4`
 |`maxlength`|Require input has a max length| A number i.e. `10`
+
+# Setting Title of Prompts
+By default the title of the modal for prompting the user is `Input`, if you'd like to change the title, set the variable `inputTitle` somewhere in your `srConfig` hierarchy.  For example, this will change the prompt to `Enter your name`
+
+```#copy {inputTitle: 'Enter your name'}
+My name is: ~~~Name~~~
+```
