@@ -59,7 +59,7 @@ Changes the type of input. It can be set to `checkbox`, `textarea`, `select` or 
 Put a label below the input to describe it.  Supports some html tags for rich formatting including `a`,`b`,`i`,`u` and `st`.
 |default|valid values
 |---|---
-|`undefined`|Any string i.e. `Enter a valid <a href='https://docs.aws.amazon.com/accounts/latest/reference/welcome-first-time-user.html'>AWS Account</a> number`
+|`undefined`|Any string i.e. `"Enter a valid <a href='https://docs.aws.amazon.com/accounts/latest/reference/welcome-first-time-user.html'>AWS Account</a> number"`
 
 ## options
 Set the valid options in the select.  `type` must be set to `select`.  Options supports both maps and arrays of options.
