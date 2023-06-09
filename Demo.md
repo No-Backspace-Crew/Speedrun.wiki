@@ -66,6 +66,17 @@ This demo is sweet, but you're hungry.  You go to the break room and use the Lam
 }
 ```
 
+# Invoking a Step Function
+
+Now it's dinner time.  You heard from your coworker George that there is a place called "Hot Soup" down the street that serves delicious soups but the owner Yev can be a bit feisty.  They've moved to using an online ordering system powered by Step Functions.  You decide to order a soup.  Click the **Run** button below to put in your soup order.  See if Yev decides to give you a soup.
+
+```
+#!stepfunction {functionName:'HotSoup', inputTitle:'Order a soup'}
+{
+   "message" : ~~~Soup order {type:'textarea', transform:'JSON.stringify(value)', label:"Enter your soup order. Ask nicely and don't push it."}~~~
+}
+```
+
 # Querying a DynamoDB table
 
 Your boss wants to know how many occurrences of a word are in the Nickelback song [Photograph](https://www.youtube.com/watch?v=BB0DU4DoPP4). Luckily you have a database with the word frequency mirrored across two AWS accounts in separate regions for availability.  You whip this together, slack him the link. He 😍's it and you get a raise.
