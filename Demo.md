@@ -73,7 +73,7 @@ Now it's dinner time.  You heard from your coworker George that there is a place
 ```
 #!stepfunction {functionName:'HotSoup', inputTitle:'Order a soup'}
 {
-   "message" : ~~~Soup order {type:'textarea', transform:'JSON.stringify(value)', required: true, label:"Enter your soup order. Ask nicely and don't push it."}~~~
+   "message" : ~~~Soup order {type:'textarea', transform:'JSON.stringify(value)', label:"Enter your soup order. Ask nicely and don't push it."}~~~
 }
 ```
 
