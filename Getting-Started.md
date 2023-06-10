@@ -37,7 +37,7 @@ Further you can use prompts to set variables.  The syntax is: `~~~variable=Promp
 This is ${user}'s favorite loud color ${color.toUpperCase()}
 This is ${user}'s favorite color: ~~~color=Favorite Color~~~
 ```
-Read more about prompts, changing the prompt type, default values and transforming inputs [[here|Prompts]].
+Read more about prompts, changing the prompt type, adding validation, labels, default values and transforming inputs [[here|Prompts]].
 
 ## Running JavaScript
 To use JavaScript wrap content with `${}`.
