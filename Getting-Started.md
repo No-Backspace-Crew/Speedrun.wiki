@@ -29,6 +29,12 @@ To prompt the user, wrap the prompt name with 3 tildes (`~~~`) on each side.  Sp
 #copy
 This is ${user}'s favorite color: ~~~Favorite Color~~~
 ```
+
+Further you can use prompts to set variables.  The syntax is: `~~~variable=Prompt Text~~~` You can reference a variable before and after it is defined.
+
+This is ${user}'s favorite loud color ${color.toUpperCase()}
+This is ${user}'s favorite color: ~~~color=Favorite Color~~~
+
 Read more about prompts, changing the prompt type, default values and transforming inputs [[here|Prompts]].
 
 ## Running JavaScript
