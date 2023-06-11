@@ -51,7 +51,7 @@ But Nina has to transfer a call before you show her, so you improve the tool to 
 Now you want someone to say "Hello" to you, but no one is in the office, so you get a Lambda to greet you instead.  Paste what it copies to the clipboard somewhere to see the result after you've run it.
 
 ```
-#lambda {functionName:"HelloWorldService"}
+#!lambda {functionName:"HelloWorldService"}
 {
   "name": "~~~Name {default:'Samuel L. Jackson'}~~~"
 }
@@ -60,7 +60,7 @@ Now you want someone to say "Hello" to you, but no one is in the office, so you 
 This demo is sweet, but you're hungry.  You go to the break room and use the Lambda powered warm nuts dispenser.  Somehow it knows your GitHub login!  Paste what it copies to the clipboard somewhere to see the result after you've run it.
 
 ```
-#lambda {functionUrl:"${lambdaFunctionUrl}"}
+#!lambda {functionUrl:"${lambdaFunctionUrl}"}
 {
   "warmed": ~~~Warm the nuts? {type: 'checkbox', default:true}~~~
 }
