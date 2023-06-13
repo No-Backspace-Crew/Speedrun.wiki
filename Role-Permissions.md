@@ -35,11 +35,15 @@ https://speedrun-api.us-west-2.nobackspacecrew.com/v1/delete/role/~~~awsAccountI
 > To invoke this api your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role. For other roles you must match one of the Users, Teams or Organizations listed in the trust policy for the `speedrun-account-and-role-linking` role.
 
 # Speedrun roles
-Speedrun roles must be named with the prefix `speedrun-` By default, any username, organization or team listed in the allowed ExternalId's of the [Account linking role](#account-linking-role) can assume the Speedrun role (Even without syncing).  To change who can assume the role, set the allowed ExternalId's in the role's trust policy and sync it.
+Speedrun roles **must** be named with the prefix `speedrun-` By default, any username, organization or team listed in the allowed ExternalId's of the [Account linking role](#account-linking-role) can assume the Speedrun role (Even without syncing).  To change who can assume the role, set the allowed ExternalId's in the role's trust policy and sync it.
 
 # Specifying Permissions
 ## Usernames
 Use the GitHub username of the user
+
+> ⚠️ **Note**
+> To use organizations or teams, you need to add the [Speedrun Prod App](https://github.com/apps/speedrun-prod) to your Organization.  If you need to refresh your current [permissions](https://speedrun-api.us-west-2.nobackspacecrew.com/v1/user/permissions) because you just added access, use the [logout endpoint](https://speedrun-api.us-west-2.nobackspacecrew.com/v1/logout)
+
 ## Organizations
 Use `@slug-for-the-organization`.  The slug is the value in the url for the organization.  For example, if the url is: `https://github.com/No-Backspace-Crew`, the slug is `No-Backspace-Crew` and you would use `@No-Backspace-Crew` to give that Organization access.
 ## Teams
