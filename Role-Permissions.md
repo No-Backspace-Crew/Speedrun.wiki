@@ -42,7 +42,7 @@ Speedrun roles **must** be named with the prefix `speedrun-` By default, any use
 Use the GitHub username of the user
 
 > ⚠️ **Note**
-> To use organizations or teams, you need to add the [Speedrun Prod App](https://github.com/apps/speedrun-prod) to your Organization.  If you need to refresh your current [permissions](https://speedrun-api.us-west-2.nobackspacecrew.com/v1/user/permissions) because you just added access, use the [logout endpoint](https://speedrun-api.us-west-2.nobackspacecrew.com/v1/logout)
+> To use organizations or teams, you need to add the [Speedrun Prod App](https://github.com/apps/speedrun-prod) to your Organization.  If you need to refresh your current [permissions](https://speedrun-api.us-west-2.nobackspacecrew.com/v1/user/authenticate) because you just added access, use the [logout endpoint](https://speedrun-api.us-west-2.nobackspacecrew.com/v1/logout)
 
 ## Organizations
 Use `@slug-for-the-organization`.  The slug is the value in the url for the organization.  For example, if the url is: `https://github.com/No-Backspace-Crew`, the slug is `No-Backspace-Crew` and you would use `@No-Backspace-Crew` to give that Organization access.
