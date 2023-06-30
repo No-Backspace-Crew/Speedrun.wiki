@@ -13,6 +13,7 @@ When you document how to do something, you are only getting someone half-way the
 1. Creating executable runbooks
 1. Dynamically deeplinking into the AWS console or any website
 1. Wrapping a command line with a UI
+1. Allowing only authorized users to invoke a AWS Lambda or Step Function
 1. Reducing toil, clicks, and user error
 1. Enabling a non-technical user to click a button to do something
 1. Encouraging [least privilege access](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html#grant-least-privilege) by reducing effort to use scoped-down roles
