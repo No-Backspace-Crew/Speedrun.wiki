@@ -101,7 +101,7 @@ If you have the [AWS CLI installed](https://docs.aws.amazon.com/cli/latest/userg
 aws sts get-caller-identity
 ```
 # Next Steps
-Either look into the [cookbook](Cookbooks) for some examples of configuration, join the [Discord](https://discord.gg/E7TRpqb%58RY) for help or learn more about how it works below.
+Either look into the [cookbooks](Cookbook) for some examples of configuration, join the [Discord](https://discord.gg/E7TRpqb%58RY) for help or learn more about how it works below.
 
 # How it works
 
