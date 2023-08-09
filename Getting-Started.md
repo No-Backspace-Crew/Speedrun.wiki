@@ -18,7 +18,7 @@ Each Speedrun block starts with a [[template|Templates]] which tells Speedrun wh
 > **💡 Tip**
 > Click the Code tab to see the underlying Markdown for an entry.  Click the ![copy](https://user-images.githubusercontent.com/97474956/201821050-e1acc9f6-d41f-4485-9616-0b694f211d4e.svg) icon to copy the underlying Markdown to the clipboard.
 
-This will use the `#copy` template to copy something to the clipboard.
+This will use the `#copy` template to copy something to the clipboard.  Click the green **Copy** button to invoke it.
 
 ```
 #copy
