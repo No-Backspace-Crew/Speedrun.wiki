@@ -12,7 +12,7 @@ As a side hustle, you landed a rover on the moon to collect moon rocks.  The rov
 1. Click the **Open AWS Console** button to go to the AWS Console all set up.
 1. Click **Run query** in the console to execute it.  
 
-If you'd like, change the region in the Speedrun toolbar at the top of this page and to do the same thing in another account and region.
+If you'd like, change the region in the Speedrun toolbar at the top of this page to do the same thing in another account and region.
 
 ```
 #CWLInsights
@@ -20,7 +20,7 @@ filter fault>0
 | stats count(*), sum(rocks) by details, bin(1m)
 ```
 
-Now you want to see what timestamps you got more than a certain number of rocks.  
+Now you want to see the timestamps when you collected more than a certain number of rocks.  Notice how it dynamically builds the query based on your input.
 
 1. Click **Open AWS Console** then **Ok** after you've selected your number of rocks.
 1. Finally click **Run query** in the console to execute it.
