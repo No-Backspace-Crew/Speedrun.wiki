@@ -101,7 +101,10 @@ If you have the [AWS CLI installed](https://docs.aws.amazon.com/cli/latest/userg
 aws sts get-caller-identity
 ```
 # Next Steps
-Either look into the [cookbooks](Cookbook) for some examples of configuration, join the [Discord](https://discord.gg/E7TRpqb%58RY) for help or learn more about how it works below.
+1. Join the [Discord](https://discord.gg/E7TRpqb%58RY) for help
+1. Read [cookbooks](Cookbook) for some examples of configuration
+1. Read this [blog](https://speedrun.nobackspacecrew.com/blog/2023/04/20/a-better-readme.html) and interact with it [here](https://github.com/No-Backspace-Crew/Speedrun/blob/main/blog/a-better-README-1.md).
+1. Learn [how it works](#How-it-works) below
 
 # How it works
 
