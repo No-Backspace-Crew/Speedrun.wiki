@@ -46,10 +46,12 @@ Otherwise I'd simply call you ~~~name=What is your name?~~~
 To change the prompt type, set default values, transforms and other options enter json after the prompt name.  `~~~What is your name? {"default":"${user}"}~~~`
 
 ## type
-Changes the type of input. It can be set to `checkbox`, `textarea`, `select` or `text`.
+Changes the type of input. It can be set to `checkbox`, `textarea`, `password`, `select` or `text`.
 |default|valid values
 |---|---
-|"text"|"checkbox" \| "textarea" \| "text" \| "select"
+|"text"|"checkbox" \| "textarea" \| "text" \| "password" \| "select"
+
+Setting the type to `password` makes it so the value is not persisted in local storage.
 
 > ⚠️ **Note**
 > `select` requires you also set the `options` parameter below
