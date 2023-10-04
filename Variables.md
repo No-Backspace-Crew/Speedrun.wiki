@@ -60,3 +60,14 @@ To turn off prompt evaluation, set `"noPrompts":true` it will leave them as is.
 `account`, `role` and `region` set the account, role and region for AWS credentials.  These are typically set by the service and region dropdowns in the toolbar from srConfig, but you can override them for a specific Speedrun block or in the Speedrun block content itself.  
 
 > **❗ Warning** If you override these variables in Speedrun block content, the do it button will not display the correct values since it is evaluated before the button is clicked.
+
+## roleDuration
+By default, when you assume a role it will get credentials for 1 hour.  If you modify the max duration of a role and sync it, speedrun will allow you to specify a custom duration > 1 hour. Use the `roleDuration` variable to set the duration.  Depending on the value, it will automatically change the units according to the following table:
+
+|Value|Units|
+|-----|-----|
+|<=12|hours|
+|<=720|minutes|
+|>720 |seconds|
+
+For example, if you set `roleDuration` to 3, it will mean 3 hours.  If you set it to 15, it will be 15 minutes.  If you set it to 900, it will be 900 seconds.
