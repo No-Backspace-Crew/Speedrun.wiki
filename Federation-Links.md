@@ -18,3 +18,6 @@ Use the federate endpoint and set the `account`, `role`, and URI encoded console
 #copy
 https://speedrun-api.us-west-2.nobackspacecrew.com/v1/federate/~~~Account~~~?role=~~~Role~~~&destination=~~~Console Destination {transform:'encodeURIComponent(value)'}~~~
 ```
+
+# Setting the session duration
+If you'd like to change the session duration to something other than 1 hour, you can set the `duration` parameter.  This [doc](https://github.com/No-Backspace-Crew/Speedrun/wiki/Variables#roleduration) describes how it determines the units of the value.  For example if you set it to 3, it's in hours, if you set it to 15 it's in minutes.
