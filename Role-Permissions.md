@@ -1,5 +1,5 @@
 # Overview
-The AWS IAM role's trust policy defines which GitHub Organizations, Teams and Users can assume the role via the `sts:ExternalId` policy variable.  Changing permissions is a two step process.  After modifying the trust policy in IAM, sync the permissions with Speedrun.  Read about [[how to create roles|Creating-Speedrun-Roles]] if you haven't already before delving into specifying role permissions.
+The AWS IAM role's trust policy defines which GitHub Organizations, Teams and Users can assume the role via the `sts:ExternalId` policy variable.  Changing permissions is a two step process.  After modifying the trust policy in IAM or changing the max session duration, sync the permissions with Speedrun.  Read about [[how to create roles|Creating-Speedrun-Roles]] if you haven't already before delving into specifying role permissions.
 
 # Account linking role
 The `speedrun-account-and-role-linking` role is used for linking an AWS account to Speedrun.  To register or delete a link, your GitHub username must be an allowed `ExternalId`.
@@ -14,7 +14,7 @@ https://speedrun-api.us-west-2.nobackspacecrew.com/v1/register/~~~awsAccountId=A
 > To invoke this api your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role.
 
 
-## Syncing permissions when they change
+## Syncing permissions/max duration when they change
 Use the sync/role api:
 ```
 #link
