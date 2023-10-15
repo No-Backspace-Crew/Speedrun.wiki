@@ -172,7 +172,6 @@ Below if you look for `#srConfig` you'll see how little config is powering all o
       "args" : ["words"],
       "body" : "return words[Math.floor(Math.random()*words.length)]"
     },
-    srServiceFilter:'DecacornService',
     srShowConfig: true
 }
 ```
