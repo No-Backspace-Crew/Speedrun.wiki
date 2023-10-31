@@ -5,12 +5,14 @@ JavaScript expressions can be used to transform inputs, generate strings, manipu
 Read about [[variables here|Variables]]
 
 # Functions
-Aside from the standard JavasScript functions like `String.toLowerCase()` there are several built-in functions and a few libraries available.
+Aside from the standard JavaScript functions like `String.toLowerCase()` there are several built-in functions and a few libraries available.
 
 |Function|Description|Parameters|Example
 |---|---|---|---
 |arrayify|Converts a string or array into an array|str \|\| [str]|`arrayify("str") = ["str"]`<br>`arrayify(["str","str2"])` = `["str","str2"]`
 |bashEscape|Escapes a string for use between $'str' in Bash shells|str|`"echo $'${bashEscape("It'sa me Mario")}'"` = `"echo $'It\'sa me Mario'"`
+|cfn|Get the value from a CloudFormation stack. Since it is `async`, you must call it with `await`.|stack|``(await cfn(`speedrun-federation-${stage}`)).outputs.HostedZoneId``
+|acfn|Get the value from a CloudFormation stack. Wrapped version `cfn` so you don't need the await syntax.|stack, pathToValue|``acfn(`speedrun-federation-${stage}`,'outputs.HostedZoneId')``
 |dayjs|The [day.js](https://day.js.org/) library|See docs|`dayjs().format()` = `"2022-08-17T15:02:17-07:00"`
 |encodeCloudWatchInsightsParam|Encodes a string for usages as a parameter in a Cloudwatch Insights url|str|`encodeCloudWatchInsightsParam("/lambda/speedrun-federation")` = `"\*2flambda\*2fspeedrun-api"`
 |encodeCloudWatchURL|Encodes a string for usages as a parameter in a Cloudwatch url|str|`encodeCloudWatchuRL("/lambda/speedrun-federation")` = `"$252Faws$252Flambda$252Fspeedrun-federation-dev"`
