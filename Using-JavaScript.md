@@ -16,7 +16,7 @@ Aside from the standard JavaScript functions like `String.toLowerCase()` there a
 |dayjs|The [day.js](https://day.js.org/) library|See docs|`dayjs().format()` = `"2022-08-17T15:02:17-07:00"`
 |encodeCloudWatchInsightsParam|Encodes a string for usages as a parameter in a Cloudwatch Insights url|str|`encodeCloudWatchInsightsParam("/lambda/speedrun-federation")` = `"\*2flambda\*2fspeedrun-api"`
 |encodeCloudWatchURL|Encodes a string for usages as a parameter in a Cloudwatch url|str|`encodeCloudWatchuRL("/lambda/speedrun-federation")` = `"$252Faws$252Flambda$252Fspeedrun-federation-dev"`
-|firstGroup|get the first matcher group of a regex|regex, str|`${firstGroup(/#(\w+)/,"#hashtag")}` = `"hashtag"`
+|firstGroup|get the first matcher group of a regex|regex, str|`firstGroup(/#(\w+)/,"#hashtag")` = `"hashtag"`
 |firstNonNull|Return the first value that isn't undefined or null|...str|`firstNonNull(null,undefined,"defined")` = `"defined"`
 |includesSearch|Return all elements that include str|str, ["str","str2"]|`includesSearch("a",["ab","ba","cd"])` = `["ab","ba"]`
 |lastLine|Return the last line of str|str|`lastLine('A long time ago\nIn a faraway land')` = `"In a faraway land"`
