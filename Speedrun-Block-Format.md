@@ -62,7 +62,7 @@ This is not a comment
 Use the html code `&#47;` instead of a `/` so it will not be processed.
 ```
 #copy
-/&#47One slash is escaped so it is not a comment
+/&#47;One slash is escaped so it is not a comment
 ```
 
 
