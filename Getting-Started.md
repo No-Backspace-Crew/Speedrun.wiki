@@ -81,7 +81,10 @@ Follow [[this wiki|Creating-Speedrun-Roles]] to create the necessary Speedrun ro
 python3 -m pip install --extra-index-url https://speedrun.nobackspacecrew.com/packages srinit
 ```
 
-Now run `srinit` to authenticate so you can run AWS CLI commands. **Note** `srinit` needs to be run once every 24 hours.
+Now run `srinit` to authenticate so you can run AWS CLI commands. 
+> [!Note]
+> `srinit` needs to be run **once every 24 hours**.
+
 ```
 #copy
 srinit
