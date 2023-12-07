@@ -102,6 +102,13 @@ Go to an item in a Dynamo Table
 | `partitionKey`        | Partition Key  | true | undefined
 | `sortKey`        | Sort Key | false | undefined
 
+## `EC2Instance`
+Go to an EC2 Instance details page.  Either specify the instance id in the speedrun block content, or use the `instanceId` variable to set it.
+
+| variable      | purpose       | required      | default
+| ------------- | ------------- | ------------- | -------
+| `instanceId`        | Instance Id| false | undefined
+
 ## `S3Bucket`
 Go to a S3 bucket
 
