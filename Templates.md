@@ -61,6 +61,8 @@ Download is used to build a file and download it.  An example would be to build 
 Copy is used to copy something to the clipboard.  An example would be to build a command line.  If you need to get credentials **and** copy, use [[these instructions|Getting-AWS-Credentials#requesting-cli-credentials-with-a-template]]
 #### iframe
 Embed an iframe on the page, set the block content to the `src` of the iframe.  An example would be to embed a CloudWatch dashboard on your page.  See [iframe properties](#iframe-1) for supported configuration, or the [cookbook](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/iframes.md) for examples.
+#### eventbridge
+Put an event on an AWS EventBridge event bus with content as the payload.  An example would be to send a slack notification.
 #### lambda
 Invoke an AWS Lambda function with content as the payload and copy the result to the clipboard.  An example would be to invoke a lambda function that blocks a username the user is prompted for.  It also works for AWS Lambda function urls.
 #### stepfunction
