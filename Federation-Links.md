@@ -5,9 +5,6 @@ It is possible to use the Speedrun API directly to federate into the AWS console
 
 Use the Speedrun button in the toolbar of the AWS console to automatically build and copy a federation link for the current console url in the current role to the clipboard.  
 
-> 💡**Note**
-> The Speedrun button will not appear on certain console pages that disallow running scripts like KMS.
-
 <img width="538" alt="image" src="https://user-images.githubusercontent.com/97474956/220422715-5ac37c8d-fe43-409e-8e76-a76b17873897.png">
 
 # Manually building a link
