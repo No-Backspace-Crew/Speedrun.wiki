@@ -15,7 +15,7 @@ Speedrun is enabled per repository. Enable it on repositories you trust by using
 ## Using a template
 Each Speedrun block starts with a [[template|Templates]] which tells Speedrun what to do.  The simplest template is the `#copy` template which copies something to the clipboard, but there are others including ones to federate into the AWS console, invoke Lambdas and Step Functions.  To get Speedrun to find and wire up your block, wrap your content with [code fences](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#fenced-code-blocks) (```` ``` ````), put the `#template` you want to use on a new line and enter any content below that.
 
-> **💡 Tip**
+> [!Tip]
 > Click the Code tab to see the underlying Markdown for an entry.  Click the ![copy](https://user-images.githubusercontent.com/97474956/201821050-e1acc9f6-d41f-4485-9616-0b694f211d4e.svg) icon to copy the underlying Markdown to the clipboard.
 
 This will use the `#copy` template to copy something to the clipboard.  Click the green **Copy** button to invoke it.
@@ -47,7 +47,7 @@ Read more about prompts, changing the prompt type, adding validation, labels, de
 ## Running JavaScript
 To use JavaScript wrap content with `${}`.
 
-> **💡 Tip**
+> [!Tip]
 > Click the Debug tab to see the variables Speedrun exposes for the current page context.
 
 Here `${user.toUpperCase()}` is used to get the current GitHub username in uppercase.
