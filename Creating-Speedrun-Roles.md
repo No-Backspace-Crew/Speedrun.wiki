@@ -69,7 +69,7 @@ https://us-east-1.console.aws.amazon.com/cloudformation/home?region=us-east-1#/s
 
 ## Creating roles with the CLI (alternate)
 
-> 💡 **Note**
+> [!NOTE]
 > To run the following commands, use the AWS CLI with credentials that allow `iam:create-role`, `iam:put-role-policy` and `iam:attach-role-policy` actions.  If you don't know your AWS Account Id, follow [these instructions](#getting-your-aws-account-id).
 
 This creates the necessary `speedrun-account-and-role-linking` role
