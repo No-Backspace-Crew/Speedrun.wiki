@@ -10,7 +10,7 @@ Use the register/account api.  This is done the first time only, use sync below 
 #link
 https://speedrun-api.us-west-2.nobackspacecrew.com/v1/register/~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~
 ```
-> ⚠️ **Note**
+> [!NOTE]
 > To invoke this api your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role.
 
 
@@ -20,7 +20,7 @@ Use the sync/role api:
 #link
 https://speedrun-api.us-west-2.nobackspacecrew.com/v1/sync/role/~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~?role=speedrun-account-and-role-linking
 ```
-> ⚠️ **Note**
+> [!NOTE]
 > To invoke this api your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role. For other roles you must match one of the Users, Teams or Organizations listed in the trust policy for the `speedrun-account-and-role-linking` role.
 
 
@@ -31,7 +31,7 @@ Use the delete/role api.  When the link on the `speedrun-account-and-role-linkin
 https://speedrun-api.us-west-2.nobackspacecrew.com/v1/delete/role/~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~?role=speedrun-account-and-role-linking
 ```
 
-> ⚠️ **Note**
+> [!NOTE]
 > To invoke this api your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role. For other roles you must match one of the Users, Teams or Organizations listed in the trust policy for the `speedrun-account-and-role-linking` role.
 
 # Speedrun roles
@@ -41,7 +41,7 @@ Speedrun roles **must** be named with the prefix `speedrun-` By default, any use
 ## Usernames
 Use the GitHub username of the user
 
-> ⚠️ **Note**
+> [!NOTE]
 > To use organizations or teams, you need to add the [Speedrun Prod App](https://github.com/apps/speedrun-prod) to your Organization.  If you need to refresh your current [permissions](https://speedrun-api.us-west-2.nobackspacecrew.com/v1/user/authenticate) because you just added access, use the [logout endpoint](https://speedrun-api.us-west-2.nobackspacecrew.com/v1/logout)
 
 ## Organizations
@@ -61,7 +61,7 @@ Use the sync/role api:
 #link
 https://speedrun-api.us-west-2.nobackspacecrew.com/v1/sync/role/~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~?role=~~~role=Role {"default":"speedrun-"}~~~
 ```
-> ⚠️ **Note**
+> [!NOTE]
 > To invoke this api your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role. For other roles you must match one of the Users, Teams or Organizations listed as an ExternalId in the trust policy for the `speedrun-account-and-role-linking` role.
 
 ## Deleting a link
@@ -70,7 +70,7 @@ Use the delete/role api, this will revert permissions to assume the role to thos
 #link
 https://speedrun-api.us-west-2.nobackspacecrew.com/v1/delete/role/~~~awsAccountId=AWS Account Id {"transform":"value.trim()"}~~~?role=~~~role=Role {"default":"speedrun-"}~~~
 ```
-> ⚠️ **Note**
+> [!NOTE]
 > To invoke this api your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role. For other roles you must match one of the Users, Teams or Organizations listed as an ExternalId in the trust policy for the `speedrun-account-and-role-linking` role.
 
 # Example ExternalId Condition for Trust Policy
@@ -81,5 +81,5 @@ The following Condition allows the username `perpil`, the Organization `No Backs
         "StringEquals": {"sts:ExternalId": ["perpil","@No-Backspace-Crew","@No-Backspace-Crew/speedrun-collaborator"]}
 }
 ```
-> 🤔 **Note**
+> [!NOTE]
 > Specifying a team that is in an allowed organization like the above example is redundant, you would only need to specify the team if you didn't already specify the organization.
