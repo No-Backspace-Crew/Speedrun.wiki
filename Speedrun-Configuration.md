@@ -71,7 +71,8 @@ This will edit an existing Speedrun Configuration wiki
 ```
 
 # Adding configuration to a page
-> 💡 **Note** If you include multiple `srConfig` configurations on the same page, they are overlaid in the order they appear on the page.
+> [!NOTE]
+> If you include multiple `srConfig` configurations on the same page, they are overlaid in the order they appear on the page.
 
 ## Inline configuration
 You can add inline configuration to a page by adding a `#srConfig` code block.
@@ -128,7 +129,8 @@ Finally it supports absolute paths so if you need to transclude config into repo
 ```
 ````
 
-> 💡 Note: you can have multiple `srConfig` configurations on a page.  They are applied and overlaid in the order they appear on the page.
+> [!NOTE]
+> You can have multiple `srConfig` configurations on a page.  They are applied and overlaid in the order they appear on the page.
 
 # Overriding configuration with composition
 
