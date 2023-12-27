@@ -69,7 +69,7 @@ Set the valid options in the select.  `type` must be set to `select`.  Options s
 |---|---
 |`undefined`|`["option1","option2",...]` \| `{"option1":"value1","option2":"value2"}`
 
->💡 **Note**
+> [!NOTE]
 > template literal `${}` content is allowed in both options and values.  It can even reference an array or map in your configuration.
 
 ## placeholder
