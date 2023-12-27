@@ -53,7 +53,7 @@ Changes the type of input. It can be set to `checkbox`, `textarea`, `password`, 
 
 Setting the type to `password` makes it so the value is not persisted in local storage.
 
-> ⚠️ **Note**
+> [!NOTE]
 > `select` requires you also set the `options` parameter below
 
 
@@ -89,7 +89,7 @@ Apply JavaScript code to input before replacing or assigning text content.  The 
 |---|---
 |`undefined`|<any JavaScript with value as input> i.e. `"value.toUpperCase()"` or `"stripNewLines(value)"`
 
->💡 **Note**
+> [!NOTE]
 > The value of is treated as a template literal, no need to wrap it with `${}`. The output of a transform is always a `String`, to change the type use [[cast|Prompts#cast]] below.
 
 ## cast
