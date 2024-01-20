@@ -71,7 +71,7 @@ Speedrun configuration is used to define what appears in the toolbar and to set 
 Hold on speedy, first you need to configure your AWS accounts and roles.  For a better user experience, use the Speedrun credentials broker described below. If you want to use [Granted](https://granted.dev) instead; follow this [cookbook](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/granted.md).
 
 ## Create Speedrun Roles
-Follow [[this wiki|Creating-Speedrun-Roles]] to create the necessary Speedrun roles and to register your AWS account
+Follow [[this wiki|Creating-Speedrun-Roles]] to create the necessary Speedrun roles and to register your AWS accounts
 
 ## Install `srinit`
 `srinit` is a command line tool that authenticates you with GitHub so you can assume the Speedrun roles you have access to
