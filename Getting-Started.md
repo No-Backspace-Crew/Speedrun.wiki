@@ -1,8 +1,8 @@
 # Installation
 1. Install [Tampermonkey](https://www.tampermonkey.net/) if you don't already have it.
-3. If you're using Chrome, follow these [[additional instructions|Installing-on-Chrome]] to configure Tampermonkey.
-2. Install [Speedrun](https://speedrun.nobackspacecrew.com/userscripts/Speedrun.user.js)
-3. [Reload](?reload) this page
+2. If you're using Chrome, follow these [[additional instructions|Installing-on-Chrome]] to configure Tampermonkey.
+3. Install [Speedrun](https://speedrun.nobackspacecrew.com/userscripts/Speedrun.user.js)
+4. [Reload](?reload) this page
 
 # Play with a live demo
 Since Speedrun is different than anything out there, to wrap your head around its capabilities, try the live [[demo|Demo]].  You don't even need an AWS account, it uses ours!
