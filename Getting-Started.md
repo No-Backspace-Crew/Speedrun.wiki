@@ -1,5 +1,6 @@
 # Installation
 1. Install [Tampermonkey](https://www.tampermonkey.net/) if you don't already have it.
+3. If you're using Chrome, follow these [[additional instructions|Installing-on-Chrome]] to configure Tampermonkey.
 2. Install [Speedrun](https://speedrun.nobackspacecrew.com/userscripts/Speedrun.user.js)
 3. [Reload](?reload) this page
 
