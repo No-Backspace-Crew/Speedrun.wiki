@@ -12,14 +12,14 @@ As a side hustle, you landed a rover on the moon to collect moon rocks.  The rov
 
 If you'd like, change the region in the Speedrun toolbar at the top of this page to do the same thing in another account and region.
 
-> [!Note]
-> Click the **Code** tab on any block to see the underlying raw Markdown.  Click the ![copy](https://user-images.githubusercontent.com/97474956/201821050-e1acc9f6-d41f-4485-9616-0b694f211d4e.svg) icon to copy the underlying Markdown to the clipboard.
-
 ```
 #CWLInsights
 filter fault>0
 | stats count(*), sum(rocks) by details, bin(1m)
 ```
+
+> [!Note]
+> Click the **Code** tab on any block to see the underlying raw Markdown.  Click the ![copy](https://user-images.githubusercontent.com/97474956/201821050-e1acc9f6-d41f-4485-9616-0b694f211d4e.svg) icon to copy the underlying Markdown to the clipboard.
 
 Now you want to see the timestamps when you collected more than a certain number of rocks.  Notice how it dynamically builds the query based on your input.
 
