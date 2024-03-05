@@ -5,7 +5,7 @@
 
 # Querying CloudWatch Logs
 
-As a side hustle, you landed a rover on the moon to collect moon rocks.  The rover emits telemetry logs and metrics to CloudWatch and you want to see why it keeps throwing faults at the 55th minute of every hour and how many rocks you are missing out on.  
+As a side hustle, you landed a rover on the moon to collect moon rocks.  The rover emits telemetry logs and metrics to CloudWatch and you want to see why it keeps throwing faults at the 55th minute of every hour. You are also interested in how many rocks you are missing out on.  
 
 1. Click the ${\textsf{\color{lime}Green}}$ **Open AWS Console** button to go to the AWS Console all set up.
 1. Click **Run query** in the console to execute it.  
