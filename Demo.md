@@ -18,7 +18,7 @@ filter fault>0
 | stats count(*), sum(rocks) by details, bin(1m)
 ```
 
-> [!Note]
+> [!TIP]
 > Click the **Code** tab on any block to see the underlying raw Markdown.  Click the ![copy](https://user-images.githubusercontent.com/97474956/201821050-e1acc9f6-d41f-4485-9616-0b694f211d4e.svg) icon to copy the underlying Markdown to the clipboard.
 
 Now you want to see the timestamps when you collected more than a certain number of rocks.  Notice how it dynamically builds the query based on your input.
