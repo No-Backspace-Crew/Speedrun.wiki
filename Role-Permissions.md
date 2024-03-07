@@ -38,6 +38,13 @@ https://speedrun-api.us-west-2.nobackspacecrew.com/v1/delete/role/~~~awsAccountI
 Speedrun roles **must** be named with the prefix `speedrun-` By default, any username, organization or team listed in the allowed ExternalId's of the [Account linking role](#account-linking-role) can assume the Speedrun role (Even without syncing).  To change who can assume the role, set the allowed ExternalId's in the role's trust policy and sync it.
 
 # Specifying Permissions
+
+To see the usernames/groups/organizations you have access to use the user/permissions api:
+```
+#link
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/user/permissions
+```
+
 ## Usernames
 Use the GitHub username of the user
 
