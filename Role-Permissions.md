@@ -14,7 +14,7 @@ https://speedrun-api.us-west-2.nobackspacecrew.com/v1/register/~~~awsAccountId=A
 > To invoke this api your GitHub username must match one of the ExternalId's listed in the trust policy for the `speedrun-account-and-role-linking` role.
 
 
-## Syncing permissions/max duration when they change
+## Syncing permissions/max session duration for the account when it changes
 Use the sync/role api:
 ```
 #link
@@ -55,7 +55,7 @@ Use `@ny.` to allow anyone with a GitHub account to access your role.  This is h
 
 # Syncing permissions
 
-## Syncing permissions when they change
+## Syncing permissions/max session duration when they change
 Use the sync/role api:
 ```
 #link
