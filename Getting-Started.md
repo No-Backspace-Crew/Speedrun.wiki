@@ -11,7 +11,7 @@ Since Speedrun is different than anything out there, to wrap your head around it
 ## Turn on Speedrun for your Repository
 <img width="129" alt="image" src="https://github.com/No-Backspace-Crew/Speedrun/assets/97474956/017b7985-9bf6-40c4-a402-7239ea15140c">
 
-Speedrun is enabled per repository. Enable it on repositories you trust by using the slider.
+Speedrun is enabled per repository. Enable it on repositories you trust by using the sword slider.
 
 ## Using a template
 Each Speedrun block starts with a [[template|Templates]] which tells Speedrun what to do.  The simplest template is the `#copy` template which copies something to the clipboard, but there are others including ones to federate into the AWS console, invoke Lambdas and Step Functions.  To get Speedrun to find and wire up your block, wrap your content with [code fences](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks#fenced-code-blocks) (```` ``` ````), put the `#template` you want to use on a new line and enter any content below that.
