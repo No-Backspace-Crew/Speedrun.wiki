@@ -9,7 +9,7 @@ Since Speedrun is different than anything out there, to wrap your head around it
 
 # Learn the basics
 ## Turn on Speedrun for your Repository
-<img width="134" alt="image" src="https://github.com/No-Backspace-Crew/Speedrun/assets/97474956/6a168c87-4810-49f8-9cba-de87a292daac">
+<img width="129" alt="image" src="https://github.com/No-Backspace-Crew/Speedrun/assets/97474956/017b7985-9bf6-40c4-a402-7239ea15140c">
 
 Speedrun is enabled per repository. Enable it on repositories you trust by using the slider.
 
