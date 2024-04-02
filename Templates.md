@@ -157,8 +157,9 @@ Invoke a lambda with the block content as the payload.  If you use `functionName
 ### Transforming the output
 If you want to transform the output of the lambda before copying it to the clipboard put `---output---` on a new line and follow it with the transform template.  Use `$` to reference the output of the lambda.  If the lambda returns content-encoding `application/json`, it is an object and you can use dot notation to reference keys.
 
-```
+````
 #copy.raw.noPrompts
+```
 #!lambda {functionName:'HelloFunction'}
 {
    "name" : "~~~Name~~~"
@@ -166,6 +167,7 @@ If you want to transform the output of the lambda before copying it to the clipb
 ---output---
 The lambda returned: ${$.greeting}
 ```
+````
 
 | variable      | purpose       | required      | default
 | ------------- | ------------- | ------------- | -------
