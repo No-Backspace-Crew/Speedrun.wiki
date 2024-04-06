@@ -19,6 +19,7 @@ Aside from the standard JavaScript functions like `String.toLowerCase()` there a
 |firstGroup|get the first matcher group of a regex|regex, str|`firstGroup(/#(\w+)/,"#hashtag")` = `"hashtag"`
 |firstNonNull|Return the first value that isn't undefined or null|...str|`firstNonNull(null,undefined,"defined")` = `"defined"`
 |includesSearch|Return all elements that include str|str, ["str","str2"]|`includesSearch("a",["ab","ba","cd"])` = `["ab","ba"]`
+|JSON5|The [JSON5](https://json5.org) library|See docs|`JSON5.parse('{name:"David"}')` = `{name:"David"}`
 |lastLine|Return the last line of str|str|`lastLine('A long time ago\nIn a faraway land')` = `"In a faraway land"`
 |nullSafe|Returns a empty {} if o is undefined|o|`nullSafe(undefined)` = `{}`<br>`nullSafe("str")` = `"str"`
 |prefixSearch|Return all elements that are prefixed with str|str, ["str","str2"]|`includesSearch("a",["ab","ba","cd"])` = `["ab"]`
