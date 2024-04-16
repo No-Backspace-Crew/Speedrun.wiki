@@ -69,7 +69,7 @@ Find out how to use the toolbar and the interface here: [[User Interface Documen
 Speedrun configuration is used to define what appears in the toolbar and to set the corresponding context for the page.  You can set the optional AWS account and role used during federation and any configuration you want associated with your environments, stages or blocks (i.e. the CloudWatch log group name). You can see the current context variables by clicking the `Debug` tab of any Speedrun block.  To configure all the AWS accounts and configuration your team uses read [[configuring Speedrun for your environment|Speedrun Configuration]]
 
 # Getting AWS Credentials
-Hold on speedy, first you need to configure your AWS accounts and roles.  For a better user experience, use the Speedrun credentials broker described below. If you want to use [Granted](https://granted.dev) instead; follow this [cookbook](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/granted.md).
+Hold on speedy, first you need to configure your AWS accounts and roles.  For a better user experience, use the Speedrun credentials broker described below. If you want to use Identity Center; follow this cookbook](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/identitycenter.md) If you want to use [Granted](https://granted.dev); follow this [cookbook](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/granted.md).
 
 ## Create Speedrun Roles
 Follow [[this wiki|Creating-Speedrun-Roles]] to create the necessary Speedrun roles and to register your AWS accounts
