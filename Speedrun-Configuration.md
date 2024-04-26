@@ -176,10 +176,13 @@ To extend the service `Speedrun` to add an additional service called `Speedrun A
 ```
 #copy
 "services" : {
-   "Speedrun" {
-     "account" : "012349587938"
+   "Speedrun" : {
+     "account" : "012349587938",
+     "regions: : {
+       "us-west-2": {}
+     }
    },
-   "Speedrun.SpeedrunAdmin" {
+   "Speedrun.SpeedrunAdmin": {
      "role" : "Administrator"
    }
 }
