@@ -6,7 +6,7 @@ To access the AWS console or get temporary credentials for the AWS CLI requires 
 
 # Create a role to prove access of AWS account
 
-First create a role with name `speedrun-account-and-role-linking`. This role allows Speedrun to call GetRole on roles named speedrun-* in your AWS account. Speedrun uses it to inspect the trust policy on Speedrun roles to get the GitHub Organizations, Teams and Users that can assume a role.  The trust policy only allows Speedrun to assume the role when you are authenticated with **your** GitHub account.  This is how Speedrun proves you have access to the AWS account to register it. Only someone with access to the AWS account can create this role and associate it with **your** GitHub account.
+First create a role with name `speedrun-account-and-role-linking`. This role allows Speedrun to call `GetRole` on roles named `speedrun-*` in your AWS account. Speedrun uses it to inspect the trust policy on Speedrun roles to get the GitHub Organizations, Teams and Users that can assume a role.  The trust policy only allows Speedrun to assume the role when you are authenticated with **your** GitHub account.  This is how Speedrun proves you have access to the AWS account to register it. Only someone with access to the AWS account can create this role and associate it with **your** GitHub account.
 
 <details>
   <summary>Explanation of Role and Trust Policy</summary>
