@@ -6,6 +6,6 @@
 3. Set `Config mode` to `Advanced` <br><img width="849" alt="image" src="https://github.com/No-Backspace-Crew/Speedrun/assets/97474956/f6168bd2-f2f3-4c2c-837d-1132eaf1ed91">
 4. Under `Security`, change `Modify existing content security policy (CSP) headers` to `Remove entirely (possibly insecure)`.  If you do not want to do this, use [FireFox](https://firefox.org), this setting is not required.
 5. Click the `Save` button <br><img width="734" alt="image" src="https://github.com/No-Backspace-Crew/Speedrun/assets/97474956/c595c9c9-70b1-4a14-989c-86ed41a0a63b">
-6. Enable Chrome Developer mode. TamperMonkey >5.2 requires it now that Chrome is [mandating Manifest V3](https://developer.chrome.com/blog/resuming-the-transition-to-mv3)
+6. Enable Chrome Developer mode. It is required for the latest versions of TamperMonkey >=5.2 because Chrome [is transitioning to Manifest V3](https://developer.chrome.com/blog/resuming-the-transition-to-mv3)
    1. Go to [chrome://extensions/](chrome://extensions/)
    2. At the top right, turn on Developer mode.
