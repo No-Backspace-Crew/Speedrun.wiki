@@ -1,5 +1,5 @@
 > [!Important]
-> TamperMonkey >= 5.0 requires special settings to run Speedrun.  These changes are required to enable Speedrun to run javascript on GitHub.
+> TamperMonkey >= 5.0 requires special settings to run Speedrun in Chrome.  These changes are required to enable Speedrun to run javascript on GitHub.
 
 1. On the TamperMonkey menu, click Dashboard <br><img width="286" alt="image" src="https://github.com/No-Backspace-Crew/Speedrun/assets/97474956/837ffdac-2d0b-4f36-94f6-472bb704c69a">
 2. Click the `Settings` tab
