@@ -75,7 +75,7 @@ Now it's dinner time.  You heard from your coworker George that there is a place
 ```
 #!stepfunction {functionName:'HotSoup', inputTitle:'Order a soup', required:true}
 {
-   "message" : ~~~Soup order {type:'textarea', transform:'JSON.stringify(value)', label:"Enter your soup order. Ask nicely and don't push it."}~~~
+   "message" : ~~~Soup order {type:'textarea', transform:'JSON.stringify(value)',default:'Hi Yev, your hair looks nice, can I have a Minestrone?',label:"Enter your soup order. Ask nicely and don't push it."}~~~
 }
 ```
 
