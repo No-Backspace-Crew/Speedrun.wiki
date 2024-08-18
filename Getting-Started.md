@@ -68,13 +68,18 @@ Find out how to use the toolbar and the interface here: [[User Interface Documen
 
 Speedrun configuration is used to define what appears in the toolbar and to set the corresponding context for the page.  You can set the optional AWS account and role used during federation and any configuration you want associated with your environments, stages or blocks (i.e. the CloudWatch log group name). You can see the current context variables by clicking the `Debug` tab of any Speedrun block.  To configure all the AWS accounts and configuration your team uses read [[configuring Speedrun for your environment|Speedrun Configuration]]
 
-# Getting AWS Credentials
-Hold on speedy, first you need to configure your AWS accounts and roles.  For a better user experience, use the Speedrun credentials broker described below. If you want to use Identity Center; follow the [Identity Center cookbook](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/identitycenter.md) If you want to use [Granted](https://granted.dev); follow the [Granted cookbook](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/granted.md).
+# Configuring Speedrun for obtaining AWS Credentials
+First decide which credentials broker is most suitable for your needs.
 
-## Create Speedrun Roles
+* Speedrun: Allows you to use GitHub authorization to grant access to roles, but requires one time registration of your accounts and roles, and roles must trust the Speedrun account in their trust policy.  Follow the [#create_speedrun_roles](Create Speedrun roles) steps below.  
+* IAM Identity Center: Allows you to use your existing Identity Center configuration by specifying your start url. Follow the [Identity Center cookbook](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/identitycenter.md)
+* Granted: Allows you to use [Granted](https://granted.dev) to get credentials. Follow the [Granted cookbook](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/granted.md).
+
+## Using The Speedrun Credentials Broker
+### Create Speedrun Roles
 Follow [[this wiki|Creating-Speedrun-Roles]] to create the necessary Speedrun roles and to register your AWS accounts
 
-## Install `srinit`
+### Install `srinit`
 `srinit` is a command line tool that authenticates you with GitHub so you can assume the Speedrun roles you have access to
 
 ```
@@ -93,7 +98,7 @@ srinit
 
 ## Using Credentials
 
-If you've added your account and role to the settings, you can now use them to federate into the AWS console using the `#federate` template.
+If you've added your account and role/permSet to the settings, you can now use them to federate into the AWS console using the `#federate` template.
 
 ```
 #federate
