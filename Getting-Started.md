@@ -71,7 +71,7 @@ Speedrun configuration is used to define what appears in the toolbar and to set 
 # Configuring Speedrun for obtaining AWS Credentials
 First decide which credentials broker is most suitable for your needs.
 
-* Speedrun: Allows you to use GitHub authorization to grant access to roles, but requires one time registration of your accounts and roles, and roles must trust the Speedrun account in their trust policy.  Follow the [#create_speedrun_roles](Create Speedrun roles) steps below.  
+* Speedrun: Allows you to use GitHub authorization to grant access to roles, but requires one time registration of your accounts and roles, and roles must trust the Speedrun account in their trust policy.  Follow the [Create Speedrun Roles](#create-speedrun-roles) steps below.  
 * IAM Identity Center: Allows you to use your existing Identity Center configuration by specifying your start url. Follow the [Identity Center cookbook](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/identitycenter.md)
 * Granted: Allows you to use [Granted](https://granted.dev) to get credentials. Follow the [Granted cookbook](https://github.com/No-Backspace-Crew/Speedrun/blob/main/cookbook/granted.md).
 
