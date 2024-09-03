@@ -1,3 +1,7 @@
+> [!TIP]
+> Looking for an overview of how to get started? Use the [[Getting Started|Getting-Started]] guide.
+
+
 # Toolbar
 The toolbar is used to set the context of the page and to access shortcuts.
 
