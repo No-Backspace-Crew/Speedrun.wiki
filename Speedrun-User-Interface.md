@@ -5,7 +5,7 @@ The toolbar is used to set the context of the page and to access shortcuts.
 ![Toolbar](https://github.com/No-Backspace-Crew/Speedrun/assets/97474956/0a25fb05-f6b1-44f2-a628-929317b2c299)
 
 
-1. Minimize the toolbar
+1. Minimize/Maximize the toolbar
 1. Enable/Disable Speedrun on this repository
 2. Set the service. Services are populated from the [[configuration for this page|Speedrun-Configuration]]
 3. Set the region. Regions are populated from the [[configuration for this page|Speedrun-Configuration]]. Hidden if there are no regions in configuration.
