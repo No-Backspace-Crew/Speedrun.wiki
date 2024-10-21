@@ -149,7 +149,7 @@ The [Getting Started](Getting-Started#learn-the-basics) page goes into more deta
 
 Below if you look for `#srConfig` you'll see how little config is powering all of this.  The trust policy on the Demo role is set to allow any GitHub user that is using the Speedrun app.
 
-```
+```json5
 #srConfig
 {
     role: 'Demo',
