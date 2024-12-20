@@ -32,9 +32,8 @@ aws sts get-caller-identity
 # Launching CloudShell
 If you have configured your personal AWS account role in settings to have at least [these permissions](https://docs.aws.amazon.com/cloudshell/latest/userguide/sec-auth-with-identities.html) launch it using the button below.  
 
-> [!CAUTION]
-> It is important to use a non-shared account to access cloudshell, i.e. a personal account, otherwise your instance of `srinit` may be authenticated as the last person who used it.
-
+> [!NOTE]
+> The $HOME directory is unique per Account/Role/Username. To only require installing `srinit` into the $HOME directory once per user, it is recommended that each user uses a personal AWS account and role to access CloudShell.  Otherwise each user will need to install `srinit` in every account and role they want to use CloudShell.  Users can access any account/role they have access to regardless of what account they run CloudShell in.
 ```
 #federate {"path":"cloudshell"}
 ```
