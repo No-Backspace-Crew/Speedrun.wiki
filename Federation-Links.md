@@ -16,7 +16,7 @@ Use the federate endpoint and set the `account`, `role`, and URI encoded console
 
 ```
 #copy
-https://speedrun-api.us-west-2.nobackspacecrew.com/v1/federate/~~~Account~~~?role=~~~Role~~~&logoff=~~~MultiSession Aware? {type: 'checkbox', transform:'!value'}&destination=~~~Console Destination {transform:'encodeURIComponent(value)'}~~~
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/federate/~~~Account~~~?role=~~~Role~~~&logoff=~~~MultiSession Aware? {type: 'checkbox', transform:'!value'}~~~&destination=~~~Console Destination {transform:'encodeURIComponent(value)'}~~~
 ```
 
 # Setting the session duration
