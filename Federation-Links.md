@@ -8,15 +8,15 @@ Use the Speedrun button in the toolbar of the AWS console to automatically build
 <img width="538" alt="image" src="https://user-images.githubusercontent.com/97474956/220422715-5ac37c8d-fe43-409e-8e76-a76b17873897.png">
 
 > [!TIP]
-> If you have federated into the console using Identity Center, Speedrun will build a link that uses [Identity Center Shortcut Links](https://docs.aws.amazon.com/singlesignon/latest/userguide/createshortcutlink.html) instead of the Speedrun Credentials Broker.
+> If you have federated into the console using Identity Center, Speedrun will build a link that uses [Identity Center Shortcut Links](https://docs.aws.amazon.com/singlesignon/latest/userguide/createshortcutlink.html) instead of the Speedrun Credentials Broker. This doesn't work with the multisession console yet.
 
 # Manually building a link
 
-Use the federate endpoint and set the `account`, `role`, and URI encoded console `destination`.  It requires cookies to be enabled to work.  This helper will help you build the link and URI encode the console destination.
+Use the federate endpoint and set the `account`, `role`, and URI encoded console `destination`.  It requires cookies to be enabled to work.  This helper will help you build the link and URI encode the console destination. If you are using the multisession console, add a `logoff=false`.
 
 ```
 #copy
-https://speedrun-api.us-west-2.nobackspacecrew.com/v1/federate/~~~Account~~~?role=~~~Role~~~&destination=~~~Console Destination {transform:'encodeURIComponent(value)'}~~~
+https://speedrun-api.us-west-2.nobackspacecrew.com/v1/federate/~~~Account~~~?role=~~~Role~~~&logoff=~~~MultiSession Aware? {type: checkbox, transform:'!value'}&destination=~~~Console Destination {transform:'encodeURIComponent(value)'}~~~
 ```
 
 # Setting the session duration
