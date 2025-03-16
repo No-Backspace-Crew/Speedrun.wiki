@@ -8,7 +8,7 @@ Use the Speedrun button in the toolbar of the AWS console to automatically build
 <img width="538" alt="image" src="https://user-images.githubusercontent.com/97474956/220422715-5ac37c8d-fe43-409e-8e76-a76b17873897.png">
 
 > [!TIP]
-> If you have federated into the console using Identity Center, Speedrun will build a link that uses [Identity Center Shortcut Links](https://docs.aws.amazon.com/singlesignon/latest/userguide/createshortcutlink.html) instead of the Speedrun Credentials Broker. This doesn't work with the multisession console yet.
+> If you have federated into the console using Identity Center, Speedrun will build a link that uses [Identity Center Shortcut Links](https://docs.aws.amazon.com/singlesignon/latest/userguide/createshortcutlink.html) instead of the Speedrun Credentials Broker.
 
 # Manually building a link
 
