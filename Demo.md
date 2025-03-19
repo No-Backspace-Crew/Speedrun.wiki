@@ -50,7 +50,7 @@ But Nina has to transfer a call before you show her, so you improve the tool to 
 
 # Invoking a Lambda
 
-Now you want someone to say "Hello" to you, but you're working from home, so you get a Lambda to greet you instead.  Paste what it copies to the clipboard somewhere to see the result after you've run it.
+Now you want someone to say "Hello" to you, but you're working from home, so you get a Lambda to greet you instead.  It copies the result to the clipboard in addition to showing you the result inline if you want to paste it somewhere.
 
 ```
 #!lambda {functionName:"HelloWorldService"}
@@ -59,7 +59,7 @@ Now you want someone to say "Hello" to you, but you're working from home, so you
 }
 ```
 
-Ok, you are feeling greeted, but you're hungry.  You go to your rec room to use the Lambda powered warm nuts dispenser.  Somehow it knows your GitHub login!  Paste what it copies to the clipboard somewhere to see the result after you've run it.
+Ok, you are feeling greeted, but you're hungry.  You go to your rec room to use the Lambda powered warm nuts dispenser.  Somehow it knows your GitHub login!  It copies the result to the clipboard in addition to showing you the result inline if you want to paste it somewhere.
 
 ```
 #!lambda {functionUrl:"${lambdaFunctionUrl}"}
