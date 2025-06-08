@@ -31,6 +31,18 @@ This was copied by ${copiedBy}
 ## Setting button danger
 If the role you are using contains the word `admin`, `full` or `write` the button will be red, indicating this is more dangerous.  If your role doesn't contain those words and you want to make the button red, force it with  `"danger": true`
 
+## Setting AWS Console color
+By default, Speedrun will colorize the favicon and role in the AWS Console based on the same heuristic it uses to detect button danger above.  To customize the color, you can set the `srColor` variable at any level in your `#srConfig`. For example, the following will set the color to cornflower blue.
+
+```
+srColor: 'cornflowerblue'
+```
+
+![image](https://github.com/user-attachments/assets/d538e722-6572-4bcc-9558-5e005c281c35)
+
+
+Any valid CSS color works including hex colors, i.e. `#7FFFD4`.
+
 ## Turning off interpolation and ignoring errors
 
 Sometimes you don't want to interpolate anything in the content. In that case set the variable `"raw" : true`
