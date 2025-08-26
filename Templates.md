@@ -70,6 +70,45 @@ Invoke an AWS Step Function with content as the payload and open the execution i
 
 # Built-in templates
 
+## `go`
+Go directly to an ARN in the console using the [go/view functionality](https://wut.dev/blog/2025/06/21/hidden-aws-console-go-urls.html).
+The arn to go to can either be specified as body content or by setting the variable `arn`
+
+As content:
+
+````
+#copy.raw.noPrompts
+```
+#go
+arn:aws:iam::${account}:user/smoky
+```
+````
+
+As variable:
+
+
+````
+#copy.raw.noPrompts
+```
+#go {arn:'arn:aws:iam::${account}:user/smoky'}
+//Any body content can go here, arn takes precedence
+```
+````
+
+As prompt:
+````
+#copy.raw.noPrompts
+```
+#go
+arn=~~~Arn~~~
+```
+````
+
+| variable      | purpose       | required      | default
+| ------------- | ------------- | ------------- | -------
+| `arn`        | The arn to go to  | true | content
+
+
 ## `CWLInsights`
 For running a relative time query in CloudWatch Logs Insights
 | variable      | purpose       | required      | default
