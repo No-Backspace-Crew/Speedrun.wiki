@@ -11,8 +11,8 @@ The toolbar is used to set the context of the page and to access shortcuts.
 
 1. Minimize/Maximize the toolbar
 1. Enable/Disable Speedrun on this repository
-2. Set the service. Services are populated from the [[configuration for this page|Speedrun-Configuration]]
-3. Set the region. Regions are populated from the [[configuration for this page|Speedrun-Configuration]]. Hidden if there are no regions in configuration.
+2. Set the service. Services are populated from the [[configuration for this page|Speedrun-Configuration]]. Typeahead search can be used to filter by both service name or AWS account id.
+3. Set the region. Regions are populated from the [[configuration for this page|Speedrun-Configuration]]. Hidden if there are no regions in configuration. Typeahead search can be used to filter by both region name or AWS account id.
 4. Federate into the AWS console. This uses the account and role for the selected service and region
 5. Federate to a service into the AWS console. This uses the account and role for the selected service and region
 6. Get CLI credentials. This uses the account and role for the selected service and region
