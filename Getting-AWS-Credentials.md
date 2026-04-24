@@ -1,12 +1,5 @@
 # Prequisites
-Getting AWS credentials requires you to either have configured your personal AWS account in settings or to have setup some [Speedrun Configuration](Speedrun-Configuration) for the page and to have created the necessary [Speedrun roles](Creating-Speedrun-Roles). 
-
-# Getting CLI credentials
-> [!NOTE]
-> Getting CLI credentials requires that you have a working version of `perl` installed on your computer and a `bash` or `zsh` like shell.  If you don't have this setup, you can use [AWS CloudShell](https://aws.amazon.com/cloudshell/).  On Windows, you need something akin to [WSL](https://learn.microsoft.com/en-us/windows/wsl/install) installed.
-
-1. First [[install srinit|Getting-Started#install-srinit]]
-2. Each day run `srinit` once to authenticate your account.
+Getting AWS credentials requires you to either have configured your personal AWS account in settings or to have setup some [Speedrun Configuration](Speedrun-Configuration) for the page. Follow the instructions on [this page](https://github.com/No-Backspace-Crew/Speedrun/wiki/Getting-Started#configuring-speedrun-for-obtaining-aws-credentials) to setup one of the supported credentials brokers (Speedrun, Identity Center or Granted).
 
 ## Federating into the AWS Console
 To federate into the AWS console, use the `#federate` or `#federateService` template.  To use federate, you must set the value of `path` or the wiki content to the path in the AWS console.  For example to federate into S3, you could either do this:
@@ -20,6 +13,13 @@ Or this:
 #federate
 /s3/home?region=${region}
 ```
+
+# Getting CLI credentials
+> [!NOTE]
+> If you are using the Speedrun credentials broker, getting CLI credentials requires that you have a working version of `perl` installed on your computer and a `bash` or `zsh` like shell.  If you don't have this setup, you can use [AWS CloudShell](https://aws.amazon.com/cloudshell/).  On Windows, you need something akin to [WSL](https://learn.microsoft.com/en-us/windows/wsl/install) installed.
+
+1. First [[install srinit|Getting-Started#install-srinit]]
+2. Each day run `srinit` once to authenticate your account.
 
 ## Requesting CLI credentials with a template
 To wrap a command with credentials, either set `"credentials": true` (in your template or config) or add the `.withCreds` extension when you use the template i.e. use `#copy.withCreds`
