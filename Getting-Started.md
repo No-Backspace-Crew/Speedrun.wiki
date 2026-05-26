@@ -96,6 +96,14 @@ Now run `srinit` to authenticate so you can run AWS CLI commands.
 srinit
 ```
 
+## Upgrade srinit
+There are occasional updates to the `srinit` script. When run, it will provide a call to action with the command necessary to update if there is a new version.
+
+```
+#copy
+python3 -m pip install --upgrade --extra-index-url https://speedrun.nobackspacecrew.com/packages srinit
+```
+
 ## Using Credentials
 
 If you've added your account and role/permSet to the settings, you can now use them to federate into the AWS console using the `#federate` template.
