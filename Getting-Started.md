@@ -96,7 +96,7 @@ Now run `srinit` to authenticate so you can run AWS CLI commands.
 srinit
 ```
 
-## Upgrade srinit
+### Upgrading srinit
 There are occasional updates to the `srinit` script. When run, it will provide a call to action with the command necessary to update if there is a new version.
 
 ```
