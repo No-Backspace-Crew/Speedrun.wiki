@@ -127,6 +127,14 @@ For running a query in CloudWatch Logs Insights with the last time interval you 
 | `start`        | Start Time if specified, no dropdown of last 5 times is displayed | false | undefined
 | `end`        | End Time | false | undefined
 
+
+## `CWLAnalytics`
+For running a query in CloudWatch Logs Analytics
+| variable      | purpose       | required      | default
+| ------------- | ------------- | ------------- | -------
+| `content`        | The query to run  | true | undefined
+| `label`        | Label for the query | false | 'Query 1'
+
 ## `CloudWatchLogs`
 Go to a log group in Cloudwatch Logs
 
