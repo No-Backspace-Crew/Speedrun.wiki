@@ -90,7 +90,7 @@ Apply JavaScript code to input before replacing or assigning text content.  The 
 |`undefined`|<any JavaScript with value as input> i.e. `"value.toUpperCase()"` or `"stripNewLines(value)"`
 
 > [!NOTE]
-> The value of is treated as a template literal, no need to wrap it with `${}`. The output of a transform is always a `String`, to change the type use [[cast|Prompts#cast]] below.
+> The value is treated as a template literal, no need to wrap it with `${}`. The output of a transform is always a `String`, to change the type use [[cast|Prompts#cast]] below.
 
 ## cast
 The return value of a prompt is always a `String`, if you are assigning it to a variable, it is possible to cast it to another type that is easier to work with.  Transforms are applied before casts.
