@@ -1,5 +1,5 @@
 # Prequisites
-Getting AWS credentials requires you to either have configured your personal AWS account in settings or to have setup some [Speedrun Configuration](Speedrun-Configuration) for the page. Follow the instructions on [this page](https://github.com/No-Backspace-Crew/Speedrun/wiki/Getting-Started#configuring-speedrun-for-obtaining-aws-credentials) to setup one of the supported credentials brokers (Speedrun, Identity Center or Granted).
+Getting AWS credentials requires you to either have configured your personal AWS account in settings or to have setup some [Speedrun Configuration](Speedrun-Configuration) for the page. Follow the instructions on [this page](https://github.com/No-Backspace-Crew/Speedrun/wiki/Getting-Started#configuring-speedrun-for-obtaining-aws-credentials) to setup one of the supported credentials brokers (Speedrun, Identity Center, Account Access Manager or Granted).
 
 ## Federating into the AWS Console
 To federate into the AWS console, use the `#federate` or `#federateService` template.  To use federate, you must set the value of `path` or the wiki content to the path in the AWS console.  For example to federate into S3, you could either do this:
